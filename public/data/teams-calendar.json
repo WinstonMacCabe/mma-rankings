@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:57:45.879Z",
+  "generatedAt": "2026-11-29T00:56:06.484Z",
   "windowDays": 90,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 40,
+      "count": 42,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 7,
+      "count": 8,
       "ok": true
     },
     {
@@ -101,44 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-11-27-toronto-raptors-brooklyn-nets",
-      "date": "2026-11-27",
-      "kickoff": "2026-11-28T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Brooklyn Nets",
-      "homeShort": "Raptors",
-      "awayShort": "Nets",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-11-27-tampa-bay-lightning-ottawa-senators",
-      "date": "2026-11-27",
-      "kickoff": "2026-11-27T20:00Z",
-      "home": "Tampa Bay Lightning",
-      "away": "Ottawa Senators",
-      "homeShort": "Lightning",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Benchmark International Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-11-28-hamburg-sv-bayern-munich",
       "date": "2026-11-28",
@@ -330,6 +292,25 @@
       "source": "ESPN"
     },
     {
+      "id": "2026-12-02-san-antonio-spurs-toronto-raptors",
+      "date": "2026-12-02",
+      "kickoff": "2026-12-03T01:00Z",
+      "home": "San Antonio Spurs",
+      "away": "Toronto Raptors",
+      "homeShort": "Spurs",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Frost Bank Center",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
+      ],
+      "source": "ESPN"
+    },
+    {
       "id": "2026-12-02-manchester-city-leeds-united",
       "date": "2026-12-02",
       "kickoff": "2026-12-02T19:30Z",
@@ -365,25 +346,6 @@
         "remo"
       ],
       "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-03-san-antonio-spurs-toronto-raptors",
-      "date": "2026-12-03",
-      "kickoff": "2026-12-04T01:00Z",
-      "home": "San Antonio Spurs",
-      "away": "Toronto Raptors",
-      "homeShort": "Spurs",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Frost Bank Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
       "source": "ESPN"
     },
     {
@@ -542,6 +504,25 @@
       "source": "ESPN"
     },
     {
+      "id": "2026-12-07-toronto-raptors-charlotte-hornets",
+      "date": "2026-12-07",
+      "kickoff": "2026-12-08T00:30Z",
+      "home": "Toronto Raptors",
+      "away": "Charlotte Hornets",
+      "homeShort": "Raptors",
+      "awayShort": "Hornets",
+      "competition": "NBA",
+      "venue": "Scotiabank Arena",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [
+        "raptors"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
       "id": "2026-12-07-fiorentina-cagliari",
       "date": "2026-12-07",
       "kickoff": "2026-12-07T19:45Z",
@@ -577,6 +558,25 @@
         "senators"
       ],
       "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2026-12-10-milwaukee-bucks-toronto-raptors",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T01:00Z",
+      "home": "Milwaukee Bucks",
+      "away": "Toronto Raptors",
+      "homeShort": "Bucks",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Fiserv Forum",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
+      ],
       "source": "ESPN"
     },
     {
@@ -3047,6 +3047,63 @@
         "senators"
       ],
       "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-26-toronto-blue-jays-detroit-tigers",
+      "date": "2027-02-26",
+      "kickoff": "2027-02-26T18:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "Detroit Tigers",
+      "homeShort": "Blue Jays",
+      "awayShort": "DET",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-02-26-toronto-raptors-atlanta-hawks",
+      "date": "2027-02-26",
+      "kickoff": "2027-02-27T00:30Z",
+      "home": "Toronto Raptors",
+      "away": "Atlanta Hawks",
+      "homeShort": "Raptors",
+      "awayShort": "Hawks",
+      "competition": "NBA",
+      "venue": "Scotiabank Arena",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [
+        "raptors"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-26-buffalo-sabres-ottawa-senators",
+      "date": "2027-02-26",
+      "kickoff": "2027-02-27T00:30Z",
+      "home": "Buffalo Sabres",
+      "away": "Ottawa Senators",
+      "homeShort": "Sabres",
+      "awayShort": "Senators",
+      "competition": "NHL",
+      "venue": "KeyBank Center",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "senators"
+      ],
       "source": "ESPN"
     }
   ]

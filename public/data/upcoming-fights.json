@@ -1,103 +1,19 @@
 {
-  "lastUpdated": "2026-11-28T00:43:59.760Z",
+  "lastUpdated": "2026-11-29T00:42:24.753Z",
   "fights": [
-    {
-      "boxerName": "Magomed Zaynukov",
-      "sport": "mma",
-      "headline": "Zaynukov was scheduled to face Manoel Sousa on November 21, 2026 at UFC Fight Night 294.",
-      "url": "https://en.wikipedia.org/wiki/Magomed_Zaynukov",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-20T00:46:22.198Z",
-      "date": "2026-11-21",
-      "granularity": "day",
-      "matchup": "Magomed Zaynukov vs Manoel Sousa",
-      "opponent": "Manoel Sousa",
-      "confidence": "high",
-      "detectedAt": "2026-11-20T00:46:22.198Z"
-    },
-    {
-      "boxerName": "Ikram Aliskerov",
-      "sport": "mma",
-      "headline": "Aliskerov is scheduled to face Jared Cannonier on November 21, 2026 at UFC Fight Night 294.",
-      "url": "https://en.wikipedia.org/wiki/Ikram_Aliskerov",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-20T00:46:35.186Z",
-      "date": "2026-11-21",
-      "granularity": "day",
-      "matchup": "Ikram Aliskerov vs Jared Cannonier",
-      "opponent": "Jared Cannonier",
-      "confidence": "high",
-      "detectedAt": "2026-11-20T00:46:35.186Z"
-    },
-    {
-      "boxerName": "Asu Almabayev",
-      "sport": "mma",
-      "headline": "Almabaev is scheduled to face former RIZIN Flyweight and Bantamweight Champion (also former Bellator Bantamweight Champion) Kyoji Horiguchi on November 21, 2026 at UFC Fight Night 294.",
-      "url": "https://en.wikipedia.org/wiki/Asu_Almabayev",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-20T00:47:21.062Z",
-      "date": "2026-11-21",
-      "granularity": "day",
-      "matchup": "Asu Almabayev vs Kyoji Horiguchi",
-      "opponent": "Kyoji Horiguchi",
-      "confidence": "high",
-      "detectedAt": "2026-11-20T00:47:21.062Z"
-    },
-    {
-      "boxerName": "Aleksandre Topuria",
-      "sport": "mma",
-      "headline": "Topuria is scheduled to face Santiago Luna on November 21, 2026 at UFC Fight Night 294.",
-      "url": "https://en.wikipedia.org/wiki/Aleksandre_Topuria",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-20T00:47:53.030Z",
-      "date": "2026-11-21",
-      "granularity": "day",
-      "matchup": "Aleksandre Topuria vs Santiago Luna",
-      "opponent": "Santiago Luna",
-      "confidence": "high",
-      "detectedAt": "2026-11-20T00:47:53.030Z"
-    },
-    {
-      "boxerName": "Dan Hooker",
-      "sport": "kickboxing",
-      "headline": "Hooker is scheduled to face Brian Ortega on 21 November 2026 at UFC Fight Night 294.",
-      "url": "https://en.wikipedia.org/wiki/Dan_Hooker",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-20T00:50:32.900Z",
-      "date": "2026-11-21",
-      "granularity": "day",
-      "matchup": "Dan Hooker vs Brian Ortega",
-      "opponent": "Brian Ortega",
-      "confidence": "high",
-      "detectedAt": "2026-11-20T00:50:32.900Z"
-    },
-    {
-      "boxerName": "Aljamain Sterling",
-      "sport": "brazilian jiu jitsu",
-      "headline": "Sterling is scheduled to face Kevin Vallejos on November 21, 2026 at UFC Fight Night 294.",
-      "url": "https://en.wikipedia.org/wiki/Aljamain_Sterling",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-20T00:55:42.118Z",
-      "date": "2026-11-21",
-      "granularity": "day",
-      "matchup": "Aljamain Sterling vs Kevin Vallejos",
-      "opponent": "Kevin Vallejos",
-      "confidence": "high",
-      "detectedAt": "2026-11-20T00:55:42.118Z"
-    },
     {
       "boxerName": "Chhut Serey Vannthong",
       "sport": "kun khmer",
       "headline": "Chhut Serey Vannthong — scheduled vs Riki",
       "url": "https://en.wikipedia.org/wiki/Chhut_Serey_Vannthong",
       "source": "Wikipedia (record table)",
-      "publishedAt": "2026-11-28T00:55:01.803Z",
+      "publishedAt": "2026-11-29T00:53:23.809Z",
       "date": "2026-11-23",
       "granularity": "day",
       "matchup": "Chhut Serey Vannthong vs Riki",
       "opponent": "Riki",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:55:01.803Z"
+      "detectedAt": "2026-11-29T00:53:23.809Z"
     },
     {
       "boxerName": "Monika Chochlíková",
@@ -105,13 +21,13 @@
       "headline": "Monika Chochlíková — scheduled vs Valentine Dugerdil",
       "url": "https://en.wikipedia.org/wiki/Monika_Chochl%C3%ADkov%C3%A1",
       "source": "Wikipedia (record table)",
-      "publishedAt": "2026-11-28T00:49:59.792Z",
+      "publishedAt": "2026-11-29T00:48:24.418Z",
       "date": "2026-11-28",
       "granularity": "day",
       "matchup": "Monika Chochlíková vs Valentine Dugerdil",
       "opponent": "Valentine Dugerdil",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:49:59.792Z"
+      "detectedAt": "2026-11-29T00:48:24.418Z"
     },
     {
       "boxerName": "Lao Chetra",
@@ -119,13 +35,13 @@
       "headline": "Lao Chetra — scheduled vs Mohammad Rahmani",
       "url": "https://en.wikipedia.org/wiki/Lao_Chetra",
       "source": "Wikipedia (record table)",
-      "publishedAt": "2026-11-28T00:55:04.298Z",
+      "publishedAt": "2026-11-29T00:53:26.261Z",
       "date": "2026-11-28",
       "granularity": "day",
       "matchup": "Lao Chetra vs Mohammad Rahmani",
       "opponent": "Mohammad Rahmani",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:55:04.298Z"
+      "detectedAt": "2026-11-29T00:53:26.261Z"
     },
     {
       "boxerName": "Raul Rosas Jr.",
@@ -189,13 +105,13 @@
       "headline": "Richman is scheduled to face Dustin Pague in the main event on December 4, 2026 at BKFC Fight Night 50.",
       "url": "https://en.wikipedia.org/wiki/Mike_Richman",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:56:18.920Z",
+      "publishedAt": "2026-11-29T00:54:40.863Z",
       "date": "2026-12-04",
       "granularity": "day",
       "matchup": "Mike Richman vs Dustin Pague",
       "opponent": "Dustin Pague",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:56:18.920Z"
+      "detectedAt": "2026-11-29T00:54:40.863Z"
     },
     {
       "boxerName": "Sharabutdin Magomedov",
@@ -203,13 +119,13 @@
       "headline": "Magomedov is scheduled to face former two-time UFC Middleweight Champion Israel Adesanya on December 5, 2026 at UFC Fight Night 295.",
       "url": "https://en.wikipedia.org/wiki/Sharabutdin_Magomedov",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:44:43.324Z",
+      "publishedAt": "2026-11-29T00:43:08.241Z",
       "date": "2026-12-05",
       "granularity": "day",
       "matchup": "Sharabutdin Magomedov vs Israel Adesanya",
       "opponent": "Israel Adesanya",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:44:43.324Z"
+      "detectedAt": "2026-11-29T00:43:08.241Z"
     },
     {
       "boxerName": "Mario Pinto",
@@ -217,13 +133,13 @@
       "headline": "Pinto is scheduled to face Serghei Spivac on 5 December 2026 at UFC Fight Night 295.",
       "url": "https://en.wikipedia.org/wiki/Mario_Pinto",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:45:15.530Z",
+      "publishedAt": "2026-11-29T00:43:40.460Z",
       "date": "2026-12-05",
       "granularity": "day",
       "matchup": "Mario Pinto vs Serghei Spivac",
       "opponent": "Serghei Spivac",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:45:15.530Z"
+      "detectedAt": "2026-11-29T00:43:40.460Z"
     },
     {
       "boxerName": "Israel Adesanya",
@@ -231,13 +147,13 @@
       "headline": "Adesanya is scheduled to face Sharabutdin Magomedov on 5 December 2026 at UFC Fight Night 295.",
       "url": "https://en.wikipedia.org/wiki/Israel_Adesanya",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:48:07.459Z",
+      "publishedAt": "2026-11-29T00:46:32.047Z",
       "date": "2026-12-05",
       "granularity": "day",
       "matchup": "Israel Adesanya vs Sharabutdin Magomedov",
       "opponent": "Sharabutdin Magomedov",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:48:07.459Z"
+      "detectedAt": "2026-11-29T00:46:32.047Z"
     },
     {
       "boxerName": "Jessica Eye",
@@ -245,13 +161,13 @@
       "headline": "Eye is scheduled to face Desiree Yanez on December 11, 2026 at BKFC 97.",
       "url": "https://en.wikipedia.org/wiki/Jessica_Eye",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:57:16.001Z",
+      "publishedAt": "2026-11-29T00:55:37.933Z",
       "date": "2026-12-11",
       "granularity": "day",
       "matchup": "Jessica Eye vs Desiree Yanez",
       "opponent": "Desiree Yanez",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:57:16.001Z"
+      "detectedAt": "2026-11-29T00:55:37.933Z"
     },
     {
       "boxerName": "Bo Nickal",
@@ -259,13 +175,13 @@
       "headline": "Nickal was scheduled to face Joe Pyfer on December 12, 2026 at UFC 335.",
       "url": "https://en.wikipedia.org/wiki/Bo_Nickal",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:46:15.544Z",
+      "publishedAt": "2026-11-29T00:44:40.342Z",
       "date": "2026-12-12",
       "granularity": "day",
       "matchup": "Bo Nickal vs Joe Pyfer",
       "opponent": "Joe Pyfer",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:46:15.544Z"
+      "detectedAt": "2026-11-29T00:44:40.342Z"
     },
     {
       "boxerName": "Ian Machado Garry",
@@ -273,13 +189,13 @@
       "headline": "Garry was scheduled to face Yaroslav Amosov on 12 December 2026 at UFC 335.",
       "url": "https://en.wikipedia.org/wiki/Ian_Machado_Garry",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:46:27.003Z",
+      "publishedAt": "2026-11-29T00:44:51.875Z",
       "date": "2026-12-12",
       "granularity": "day",
       "matchup": "Ian Machado Garry vs Yaroslav Amosov",
       "opponent": "Yaroslav Amosov",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:46:27.003Z"
+      "detectedAt": "2026-11-29T00:44:51.875Z"
     },
     {
       "boxerName": "Sergei Pavlovich",
@@ -287,13 +203,13 @@
       "headline": "Pavlovich is scheduled to face Alex Pereira on December 12, 2026, at UFC 335.",
       "url": "https://en.wikipedia.org/wiki/Sergei_Pavlovich",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:47:17.064Z",
+      "publishedAt": "2026-11-29T00:45:41.967Z",
       "date": "2026-12-12",
       "granularity": "day",
       "matchup": "Sergei Pavlovich vs Alex Pereira",
       "opponent": "Alex Pereira",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:47:17.064Z"
+      "detectedAt": "2026-11-29T00:45:41.967Z"
     },
     {
       "boxerName": "Jonathan Di Bella",
@@ -301,13 +217,13 @@
       "headline": "Jonathan Di Bella — scheduled vs Wang Junguang",
       "url": "https://en.wikipedia.org/wiki/Jonathan_Di_Bella",
       "source": "Wikipedia (record table)",
-      "publishedAt": "2026-11-28T00:47:59.055Z",
+      "publishedAt": "2026-11-29T00:46:23.992Z",
       "date": "2026-12-12",
       "granularity": "day",
       "matchup": "Jonathan Di Bella vs Wang Junguang",
       "opponent": "Wang Junguang",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:47:59.055Z"
+      "detectedAt": "2026-11-29T00:46:23.992Z"
     },
     {
       "boxerName": "Pich Sambath",
@@ -327,13 +243,13 @@
       "headline": "Nabil Anane — scheduled vs Nico Carrillo",
       "url": "https://en.wikipedia.org/wiki/Nabil_Anane",
       "source": "Wikipedia (record table)",
-      "publishedAt": "2026-11-28T00:50:15.542Z",
+      "publishedAt": "2026-11-29T00:48:38.770Z",
       "date": "2026-12-18",
       "granularity": "day",
       "matchup": "Nabil Anane vs Nico Carrillo",
       "opponent": "Nico Carrillo",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:50:15.542Z"
+      "detectedAt": "2026-11-29T00:48:38.770Z"
     },
     {
       "boxerName": "Andrei Arlovski",
@@ -341,13 +257,13 @@
       "headline": "Arlovski is scheduled to face Chase DeMoor on 18 December 2026 for the MFB Heavyweight Title at MF: New Blood.",
       "url": "https://en.wikipedia.org/wiki/Andrei_Arlovski",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:55:46.379Z",
+      "publishedAt": "2026-11-29T00:54:08.288Z",
       "date": "2026-12-18",
       "granularity": "day",
       "matchup": "Andrei Arlovski vs Chase DeMoor",
       "opponent": "Chase DeMoor",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:55:46.379Z"
+      "detectedAt": "2026-11-29T00:54:08.288Z"
     },
     {
       "boxerName": "Khamzat Chimaev",
@@ -355,13 +271,13 @@
       "headline": "Chimaev is scheduled to defend his title against Rashad Evans on 19 December 2026 at RAF 16.",
       "url": "https://en.wikipedia.org/wiki/Khamzat_Chimaev",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:44:57.764Z",
+      "publishedAt": "2026-11-29T00:43:22.607Z",
       "date": "2026-12-19",
       "granularity": "day",
       "matchup": "Khamzat Chimaev vs Rashad Evans",
       "opponent": "Rashad Evans",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:44:57.764Z"
+      "detectedAt": "2026-11-29T00:43:22.607Z"
     },
     {
       "boxerName": "Cédric Doumbé",
@@ -369,13 +285,13 @@
       "headline": "It was announced on November 2, 2026 that Doumbé would make his return to boxing after eleven years, where he would take on Jake Paul on [[Jake Paul vs.",
       "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:48:44.173Z",
+      "publishedAt": "2026-11-29T00:47:08.815Z",
       "date": "2026-12-24",
       "granularity": "day",
       "matchup": "Cédric Doumbé vs Jake Paul",
       "opponent": "Jake Paul",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:48:44.173Z"
+      "detectedAt": "2026-11-29T00:47:08.815Z"
     },
     {
       "boxerName": "Buakaw Banchamek",
@@ -383,13 +299,13 @@
       "headline": "Buakaw Banchamek — scheduled vs Taio Asahisa",
       "url": "https://en.wikipedia.org/wiki/Buakaw_Banchamek",
       "source": "Wikipedia (record table)",
-      "publishedAt": "2026-11-28T00:49:10.831Z",
+      "publishedAt": "2026-11-29T00:47:35.416Z",
       "date": "2026-12-29",
       "granularity": "day",
       "matchup": "Buakaw Banchamek vs Taio Asahisa",
       "opponent": "Taio Asahisa",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:49:10.831Z"
+      "detectedAt": "2026-11-29T00:47:35.416Z"
     },
     {
       "boxerName": "Mahmoud Sattari",
@@ -397,13 +313,13 @@
       "headline": "Mahmoud Sattari — scheduled vs Vasile Corcodel",
       "url": "https://en.wikipedia.org/wiki/Mahmoud_Sattari",
       "source": "Wikipedia (record table)",
-      "publishedAt": "2026-11-28T00:50:44.975Z",
+      "publishedAt": "2026-11-29T00:49:06.112Z",
       "date": "2026-12-29",
       "granularity": "day",
       "matchup": "Mahmoud Sattari vs Vasile Corcodel",
       "opponent": "Vasile Corcodel",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:50:44.975Z"
+      "detectedAt": "2026-11-29T00:49:06.112Z"
     },
     {
       "boxerName": "Lorn Panha",
@@ -411,13 +327,13 @@
       "headline": "Lorn Panha — scheduled vs Zack Pankhurst",
       "url": "https://en.wikipedia.org/wiki/Lorn_Panha",
       "source": "Wikipedia (record table)",
-      "publishedAt": "2026-11-28T00:55:02.196Z",
+      "publishedAt": "2026-11-29T00:53:24.174Z",
       "date": "2026-12-29",
       "granularity": "day",
       "matchup": "Lorn Panha vs Zack Pankhurst",
       "opponent": "Zack Pankhurst",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:55:02.196Z"
+      "detectedAt": "2026-11-29T00:53:24.174Z"
     },
     {
       "boxerName": "Chhut Serey Vannthong",
@@ -449,13 +365,13 @@
       "headline": "Sitthichai Sitsongpeenong — scheduled vs Yoshiro Tsuzaki",
       "url": "https://en.wikipedia.org/wiki/Sitthichai_Sitsongpeenong",
       "source": "Wikipedia (record table)",
-      "publishedAt": "2026-11-28T00:51:02.170Z",
+      "publishedAt": "2026-11-29T00:49:24.293Z",
       "date": "2026-12-30",
       "granularity": "day",
       "matchup": "Sitthichai Sitsongpeenong vs Yoshiro Tsuzaki",
       "opponent": "Yoshiro Tsuzaki",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:51:02.170Z"
+      "detectedAt": "2026-11-29T00:49:24.293Z"
     },
     {
       "boxerName": "Magomed Zaynukov",
@@ -463,13 +379,13 @@
       "headline": "Zaynukov is scheduled to face promotional newcomer Piero Guaylupo on January 16, 2027 at UFC Fight Night 296.",
       "url": "https://en.wikipedia.org/wiki/Magomed_Zaynukov",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:46:11.930Z",
+      "publishedAt": "2026-11-29T00:44:36.832Z",
       "date": "2027-01-16",
       "granularity": "day",
       "matchup": "Magomed Zaynukov vs Piero Guaylupo",
       "opponent": "Piero Guaylupo",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:46:11.930Z"
+      "detectedAt": "2026-11-29T00:44:36.832Z"
     },
     {
       "boxerName": "Gabriel Bonfim",
@@ -477,11 +393,11 @@
       "headline": "The bout has been re-scheduled and will take place on January 23, 2027 at UFC Fight Night 297 as the main event.",
       "url": "https://en.wikipedia.org/wiki/Gabriel_Bonfim",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:44:18.131Z",
+      "publishedAt": "2026-11-29T00:42:43.019Z",
       "date": "2027-01-23",
       "granularity": "day",
       "confidence": "low",
-      "detectedAt": "2026-11-28T00:44:18.131Z"
+      "detectedAt": "2026-11-29T00:42:43.019Z"
     },
     {
       "boxerName": "Kai Stewart",
@@ -489,13 +405,13 @@
       "headline": "Stewart is scheduled make his seventh defense against Bryan Duran on January 23, 2027 at BKFSea 1.",
       "url": "https://en.wikipedia.org/wiki/Kai_Stewart",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:55:15.118Z",
+      "publishedAt": "2026-11-29T00:53:37.127Z",
       "date": "2027-01-23",
       "granularity": "day",
       "matchup": "Kai Stewart vs Bryan Duran",
       "opponent": "Bryan Duran",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:55:15.118Z"
+      "detectedAt": "2026-11-29T00:53:37.127Z"
     },
     {
       "boxerName": "Islam Makhachev",
@@ -503,11 +419,11 @@
       "headline": "Islam Makhachev on UFC 336: Van vs. Kape (2027-01-30)",
       "url": "https://en.wikipedia.org/wiki/UFC_336",
       "source": "Wikipedia (List of UFC events)",
-      "publishedAt": "2026-11-28T00:44:07.231Z",
+      "publishedAt": "2026-11-29T00:42:32.162Z",
       "date": "2027-01-30",
       "granularity": "day",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:44:07.231Z"
+      "detectedAt": "2026-11-29T00:42:32.162Z"
     },
     {
       "boxerName": "Joshua Van",
@@ -515,13 +431,13 @@
       "headline": "Van is scheduled to defend his title against former RIZIN Bantamweight Champion Manel Kape on January 30, 2027 at UFC 336.",
       "url": "https://en.wikipedia.org/wiki/Joshua_Van",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:46:17.233Z",
+      "publishedAt": "2026-11-29T00:44:42.078Z",
       "date": "2027-01-30",
       "granularity": "day",
       "matchup": "Joshua Van vs Manel Kape",
       "opponent": "Manel Kape",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:46:17.234Z"
+      "detectedAt": "2026-11-29T00:44:42.078Z"
     },
     {
       "boxerName": "Carlos Prates",
@@ -529,13 +445,13 @@
       "headline": "As a result of current champion Islam Makhachev withdrawing for undisclosed reasons, Prates is instead scheduled to compete for the interim UFC Welterweight Championship against Michael Morales on Jan",
       "url": "https://en.wikipedia.org/wiki/Carlos_Prates",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:50:21.185Z",
+      "publishedAt": "2026-11-29T00:48:44.388Z",
       "date": "2027-01-30",
       "granularity": "day",
       "matchup": "Carlos Prates vs Michael Morales",
       "opponent": "Michael Morales",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:50:21.185Z"
+      "detectedAt": "2026-11-29T00:48:44.388Z"
     },
     {
       "boxerName": "Gable Steveson",
@@ -543,13 +459,13 @@
       "headline": "Steveson is scheduled to face Terrance Chatman on January 30, 2027, at UFC 336.",
       "url": "https://en.wikipedia.org/wiki/Gable_Steveson",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:51:52.974Z",
+      "publishedAt": "2026-11-29T00:50:15.088Z",
       "date": "2027-01-30",
       "granularity": "day",
       "matchup": "Gable Steveson vs Terrance Chatman",
       "opponent": "Terrance Chatman",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:51:52.974Z"
+      "detectedAt": "2026-11-29T00:50:15.088Z"
     },
     {
       "boxerName": "Quillan Salkilld",
@@ -557,13 +473,13 @@
       "headline": "Salkilld is scheduled to face Benoît Saint Denis in the main event on 7 February 2027 at UFC Fight Night 298.",
       "url": "https://en.wikipedia.org/wiki/Quillan_Salkilld",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-28T00:45:18.045Z",
+      "publishedAt": "2026-11-29T00:43:42.886Z",
       "date": "2027-02-07",
       "granularity": "day",
       "matchup": "Quillan Salkilld vs Benoît Saint Denis",
       "opponent": "Benoît Saint Denis",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:45:18.045Z"
+      "detectedAt": "2026-11-29T00:43:42.886Z"
     },
     {
       "boxerName": "Bo Nickal",
@@ -571,11 +487,11 @@
       "headline": "Bo Nickal on UFC Fight Night: Pyfer vs. Nickal (2027-02-13)",
       "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal",
       "source": "Wikipedia (List of UFC events)",
-      "publishedAt": "2026-11-28T00:46:19.590Z",
+      "publishedAt": "2026-11-29T00:44:44.520Z",
       "date": "2027-02-13",
       "granularity": "day",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:46:19.590Z"
+      "detectedAt": "2026-11-29T00:44:44.520Z"
     },
     {
       "boxerName": "Mahmoud Sattari",
@@ -583,11 +499,11 @@
       "headline": "Mahmoud Sattari on K-1 World GP 2027 -90kg World Championship Tournament Final (2027-05-09)",
       "url": "https://en.wikipedia.org/wiki/2027_in_K-1%23K-1_World_GP_2027_-90kg_World_Championship_Tournament_Final",
       "source": "Wikipedia (List of K-1 events)",
-      "publishedAt": "2026-11-28T00:51:00.346Z",
+      "publishedAt": "2026-11-29T00:49:21.496Z",
       "date": "2027-05-09",
       "granularity": "day",
       "confidence": "high",
-      "detectedAt": "2026-11-28T00:51:00.346Z"
+      "detectedAt": "2026-11-29T00:49:21.496Z"
     }
   ]
 }
