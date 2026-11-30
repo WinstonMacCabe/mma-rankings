@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T00:42:24.166Z",
+  "lastUpdated": "2026-11-30T00:43:02.740Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -3927,18 +3927,6 @@
       "birthDate": "1988",
       "gender": "male"
     },
-    "Baker Barakat": {
-      "wins": 41,
-      "kos": 0,
-      "losses": 19,
-      "draws": 4,
-      "noContests": 0,
-      "total": 64,
-      "nationality": "German, Kurdish",
-      "weightClass": "Super middleweight",
-      "birthDate": "1981",
-      "gender": "male"
-    },
     "Orlando Wiet": {
       "wins": 8,
       "kos": 4,
@@ -3949,6 +3937,18 @@
       "nationality": "Dutch",
       "weightClass": "Welterweight",
       "birthDate": "1965",
+      "gender": "male"
+    },
+    "Baker Barakat": {
+      "wins": 41,
+      "kos": 0,
+      "losses": 19,
+      "draws": 4,
+      "noContests": 0,
+      "total": 64,
+      "nationality": "German, Kurdish",
+      "weightClass": "Super middleweight",
+      "birthDate": "1981",
       "gender": "male"
     },
     "Hiromi Amada": {
@@ -5707,19 +5707,6 @@
       "birthDate": "1998",
       "gender": "male"
     },
-    "Samransak Muangsurin": {
-      "wins": 1,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "Thailand",
-      "weightClass": "Featherweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Samransak_in_2020.jpg",
-      "birthDate": "1959",
-      "gender": "male"
-    },
     "Samliam Singmanee": {
       "wins": 0,
       "kos": 0,
@@ -5825,6 +5812,19 @@
       "nationality": "Thailand",
       "weightClass": "Flyweight",
       "birthDate": "1992",
+      "gender": "male"
+    },
+    "Samransak Muangsurin": {
+      "wins": 1,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Thailand",
+      "weightClass": "Featherweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Samransak_in_2020.jpg",
+      "birthDate": "1959",
       "gender": "male"
     },
     "Takrawlek Dejrath": {
@@ -6238,18 +6238,6 @@
       "birthDate": "1979-10-03",
       "gender": "male"
     },
-    "James J. Corbett": {
-      "wins": 23,
-      "kos": 10,
-      "losses": 4,
-      "draws": 5,
-      "noContests": 2,
-      "total": 34,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Stage_actor_James_J_Corbett_(SAYRE_22828).jpg",
-      "birthDate": "1866",
-      "gender": "male"
-    },
     "Charley Burley": {
       "wins": 83,
       "kos": 48,
@@ -6295,6 +6283,18 @@
       "total": 9,
       "nationality": "Wales",
       "birthDate": "1991",
+      "gender": "male"
+    },
+    "James J. Corbett": {
+      "wins": 23,
+      "kos": 10,
+      "losses": 4,
+      "draws": 5,
+      "noContests": 2,
+      "total": 34,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Stage_actor_James_J_Corbett_(SAYRE_22828).jpg",
+      "birthDate": "1866",
       "gender": "male"
     },
     "John L. Sullivan": {

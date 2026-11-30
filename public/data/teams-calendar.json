@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:56:06.484Z",
+  "generatedAt": "2026-11-30T00:56:44.766Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 8,
+      "count": 9,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "name": "Manchester City",
       "short": "Man City",
       "label": "Soccer",
-      "count": 15,
+      "count": 16,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 37,
+      "count": 36,
       "ok": true
     },
     {
@@ -63,7 +63,7 @@
       "name": "CF Montréal",
       "short": "Montreal",
       "label": "Soccer",
-      "count": 1,
+      "count": 2,
       "ok": true
     },
     {
@@ -71,7 +71,7 @@
       "name": "AS Monaco",
       "short": "Monaco",
       "label": "Soccer",
-      "count": 10,
+      "count": 11,
       "ok": true
     },
     {
@@ -79,7 +79,7 @@
       "name": "Málaga CF",
       "short": "Malaga",
       "label": "Soccer",
-      "count": 12,
+      "count": 11,
       "ok": true
     },
     {
@@ -101,63 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-11-28-hamburg-sv-bayern-munich",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-28T14:30Z",
-      "home": "Hamburg SV",
-      "away": "Bayern Munich",
-      "homeShort": "Hamburg",
-      "awayShort": "MUN",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [
-        "hamburger-sv"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-11-28-m-laga-athletic-club",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-28T15:15Z",
-      "home": "Málaga",
-      "away": "Athletic Club",
-      "homeShort": "Malaga",
-      "awayShort": "ATH",
-      "competition": "La Liga",
-      "venue": "La Rosaleda",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [
-        "malaga"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-11-28-carolina-hurricanes-ottawa-senators",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-29T00:00Z",
-      "home": "Carolina Hurricanes",
-      "away": "Ottawa Senators",
-      "homeShort": "Hurricanes",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Lenovo Center",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-11-29-lyon-as-monaco",
       "date": "2026-11-29",
@@ -3103,6 +3046,101 @@
       "homeKeys": [],
       "awayKeys": [
         "senators"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-27-vfb-stuttgart-hamburg-sv",
+      "date": "2027-02-27",
+      "kickoff": "2027-02-27T20:00Z",
+      "home": "VfB Stuttgart",
+      "away": "Hamburg SV",
+      "homeShort": "VFB",
+      "awayShort": "Hamburg",
+      "competition": "Bundesliga",
+      "venue": "MHPArena",
+      "teamKeys": [
+        "hamburger-sv"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "hamburger-sv"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-27-brest-as-monaco",
+      "date": "2027-02-27",
+      "kickoff": "2027-02-27T20:00Z",
+      "home": "Brest",
+      "away": "AS Monaco",
+      "homeShort": "BRE",
+      "awayShort": "Monaco",
+      "competition": "Ligue 1",
+      "venue": "Stade Francis-Le Blé",
+      "teamKeys": [
+        "as-monaco"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "as-monaco"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-27-toronto-blue-jays-new-york-yankees",
+      "date": "2027-02-27",
+      "kickoff": "2027-02-27T18:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "New York Yankees",
+      "homeShort": "Blue Jays",
+      "awayShort": "NYY",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-02-27-toronto-fc-cf-montr-al",
+      "date": "2027-02-27",
+      "kickoff": "2027-02-27T20:00Z",
+      "home": "Toronto FC",
+      "away": "CF Montréal",
+      "homeShort": "TOR",
+      "awayShort": "Montreal",
+      "competition": "MLS",
+      "venue": null,
+      "teamKeys": [
+        "cf-montreal"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "cf-montreal"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-27-hull-city-manchester-city",
+      "date": "2027-02-27",
+      "kickoff": "2027-02-27T15:00Z",
+      "home": "Hull City",
+      "away": "Manchester City",
+      "homeShort": "HUL",
+      "awayShort": "Man City",
+      "competition": "Premier League",
+      "venue": "The MKM Stadium",
+      "teamKeys": [
+        "man-city"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "man-city"
       ],
       "source": "ESPN"
     }
