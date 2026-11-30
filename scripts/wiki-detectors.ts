@@ -731,7 +731,7 @@ export function scheduledInRecordTable(
 async function promotionOf(wikitext: string): Promise<string[]> {
   const out = new Set<string>()
   // Prose + category detection of promotion names.
-  const re = /(?:UFC|Bellator|ONE Championship|PFL|RIZIN|K-1|GLORY|BKFC|Bare Knuckle Fighting Championship|MAX Muay Thai)\b/gi
+  const re = /(?:UFC|Bellator|ONE Championship|PFL|RIZIN|K-1|GLORY|BKFC|Bare Knuckle Fighting Championship|MAX Muay Thai|Real American Freestyle)\b/gi
   let m: RegExpExecArray | null
   while ((m = re.exec(wikitext)) !== null) {
     if (/(?:Win|Won|Loss|Lose|Defeated|Beat|Knockout|results)\b/i.test(wikitext.slice(Math.max(0, m.index - 120), m.index))) continue
@@ -750,6 +750,7 @@ const PROMO_LIST_PAGES: Record<string, string> = {
   'GLORY': 'List of GLORY events',
   'K-1': 'List of K-1 events',
   'BKFC': 'List of BKFC events',
+  'Real American Freestyle': 'List of RAF events',
 }
 
 // Event *series* and *venue* pages, not single events.
