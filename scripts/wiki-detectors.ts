@@ -221,6 +221,20 @@ function extractWikiDate(text: string, ref: Date, pastDays = 0): DateCandidate |
       }
     }
   }
+  // yearless month-first dates: "December 19". Use the reference year;
+  // historical/ambiguous prose is still filtered by the caller's booking
+  // language checks and the future-date requirement below.
+  m = /^([A-Za-z]{3,9}\.?)\s+(\d{1,2})(?:st|nd|rd|th)?$/.exec(t)
+  if (m) {
+    const mi = monthIndex(m[1])
+    if (mi !== null) {
+      const d = parseInt(m[2], 10)
+      if (d >= 1 && d <= 31) {
+        const ts = new Date(ref.getFullYear(), mi, d)
+        if (isAllowed(ts)) return { ts, granularity: 'day', year: ts.getFullYear(), month: mi, day: d }
+      }
+    }
+  }
   // month-first: "October 24, 2026" or "October 2026"
   m = /^([A-Za-z]{3,9}\.?)\s+(\d{1,2}(?:st|nd|rd|th)?)?,?\s*(20\d{2})$/.exec(t)
   if (m) {
@@ -313,7 +327,7 @@ function findMostSpecificDateToken(text: string, ref = new Date(), pastDays = 0)
   const expandedYearlessTokens = explicitYear
     ? yearlessTokens.map(token => `${token} ${explicitYear}`)
     : []
-  const valid = [...tokens, ...(currentYearIsExplicit ? expandedYearlessTokens : [])]
+  const valid = [...tokens, ...(currentYearIsExplicit ? expandedYearlessTokens : yearlessTokens)]
     .filter(token => extractWikiDate(token, ref, pastDays))
   if (explicitYear) {
     const dayMonth = /\b(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\b/gi
@@ -349,13 +363,14 @@ function stripToProse(text: string): string {
 }
 
 function opponentFromSentence(sentence: string, clean: string): string | null {
+  const plainSentence = stripWikiMarkup(sentence)
   // Opponent name may be preceded by a descriptor ("promotional newcomer",
   // "former champion"): capture the capitalized name run immediately before "on <date>".
   const beforeOn = /(?:face|fight|challenge|meet|take on|against|vs\.?)\s+(?:[a-z]+\s+)*?([A-Z][A-Za-z'-]{2,}(?:\s+[A-Z][A-Za-z'-]+){0,2})\s+on\b/.exec(sentence)
   if (beforeOn?.[1] && looksLikeOpponent(beforeOn[1], clean)) return beforeOn[1].trim()
   // "the unification fight between Benavidez and Cieślak was announced ... on
   // December 5" — the opponent is the other name in the "between X and Y" pair.
-  const between = /\b(?:[Ff]ight|[Bb]out|[Mm]atch|[Cc]lash)\s+(?:[Bb]etween|[Oo]f)\s+([A-Z][\p{L}'-]{2,}(?:\s+[A-Z][\p{L}'-]+){0,2})\s+and\s+([A-Z][\p{L}'-]{2,}(?:\s+[A-Z][\p{L}'-]+){0,2})/u.exec(sentence)
+  const between = /\b(?:[Ff]ight|[Bb]out|[Mm]atch|[Cc]lash)\s+(?:[Bb]etween|[Oo]f)\s+([A-Z][\p{L}'-]{2,}(?:\s+[A-Z][\p{L}'-]+){0,2})\s+and\s+([A-Z][\p{L}'-]{2,}(?:\s+[A-Z][\p{L}'-]+){0,2})/u.exec(plainSentence)
   if (between?.[1] && between[2]) {
     const isSelf = (n: string) => {
       const norm = normalizeForCompare(n)
