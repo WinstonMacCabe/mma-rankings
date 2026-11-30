@@ -756,6 +756,15 @@ function countTableRows(tableBody: string): SportRecord | null {
     const row = summaryRow(label)
     if (row) apply(row[0], row[1])
   }
+  const totalRow = tableBody.match(/\|\s*\*{0,3}(\d+)\s+matches?\*{0,3}[\s\S]{0,120}?\|\s*\*{0,3}(\d+)\s+wins?\*{0,3}[\s\S]{0,80}?\|\s*\*{0,3}(\d+)\s+loss(?:es)?\*{0,3}/i)
+  if (totalRow) {
+    rec.wins = parseInt(totalRow[2], 10)
+    rec.losses = parseInt(totalRow[3], 10)
+    const draws = tableBody.match(/\|\s*\*{0,3}(\d+)\s+draws?\*{0,3}/i)
+    const nc = tableBody.match(/\|\s*\*{0,3}(\d+)\s+no\s+contests?\*{0,3}/i)
+    rec.draws = draws ? parseInt(draws[1], 10) : 0
+    rec.noContests = nc ? parseInt(nc[1], 10) : 0
+  }
   const rows = tableBody.split(/\n\|-/)
   let foundRows = false
   let counted = false
@@ -788,7 +797,7 @@ function countTableRows(tableBody: string): SportRecord | null {
     }
   }
 
-  return foundRows && counted ? rec : null
+  return (foundRows && counted) || totalRow ? rec : null
 }
 
 export function parseBespokeBlock(block: string, sport?: SportKey, preferSenior = false): SportRecord | null {
