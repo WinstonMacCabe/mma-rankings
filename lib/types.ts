@@ -29,7 +29,13 @@ export type SportKey =
 export interface SportRecord {
   wins: number
   kos: number
+  winsBySubmission?: number
+  winsByDecision?: number
   losses: number
+  lossesByKnockout?: number
+  lossesBySubmission?: number
+  lossesByDecision?: number
+  lossesByDisqualification?: number
   draws: number
   noContests: number
 }
@@ -64,6 +70,13 @@ export interface BoxerRecord {
   total: number
   wins: number
   kos: number
+  winsBySubmission?: number
+  winsByDecision?: number
+  lossesByKnockout?: number
+  lossesBySubmission?: number
+  lossesByDecision?: number
+  lossesByDisqualification?: number
+  noContests?: number
   losses: number
   draws: number
   nationality: string

@@ -90,6 +90,13 @@ interface ParsedInfobox {
   kickKOLoss: number | null
   kickDraw: number | null
   kickNC: number | null
+  mmaKowin: number
+  mmaSubwin: number
+  mmaDecwin: number
+  mmaKOLoss: number
+  mmaSubLoss: number
+  mmaDecLoss: number
+  mmaDQLoss: number
   hasMMA: boolean
 }
 
@@ -213,6 +220,13 @@ function parseWikitextInfobox(wikitext: string): ParsedInfobox {
     kickKOLoss: null,
     kickDraw: null,
     kickNC: null,
+    mmaKowin: 0,
+    mmaSubwin: 0,
+    mmaDecwin: 0,
+    mmaKOLoss: 0,
+    mmaSubLoss: 0,
+    mmaDecLoss: 0,
+    mmaDQLoss: 0,
     hasMMA: false,
   }
 
@@ -436,6 +450,13 @@ function parseWikitextInfobox(wikitext: string): ParsedInfobox {
   }
 
   result.weightClass = extractWeightClass(rawWeight)
+  result.mmaKowin = mmaKowin
+  result.mmaSubwin = mmaSubwin
+  result.mmaDecwin = mmaDecwin
+  result.mmaKOLoss = mmaKOLoss
+  result.mmaSubLoss = mmaSubLoss
+  result.mmaDecLoss = mmaDecLoss
+  result.mmaDQLoss = mmaDQLoss
 
   return result
 }
@@ -444,6 +465,12 @@ export interface BoxerStats {
   total: number | null
   wins: number | null
   kos: number | null
+  winsBySubmission?: number
+  winsByDecision?: number
+  lossesByKnockout?: number
+  lossesBySubmission?: number
+  lossesByDecision?: number
+  lossesByDisqualification?: number
   losses: number | null
   draws: number
   nationality: string
@@ -1251,6 +1278,12 @@ export function processRecord(wikitext: string): BoxerStats | null {
       total: null,
       wins: null,
       kos: infobox.kos ?? 0,
+      winsBySubmission: infobox.mmaSubwin,
+      winsByDecision: infobox.mmaDecwin,
+      lossesByKnockout: infobox.mmaKOLoss,
+      lossesBySubmission: infobox.mmaSubLoss,
+      lossesByDecision: infobox.mmaDecLoss,
+      lossesByDisqualification: infobox.mmaDQLoss,
       losses: null,
       draws: infobox.draws ?? 0,
       nationality: infobox.nationality,
@@ -1274,6 +1307,12 @@ return {
     total,
     wins,
     kos: infobox.kos ?? 0,
+    winsBySubmission: infobox.mmaSubwin,
+    winsByDecision: infobox.mmaDecwin,
+    lossesByKnockout: infobox.mmaKOLoss,
+    lossesBySubmission: infobox.mmaSubLoss,
+    lossesByDecision: infobox.mmaDecLoss,
+    lossesByDisqualification: infobox.mmaDQLoss,
     losses,
     draws,
     nationality: infobox.nationality,

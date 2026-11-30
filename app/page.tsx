@@ -81,6 +81,23 @@ function StatDivider() {
   return <span className="h-10 w-px self-center bg-black/15" />
 }
 
+function RecordBreakdown({ fighter }: { fighter: BoxerRecord }) {
+  const rows = [
+    ['Wins', fighter.wins],
+    ['By knockout', fighter.kos],
+    ['By submission', fighter.winsBySubmission],
+    ['By decision', fighter.winsByDecision],
+    ['Losses', fighter.losses],
+    ['Losses by knockout', fighter.lossesByKnockout],
+    ['Losses by submission', fighter.lossesBySubmission],
+    ['Losses by decision', fighter.lossesByDecision],
+    ['Losses by disqualification', fighter.lossesByDisqualification],
+    ['Draws', fighter.draws],
+    ['No contests', fighter.noContests],
+  ].filter(([, value]) => value !== undefined)
+  return <div className="mt-4 grid w-full grid-cols-2 gap-x-4 gap-y-1 border-t border-black/10 pt-3 text-left text-[11px]">{rows.map(([label, value]) => <div key={String(label)} className="flex justify-between gap-2"><span className="text-[#6e6e73]">{label}</span><span>{value}</span></div>)}</div>
+}
+
 function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord; rank: number; isWorst?: boolean; isBest?: boolean }) {
   const cardRef = useRef<HTMLDivElement>(null)
   const [visible, setVisible] = useState(false)
@@ -193,6 +210,7 @@ function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord;
               </>
             )}
           </div>
+          <RecordBreakdown fighter={fighter} />
 
           <div className="mt-auto flex min-h-[48px] items-center justify-center gap-3 pt-4">
             {flagUrl ? (
