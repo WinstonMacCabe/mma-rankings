@@ -154,7 +154,9 @@ function buildSportRanking(
     .sort((a, b) =>
       (b.thirdaryScore ?? 0) - (a.thirdaryScore ?? 0) ||
       a.losses - b.losses ||
-      (b.kos ?? 0) - (a.kos ?? 0)
+      (b.kos ?? 0) - (a.kos ?? 0) ||
+      (b.winsBySubmission ?? 0) - (a.winsBySubmission ?? 0) ||
+      (b.winsByDecision ?? 0) - (a.winsByDecision ?? 0)
     )
 
   const ranked: BoxerRecord[] = []
@@ -340,7 +342,7 @@ async function main() {
 
   const rankedCandidates = undefeated
     .filter(f => f.imageUrl)
-    .sort((a, b) => b.wins - a.wins || a.draws - b.draws || b.kos - a.kos || a.name.localeCompare(b.name))
+    .sort((a, b) => b.wins - a.wins || a.draws - b.draws || b.kos - a.kos || (b.winsBySubmission ?? 0) - (a.winsBySubmission ?? 0) || (b.winsByDecision ?? 0) - (a.winsByDecision ?? 0) || a.name.localeCompare(b.name))
   const ranked = rankedCandidates
     .map((f, i) => {
       const rank = i + 1
@@ -514,7 +516,9 @@ async function main() {
     .sort((a, b) =>
       (b.thirdaryScore ?? 0) - (a.thirdaryScore ?? 0) ||
       a.losses - b.losses ||
-      (b.kos ?? 0) - (a.kos ?? 0)
+      (b.kos ?? 0) - (a.kos ?? 0) ||
+      (b.winsBySubmission ?? 0) - (a.winsBySubmission ?? 0) ||
+      (b.winsByDecision ?? 0) - (a.winsByDecision ?? 0)
     )
   // No fighter cap — MMA_MIN_SCORE filter determines inclusion
   let thirdaryRanked: BoxerRecord[] = allThirdaryScored.map((f, i) => {
