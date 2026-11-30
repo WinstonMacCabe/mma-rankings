@@ -560,7 +560,7 @@ export function deriveStyleSport(wikitext: string): SportKey | null {
 }
 
 function emptySportRecord(): SportRecord {
-  return { wins: 0, kos: 0, losses: 0, draws: 0, noContests: 0 }
+  return { wins: 0, kos: 0, winsByKnockout: 0, losses: 0, draws: 0, noContests: 0 }
 }
 
 export function parseRecordSummary(value: string): SportRecord | null {
@@ -739,6 +739,23 @@ function stripInline(text: string): string {
 
 function countTableRows(tableBody: string): SportRecord | null {
   const rec = emptySportRecord()
+  // Summary tables such as "Professional record breakdown" do not contain
+  // one bout per row. Their method rows still provide authoritative totals.
+  const summaryRow = (label: string): [number, number] | null => {
+    const re = new RegExp(`\\|\\s*\\*{0,3}${label}\\*{0,3}\\s*(?:\\|\\|?|\\n\\|)\\s*\\*{0,3}(\\d+)\\*{0,3}\\s*(?:\\|\\|?|\\n\\|)\\s*\\*{0,3}(\\d+)`, 'i')
+    const m = tableBody.match(re)
+    return m ? [parseInt(m[1], 10), parseInt(m[2], 10)] : null
+  }
+  const methods: Array<[string, (win: number, loss: number) => void]> = [
+    ['knockout', (w, l) => { rec.kos = w; rec.winsByKnockout = w; rec.lossesByKnockout = l }],
+    ['submission', (w, l) => { rec.winsBySubmission = w; rec.lossesBySubmission = l }],
+    ['decision', (w, l) => { rec.winsByDecision = w; rec.lossesByDecision = l }],
+    ['disqualification', (w, l) => { rec.lossesByDisqualification = l }],
+  ]
+  for (const [label, apply] of methods) {
+    const row = summaryRow(label)
+    if (row) apply(row[0], row[1])
+  }
   const rows = tableBody.split(/\n\|-/)
   let foundRows = false
   let counted = false
@@ -751,10 +768,16 @@ function countTableRows(tableBody: string): SportRecord | null {
     foundRows = true
     if (parsed.result === 'win') {
       rec.wins++
-      if (/TKO|\bKO\b/i.test(parsed.method)) rec.kos++
+      if (/TKO|\bKO\b/i.test(parsed.method)) { rec.kos++; rec.winsByKnockout = (rec.winsByKnockout ?? 0) + 1 }
+      else if (/submission|sub\(/i.test(parsed.method)) rec.winsBySubmission = (rec.winsBySubmission ?? 0) + 1
+      else if (/decision|points?/i.test(parsed.method)) rec.winsByDecision = (rec.winsByDecision ?? 0) + 1
       counted = true
     } else if (parsed.result === 'loss') {
       rec.losses++
+      if (/TKO|\bKO\b/i.test(parsed.method)) rec.lossesByKnockout = (rec.lossesByKnockout ?? 0) + 1
+      else if (/submission|sub\(/i.test(parsed.method)) rec.lossesBySubmission = (rec.lossesBySubmission ?? 0) + 1
+      else if (/decision|points?/i.test(parsed.method)) rec.lossesByDecision = (rec.lossesByDecision ?? 0) + 1
+      else if (/disqual/i.test(parsed.method)) rec.lossesByDisqualification = (rec.lossesByDisqualification ?? 0) + 1
       counted = true
     } else if (parsed.result === 'draw') {
       rec.draws++

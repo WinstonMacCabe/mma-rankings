@@ -31,6 +31,7 @@ export interface SportRecord {
   kos: number
   winsBySubmission?: number
   winsByDecision?: number
+  winsByKnockout?: number
   losses: number
   lossesByKnockout?: number
   lossesBySubmission?: number
