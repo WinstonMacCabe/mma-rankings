@@ -1107,10 +1107,12 @@ async function main() {
       })
     }
 
-    const mmaRankings = rankings as { sports?: unknown }
-    const isMma = typeof mmaRankings.sports === 'object' && mmaRankings.sports !== null
+    // Promotion/event pages are useful for every sport roster, not only the
+    // main MMA list. The detector still uses its explicit source allowlist and
+    // verifies the fighter on the individual event page before emitting a row.
+    const enablePromotionScan = true
     try {
-      const wikiRows = await scanFighterFromWikipedia(fighter, ref, { mmaOnly: isMma, pastDays: WIKI_PAST_DAYS })
+      const wikiRows = await scanFighterFromWikipedia(fighter, ref, { mmaOnly: enablePromotionScan, pastDays: WIKI_PAST_DAYS })
       entries.push(...wikiRows)
     } catch (err) {
       // A Wikipedia outage/rate limit must never sink the whole update; news
