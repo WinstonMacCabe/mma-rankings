@@ -484,6 +484,49 @@ function opponentLinkedAfterFighter(wikitext: string, fighter: WikiRosterFighter
   return null
 }
 
+function eventPageOpponent(wikitext: string, fighter: WikiRosterFighter): string | null {
+  const clean = fighter.clean.toLowerCase()
+  const surname = clean.split(/\s+/).pop() ?? clean
+  // Wikipedia's MMA event-card templates keep both competitors in one bout
+  // block. Prefer this structured source over surrounding event prose/citation
+  // links, which can mention other fighters on the card.
+  const boutRe = /\{\{\s*MMAevent\s+bout\b([\s\S]*?)(?=\{\{\s*MMAevent\s+(?:bout|end)\b|$)/gi
+  let bout: RegExpExecArray | null
+  while ((bout = boutRe.exec(wikitext)) !== null) {
+    const block = bout[1]!
+    if (!block.toLowerCase().includes(clean) && !block.toLowerCase().includes(surname)) continue
+    const escaped = fighter.clean.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '[ _-]+')
+    const cardMatch = new RegExp(`\\[\\[${escaped}(?:\\|[^\\]]+)?\\]\\][\\s\\S]{0,100}?\\|\\s*vs\\.?\\s*\\|[\\s\\S]{0,100}?\\[\\[([^\\]|]+)`, 'i').exec(block)
+    if (cardMatch && looksLikeOpponent(cardMatch[1]!.trim(), fighter.clean)) return cardMatch[1]!.trim()
+    const vsCell = /\|\s*vs\.?\s*(?:\|\s*|\n\|\s*)([\s\S]*?)(?=\n\||$)/i.exec(block)?.[1]
+    if (vsCell) {
+      const plain = stripWikiMarkup(vsCell).replace(/\{\{[^{}]*\}\}/g, ' ').replace(/\s+/g, ' ').trim()
+      const name = /([A-Z][\p{L}'-]+(?:\s+[A-Z][\p{L}'-]+){1,3})/u.exec(plain)?.[1]
+      if (name && looksLikeOpponent(name, fighter.clean)) return name
+    }
+    const candidates = [...block.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)]
+      .map(m => stripWikiMarkup(m[1]!).trim())
+      .filter(candidate => looksLikeOpponent(candidate, fighter.clean))
+    if (candidates.length > 0) return candidates[candidates.length - 1]!
+  }
+  const chunks = wikitext.split(/\n\s*\n/).filter(chunk => {
+    const low = stripWikiMarkup(chunk).toLowerCase()
+    return low.includes(clean) || low.includes(surname)
+  })
+  for (const raw of chunks) {
+    const sentence = stripToProse(raw)
+    const low = sentence.toLowerCase()
+    if (!low.includes(clean) && !low.includes(surname)) continue
+    const links = [...sentence.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)]
+      .map(m => stripWikiMarkup(m[1]!).trim())
+      .filter(candidate => looksLikeOpponent(candidate, fighter.clean))
+    if (links.length > 0 && /\b(?:between|against|face|fight|bout|scheduled|versus|vs\.?)\b/i.test(sentence)) {
+      return links[links.length - 1]!
+    }
+  }
+  return null
+}
+
 // ---------- Detector 1: fighter-page prose ----------
 // Look for sentences like:
 //   "Evloev is scheduled to challenge Alexander Volkanovski on October 24, 2026 at UFC 333."
@@ -924,9 +967,10 @@ export async function scheduledInPromotionEvents(
       if (fighterAt < 0) continue
       const nearby = eventText.slice(Math.max(0, fighterAt - 300), fighterAt + clean.length + 300)
       if (!/\b(?:vs\.?|versus|opponent|bout|fight|challenger|champion)\b/i.test(nearby)) continue
+      const eventOpponent = eventPageOpponent(eventWiki, fighter)
       const announced = scheduledInProse(eventWiki, fighter, ref)[0]
       if (announced?.matchup) {
-        const linkedOpponent = opponentLinkedAfterFighter(eventWiki, fighter)
+        const linkedOpponent = eventOpponent ?? opponentLinkedAfterFighter(eventWiki, fighter)
         if (linkedOpponent) {
           announced.opponent = linkedOpponent
           announced.matchup = `${fighter.name} vs ${linkedOpponent}`
@@ -998,12 +1042,28 @@ export async function scanFighterFromWikipedia(
     out.push(...promo.entries)
   }
 
+  // Event cards are the authoritative source for the opponent. Revalidate
+  // those rows once more before the date merge so an earlier fighter-page
+  // prose result cannot win with a stale/other-card opponent.
+  for (const entry of out.filter(e => e.source.startsWith('Wikipedia (event page:'))) {
+    const title = entry.url.split('/wiki/')[1]?.replace(/_/g, ' ')
+    if (!title) continue
+    const eventWiki = await fetchPageWikitext(title)
+    const opponent = eventWiki ? eventPageOpponent(eventWiki, fighter) : null
+    if (opponent) {
+      entry.opponent = opponent
+      entry.matchup = `${fighter.name} vs ${opponent}`
+      entry.headline = `${fighter.name} vs ${opponent} on ${title} (${entry.date})`
+    }
+  }
+
   // Dedupe wiki rows within a single fighter by date (prose/record win over the
   // promo event-list row for the same date). Keeps the email clean when the same
   // booking is detected both in the fighter prose and on the promotion event page.
   const seenDates = new Map<string, WikiScheduledEntry>()
   for (const e of out) {
-    if (!seenDates.has(e.date)) seenDates.set(e.date, e)
+    const existing = seenDates.get(e.date)
+    if (!existing || e.source.startsWith('Wikipedia (event page:')) seenDates.set(e.date, e)
   }
   return Array.from(seenDates.values())
 }
