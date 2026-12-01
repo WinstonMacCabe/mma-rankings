@@ -82,6 +82,7 @@ function StatDivider() {
 }
 
 function RecordBreakdown({ fighter }: { fighter: BoxerRecord }) {
+  const koPct = fighter.wins > 0 ? `${((fighter.kos / fighter.wins) * 100).toFixed(0)}%` : '0%'
   const rows = [
     ['Wins', fighter.wins],
     ['By knockout', fighter.kos],
@@ -94,8 +95,9 @@ function RecordBreakdown({ fighter }: { fighter: BoxerRecord }) {
     ['Losses by disqualification', fighter.lossesByDisqualification],
     ['Draws', fighter.draws],
     ['No contests', fighter.noContests],
+    ['KO %', koPct],
   ].filter(([, value]) => value !== undefined)
-  return <div className="mt-5 grid w-full grid-cols-2 items-center justify-items-center gap-x-4 gap-y-4 sm:grid-cols-3">{rows.map(([label, value]) => <Stat key={String(label)} value={String(value)} label={String(label)} />)}</div>
+  return <div className="mt-5 flex w-full flex-wrap items-center justify-center">{rows.map(([label, value]) => <div key={String(label)} className="flex basis-1/2 justify-center py-2 sm:basis-1/3"><Stat value={String(value)} label={String(label)} /></div>)}</div>
 }
 
 function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord; rank: number; isWorst?: boolean; isBest?: boolean }) {
@@ -121,7 +123,6 @@ function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord;
   }, [])
 
   const displayName = cleanName(fighter.name)
-  const koPct = fighter.wins > 0 ? ((fighter.kos / fighter.wins) * 100).toFixed(0) : '0'
   const flag = getCountryFlag(fighter.nationality)
   const flagUrl = getCountryFlagUrl(fighter.nationality)
   const hasImage = Boolean(fighter.imageUrl && !imgError)
@@ -196,7 +197,7 @@ function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord;
                 <StatDivider />
                 <Stat value={String(fighter.total)} label="Fights" />
               </>
-            ) : <Stat value={`${koPct}%`} label="KO %" />}
+            ) : null}
           </div>
           <RecordBreakdown fighter={fighter} />
 
