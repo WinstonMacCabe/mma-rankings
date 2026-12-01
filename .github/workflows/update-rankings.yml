@@ -57,7 +57,11 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m 'chore: update mma rankings and fight news [skip ci]'
-            git push
+            # A manual deploy or another workflow may have advanced main after
+            # checkout. Rebase the generated snapshot before publishing it.
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
 
       - name: Build and Deploy to Vercel
