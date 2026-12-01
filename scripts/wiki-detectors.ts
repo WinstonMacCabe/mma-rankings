@@ -542,6 +542,12 @@ export function scheduledInProse(
       const headline = stripWikiMarkup(announcement).replace(/\s+/g, ' ').trim().slice(0, 200)
       if (!headline) continue
       const opponent = opponentFromSentence(announcement, fighter.clean)
+      // Do not turn historical recaps or announcement dates into bookings.
+      // These patterns commonly contain a future-looking yearless date but no
+      // opponent tied to the actual bout (e.g. "announced the fight on ...").
+      if (!opponent && /\b(?:made|completed|finished)\b[^.]{0,80}\b(?:defen[cs]e|fight|bout)\b/i.test(context)) continue
+      if (!opponent && /\b(?:announced|revealed)\s+(?:the|their|his|her)\s+fight\s+on\b/i.test(context)) continue
+      if (!opponent && /\bfight\s+was\s+(?:subsequently\s+)?rescheduled\s+for\b/i.test(context)) continue
       const matchup = opponent ? `${fighter.clean} vs ${opponent}` : undefined
 
       const entry: WikiScheduledEntry = {
