@@ -95,7 +95,7 @@ function RecordBreakdown({ fighter }: { fighter: BoxerRecord }) {
     ['Draws', fighter.draws],
     ['No contests', fighter.noContests],
   ].filter(([, value]) => value !== undefined)
-  return <div className="mt-4 grid w-full grid-cols-2 gap-x-4 gap-y-1 border-t border-black/10 pt-3 text-left text-[11px]">{rows.map(([label, value]) => <div key={String(label)} className="flex justify-between gap-2"><span className="text-[#6e6e73]">{label}</span><span>{value}</span></div>)}</div>
+  return <div className="mt-5 flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-4">{rows.map(([label, value], index) => <span key={String(label)} className="contents">{index > 0 && <StatDivider />}<Stat value={String(value)} label={String(label)} /></span>)}</div>
 }
 
 function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord; rank: number; isWorst?: boolean; isBest?: boolean }) {
