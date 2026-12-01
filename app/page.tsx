@@ -188,7 +188,7 @@ function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord;
             {fighter.weightClass || ''}
           </p>
 
-          <div className="mt-auto flex min-h-[48px] items-center justify-center gap-3 pt-4">
+          <div className="mt-4 flex min-h-[48px] items-center justify-center gap-3">
             {flagUrl ? (
               <img src={flagUrl} alt="" className="h-7 w-10 object-cover" />
             ) : flag ? (
