@@ -121,6 +121,7 @@ function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord;
   }, [])
 
   const displayName = cleanName(fighter.name)
+  const koPct = fighter.wins > 0 ? ((fighter.kos / fighter.wins) * 100).toFixed(0) : '0'
   const flag = getCountryFlag(fighter.nationality)
   const flagUrl = getCountryFlagUrl(fighter.nationality)
   const hasImage = Boolean(fighter.imageUrl && !imgError)
@@ -195,7 +196,7 @@ function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord;
                 <StatDivider />
                 <Stat value={String(fighter.total)} label="Fights" />
               </>
-            ) : null}
+            ) : <Stat value={`${koPct}%`} label="KO %" />}
           </div>
           <RecordBreakdown fighter={fighter} />
 
