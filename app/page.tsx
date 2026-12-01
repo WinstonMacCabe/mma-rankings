@@ -177,10 +177,8 @@ function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord;
             <span className="text-[34px] font-semibold uppercase leading-none tracking-[0.04em] text-[#1d1d1f]">
               {rank === 1 ? '#1' : rank === 2 ? '#2' : rank === 3 ? '#3' : `#${rank}`}
             </span>
-          </div>
-          <div className="absolute left-0 right-0 top-[52px] flex h-5 items-center justify-center text-[16px]">
-            {rankChange > 0 && <span className="text-[#1d7d33]">▲ {rankChange}</span>}
-            {rankChange < 0 && <span className="text-[#c22d2d]">▼ {-rankChange}</span>}
+            {rankChange > 0 && <span className="text-[16px] text-[#1d7d33]">▲ {rankChange}</span>}
+            {rankChange < 0 && <span className="text-[16px] text-[#c22d2d]">▼ {-rankChange}</span>}
           </div>
 
           <h2 className="mt-2.5 text-[22px] font-bold uppercase leading-snug tracking-[0.05em] text-[#1d1d1f]">{displayName}</h2>
