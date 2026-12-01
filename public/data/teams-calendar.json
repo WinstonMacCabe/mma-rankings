@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:56:44.766Z",
+  "generatedAt": "2026-12-01T02:12:27.226Z",
   "windowDays": 90,
   "teams": [
     {
@@ -7,7 +7,7 @@
       "name": "New England Patriots",
       "short": "Patriots",
       "label": "NFL",
-      "count": 7,
+      "count": 6,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 9,
+      "count": 10,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "name": "Manchester City",
       "short": "Man City",
       "label": "Soccer",
-      "count": 16,
+      "count": 15,
       "ok": true
     },
     {
@@ -55,7 +55,7 @@
       "name": "Cagliari",
       "short": "Cagliari",
       "label": "Soccer",
-      "count": 13,
+      "count": 14,
       "ok": true
     },
     {
@@ -71,7 +71,7 @@
       "name": "AS Monaco",
       "short": "Monaco",
       "label": "Soccer",
-      "count": 11,
+      "count": 10,
       "ok": true
     },
     {
@@ -79,7 +79,7 @@
       "name": "Málaga CF",
       "short": "Malaga",
       "label": "Soccer",
-      "count": 11,
+      "count": 12,
       "ok": true
     },
     {
@@ -101,82 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-11-29-lyon-as-monaco",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T19:45Z",
-      "home": "Lyon",
-      "away": "AS Monaco",
-      "homeShort": "LYON",
-      "awayShort": "Monaco",
-      "competition": "Ligue 1",
-      "venue": "Groupama Stadium",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "as-monaco"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-11-29-toronto-raptors-denver-nuggets",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T23:00Z",
-      "home": "Toronto Raptors",
-      "away": "Denver Nuggets",
-      "homeShort": "Raptors",
-      "awayShort": "Nuggets",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-11-29-los-angeles-chargers-new-england-patriots",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T21:05Z",
-      "home": "Los Angeles Chargers",
-      "away": "New England Patriots",
-      "homeShort": "Chargers",
-      "awayShort": "Patriots",
-      "competition": "NFL",
-      "venue": "SoFi Stadium",
-      "teamKeys": [
-        "patriots"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "patriots"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-11-29-arsenal-manchester-city",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T16:30Z",
-      "home": "Arsenal",
-      "away": "Manchester City",
-      "homeShort": "ARS",
-      "awayShort": "Man City",
-      "competition": "Premier League",
-      "venue": "Emirates Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "man-city"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-11-30-nashville-predators-ottawa-senators",
       "date": "2026-11-30",
@@ -829,7 +753,7 @@
     {
       "id": "2026-12-20-rayo-vallecano-m-laga",
       "date": "2026-12-20",
-      "kickoff": "2026-12-20T20:00Z",
+      "kickoff": "2026-12-20T13:00Z",
       "home": "Rayo Vallecano",
       "away": "Málaga",
       "homeShort": "RAY",
@@ -3142,6 +3066,82 @@
       "awayKeys": [
         "man-city"
       ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-28-m-laga-atl-tico-madrid",
+      "date": "2027-02-28",
+      "kickoff": "2027-02-28T20:00Z",
+      "home": "Málaga",
+      "away": "Atlético Madrid",
+      "homeShort": "Malaga",
+      "awayShort": "ATM",
+      "competition": "La Liga",
+      "venue": "La Rosaleda",
+      "teamKeys": [
+        "malaga"
+      ],
+      "homeKeys": [
+        "malaga"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-28-atlanta-braves-toronto-blue-jays",
+      "date": "2027-02-28",
+      "kickoff": "2027-02-28T18:05:00Z",
+      "home": "Atlanta Braves",
+      "away": "Toronto Blue Jays",
+      "homeShort": "ATL",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "CoolToday Park",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-02-28-indiana-pacers-toronto-raptors",
+      "date": "2027-02-28",
+      "kickoff": "2027-02-28T21:00Z",
+      "home": "Indiana Pacers",
+      "away": "Toronto Raptors",
+      "homeShort": "Pacers",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Gainbridge Fieldhouse",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-28-cagliari-udinese",
+      "date": "2027-02-28",
+      "kickoff": "2027-02-28T20:00Z",
+      "home": "Cagliari",
+      "away": "Udinese",
+      "homeShort": "Cagliari",
+      "awayShort": "UDI",
+      "competition": "Serie A",
+      "venue": "Unipol Domus",
+      "teamKeys": [
+        "cagliari"
+      ],
+      "homeKeys": [
+        "cagliari"
+      ],
+      "awayKeys": [],
       "source": "ESPN"
     }
   ]

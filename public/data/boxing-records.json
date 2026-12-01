@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-11-30T00:43:02.740Z",
+  "lastUpdated": "2026-12-01T01:58:15.209Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
-      "kos": 0,
+      "kos": 17,
       "losses": 18,
       "draws": 0,
       "noContests": 0,
@@ -40,7 +40,7 @@
     },
     "Austin Arnett": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -66,7 +66,7 @@
     },
     "Chris Barnett": {
       "wins": 2,
-      "kos": 0,
+      "kos": 1,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -79,7 +79,7 @@
     },
     "Reggie Barnett Jr.": {
       "wins": 6,
-      "kos": 0,
+      "kos": 2,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -140,7 +140,7 @@
     },
     "Randy Blake": {
       "wins": 2,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -202,7 +202,7 @@
     },
     "Johnny Case": {
       "wins": 5,
-      "kos": 0,
+      "kos": 4,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -214,7 +214,7 @@
     },
     "Kit Cope": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 1,
@@ -239,7 +239,7 @@
     },
     "Jeff Curran": {
       "wins": 2,
-      "kos": 0,
+      "kos": 2,
       "losses": 2,
       "draws": 1,
       "noContests": 0,
@@ -251,7 +251,7 @@
     },
     "LaVerne Clark": {
       "wins": 14,
-      "kos": 0,
+      "kos": 9,
       "losses": 18,
       "draws": 1,
       "noContests": 0,
@@ -263,7 +263,7 @@
     },
     "Dewey Cooper": {
       "wins": 19,
-      "kos": 0,
+      "kos": 11,
       "losses": 3,
       "draws": 3,
       "noContests": 0,
@@ -275,7 +275,7 @@
     },
     "T. J. Cook": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -287,7 +287,7 @@
     },
     "Clay Collard": {
       "wins": 9,
-      "kos": 0,
+      "kos": 4,
       "losses": 6,
       "draws": 3,
       "noContests": 0,
@@ -299,7 +299,7 @@
     },
     "Rashad Coulter": {
       "wins": 5,
-      "kos": 0,
+      "kos": 3,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -337,7 +337,7 @@
     },
     "Marcus Davis": {
       "wins": 17,
-      "kos": 0,
+      "kos": 12,
       "losses": 1,
       "draws": 2,
       "noContests": 0,
@@ -376,7 +376,7 @@
     },
     "Mike Davis (fighter)": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -401,7 +401,7 @@
     },
     "Chris Curtis (fighter)": {
       "wins": 2,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -413,7 +413,7 @@
     },
     "Yves Edwards": {
       "wins": 2,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -426,7 +426,7 @@
     },
     "Eric Esch": {
       "wins": 77,
-      "kos": 0,
+      "kos": 58,
       "losses": 10,
       "draws": 4,
       "noContests": 0,
@@ -451,7 +451,7 @@
     },
     "Don Frye": {
       "wins": 2,
-      "kos": 0,
+      "kos": 2,
       "losses": 5,
       "draws": 1,
       "noContests": 0,
@@ -463,7 +463,7 @@
     },
     "Travis Fulton": {
       "wins": 25,
-      "kos": 0,
+      "kos": 23,
       "losses": 48,
       "draws": 2,
       "noContests": 0,
@@ -488,7 +488,7 @@
     },
     "Anthony Gomez": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -525,7 +525,7 @@
     },
     "Greg Hardy": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -561,7 +561,7 @@
     },
     "Marcus Hicks": {
       "wins": 5,
-      "kos": 0,
+      "kos": 2,
       "losses": 4,
       "draws": 1,
       "noContests": 0,
@@ -586,7 +586,7 @@
     },
     "Clint Hester": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 3,
       "draws": 1,
       "noContests": 0,
@@ -598,7 +598,7 @@
     },
     "Jeremy Horn": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -649,7 +649,7 @@
     },
     "Charles Johnson (fighter)": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 5,
       "draws": 4,
       "noContests": 0,
@@ -661,7 +661,7 @@
     },
     "Mike Kyle": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 3,
       "draws": 1,
       "noContests": 0,
@@ -674,7 +674,7 @@
     },
     "Chris Lytle": {
       "wins": 13,
-      "kos": 0,
+      "kos": 7,
       "losses": 1,
       "draws": 1,
       "noContests": 0,
@@ -687,7 +687,7 @@
     },
     "Imamu Mayfield": {
       "wins": 26,
-      "kos": 0,
+      "kos": 19,
       "losses": 10,
       "draws": 3,
       "noContests": 0,
@@ -699,7 +699,7 @@
     },
     "Terry Martin (fighter)": {
       "wins": 5,
-      "kos": 0,
+      "kos": 5,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -748,7 +748,7 @@
     },
     "Ray Mercer": {
       "wins": 36,
-      "kos": 0,
+      "kos": 26,
       "losses": 7,
       "draws": 1,
       "noContests": 0,
@@ -799,7 +799,7 @@
     },
     "Curtis Millender": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -812,7 +812,7 @@
     },
     "Jeff Monson": {
       "wins": 2,
-      "kos": 0,
+      "kos": 2,
       "losses": 1,
       "draws": 1,
       "noContests": 0,
@@ -838,7 +838,7 @@
     },
     "Mighty Mo (kickboxer)": {
       "wins": 2,
-      "kos": 0,
+      "kos": 2,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -851,7 +851,7 @@
     },
     "John Moraga": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -876,7 +876,7 @@
     },
     "Alex Nicholson (fighter)": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -913,7 +913,7 @@
     },
     "Nam Phan": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 8,
       "draws": 1,
       "noContests": 0,
@@ -925,7 +925,7 @@
     },
     "K.J. Noons": {
       "wins": 11,
-      "kos": 0,
+      "kos": 5,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -974,7 +974,7 @@
     },
     "Rolando Perez": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -1048,7 +1048,7 @@
     },
     "Rick Roufus": {
       "wins": 13,
-      "kos": 0,
+      "kos": 11,
       "losses": 5,
       "draws": 1,
       "noContests": 0,
@@ -1059,7 +1059,7 @@
     },
     "Ricco Rodriguez": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -1085,7 +1085,7 @@
     },
     "Kevin Rosier": {
       "wins": 7,
-      "kos": 0,
+      "kos": 6,
       "losses": 17,
       "draws": 0,
       "noContests": 0,
@@ -1121,7 +1121,7 @@
     },
     "Joe Schilling": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 1,
       "noContests": 0,
@@ -1147,7 +1147,7 @@
     },
     "Patrick Smith (fighter)": {
       "wins": 5,
-      "kos": 0,
+      "kos": 4,
       "losses": 11,
       "draws": 2,
       "noContests": 0,
@@ -1197,7 +1197,7 @@
     },
     "Tra Telligman": {
       "wins": 4,
-      "kos": 0,
+      "kos": 3,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -1259,7 +1259,7 @@
     },
     "Anthony Taylor (fighter)": {
       "wins": 7,
-      "kos": 0,
+      "kos": 3,
       "losses": 8,
       "draws": 0,
       "noContests": 0,
@@ -1271,7 +1271,7 @@
     },
     "James Vick": {
       "wins": 2,
-      "kos": 0,
+      "kos": 2,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -1283,7 +1283,7 @@
     },
     "James Warring": {
       "wins": 18,
-      "kos": 0,
+      "kos": 11,
       "losses": 4,
       "draws": 1,
       "noContests": 0,
@@ -1295,7 +1295,7 @@
     },
     "Jeremy Williams (boxer)": {
       "wins": 43,
-      "kos": 0,
+      "kos": 35,
       "losses": 5,
       "draws": 1,
       "noContests": 0,
@@ -1320,7 +1320,7 @@
     },
     "Luke Zachrich": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -1344,7 +1344,7 @@
     },
     "Peter Graham (fighter)": {
       "wins": 11,
-      "kos": 0,
+      "kos": 5,
       "losses": 4,
       "draws": 1,
       "noContests": 0,
@@ -1368,7 +1368,7 @@
     },
     "Ben Edwards (kickboxer)": {
       "wins": 4,
-      "kos": 0,
+      "kos": 4,
       "losses": 0,
       "draws": 1,
       "noContests": 0,
@@ -1380,7 +1380,7 @@
     },
     "Lucas Browne": {
       "wins": 32,
-      "kos": 0,
+      "kos": 27,
       "losses": 7,
       "draws": 0,
       "noContests": 0,
@@ -1405,7 +1405,7 @@
     },
     "Rob Powdrill": {
       "wins": 6,
-      "kos": 0,
+      "kos": 1,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -1417,7 +1417,7 @@
     },
     "Demsey McKean": {
       "wins": 25,
-      "kos": 0,
+      "kos": 17,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -1481,7 +1481,7 @@
     },
     "Tai Tuivasa": {
       "wins": 5,
-      "kos": 0,
+      "kos": 3,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -1494,7 +1494,7 @@
     },
     "Roberto Soldić": {
       "wins": 4,
-      "kos": 0,
+      "kos": 4,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -1545,7 +1545,7 @@
     },
     "Fábio Maldonado": {
       "wins": 30,
-      "kos": 0,
+      "kos": 29,
       "losses": 11,
       "draws": 0,
       "noContests": 0,
@@ -1583,7 +1583,7 @@
     },
     "Anderson Silva": {
       "wins": 4,
-      "kos": 0,
+      "kos": 3,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -1596,7 +1596,7 @@
     },
     "Assuério Silva": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -1672,7 +1672,7 @@
     },
     "Ross Pearson": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -1698,7 +1698,7 @@
     },
     "Danny Roberts (fighter)": {
       "wins": 3,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -1748,7 +1748,7 @@
     },
     "Adam Braidwood": {
       "wins": 14,
-      "kos": 0,
+      "kos": 13,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -1785,7 +1785,7 @@
     },
     "Steve Bossé": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -1836,7 +1836,7 @@
     },
     "Tim Hague": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -1848,7 +1848,7 @@
     },
     "Nick Ring": {
       "wins": 5,
-      "kos": 0,
+      "kos": 2,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -1872,7 +1872,7 @@
     },
     "Qiu Jianliang": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -1935,7 +1935,7 @@
     },
     "Waldo Cortes-Acosta": {
       "wins": 6,
-      "kos": 0,
+      "kos": 3,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -1973,7 +1973,7 @@
     },
     "Tyrone Spong": {
       "wins": 14,
-      "kos": 0,
+      "kos": 13,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -1986,7 +1986,7 @@
     },
     "Rodney Glunder": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -1998,7 +1998,7 @@
     },
     "Perry Ubeda": {
       "wins": 3,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -2024,7 +2024,7 @@
     },
     "Jérôme Le Banner": {
       "wins": 6,
-      "kos": 0,
+      "kos": 5,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -2036,7 +2036,7 @@
     },
     "Grégory Tony": {
       "wins": 22,
-      "kos": 0,
+      "kos": 16,
       "losses": 7,
       "draws": 0,
       "noContests": 0,
@@ -2060,7 +2060,7 @@
     },
     "Salahdine Parnasse": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -2073,7 +2073,7 @@
     },
     "Alessio Sakara": {
       "wins": 8,
-      "kos": 0,
+      "kos": 6,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -2099,7 +2099,7 @@
     },
     "Joseph Duffy (fighter)": {
       "wins": 7,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -2124,7 +2124,7 @@
     },
     "Hiromitsu Miura": {
       "wins": 9,
-      "kos": 0,
+      "kos": 5,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -2136,7 +2136,7 @@
     },
     "Yōsuke Nishijima": {
       "wins": 24,
-      "kos": 0,
+      "kos": 15,
       "losses": 2,
       "draws": 1,
       "noContests": 0,
@@ -2148,7 +2148,7 @@
     },
     "Tenshin Nasukawa": {
       "wins": 8,
-      "kos": 0,
+      "kos": 3,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -2161,7 +2161,7 @@
     },
     "Tatsuki Shinotsuka": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -2174,7 +2174,7 @@
     },
     "Kazuhisa Watanabe": {
       "wins": 15,
-      "kos": 0,
+      "kos": 8,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -2211,7 +2211,7 @@
     },
     "Mark Hunt": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 2,
       "draws": 1,
       "noContests": 0,
@@ -2224,7 +2224,7 @@
     },
     "Ray Sefo": {
       "wins": 5,
-      "kos": 0,
+      "kos": 4,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -2237,7 +2237,7 @@
     },
     "Antz Nansen": {
       "wins": 4,
-      "kos": 0,
+      "kos": 1,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -2249,7 +2249,7 @@
     },
     "Israel Adesanya": {
       "wins": 5,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -2262,7 +2262,7 @@
     },
     "Youssef Zalal": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -2324,7 +2324,7 @@
     },
     "Andy Ologun": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -2336,7 +2336,7 @@
     },
     "Izu Ugonoh": {
       "wins": 18,
-      "kos": 0,
+      "kos": 15,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -2349,7 +2349,7 @@
     },
     "Krzysztof Głowacki": {
       "wins": 32,
-      "kos": 0,
+      "kos": 20,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -2374,7 +2374,7 @@
     },
     "Junior Tafa": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 1,
       "noContests": 0,
@@ -2386,7 +2386,7 @@
     },
     "Przemysław Saleta": {
       "wins": 44,
-      "kos": 0,
+      "kos": 21,
       "losses": 8,
       "draws": 0,
       "noContests": 0,
@@ -2399,7 +2399,7 @@
     },
     "Artur Szpilka": {
       "wins": 24,
-      "kos": 0,
+      "kos": 16,
       "losses": 5,
       "draws": 0,
       "noContests": 0,
@@ -2425,7 +2425,7 @@
     },
     "Tomasz Sarara": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -2437,7 +2437,7 @@
     },
     "Mateusz Kubiszyn": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -2486,7 +2486,7 @@
     },
     "Viacheslav Datsik": {
       "wins": 6,
-      "kos": 0,
+      "kos": 4,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -2499,7 +2499,7 @@
     },
     "Denis Grachev (fighter)": {
       "wins": 20,
-      "kos": 0,
+      "kos": 11,
       "losses": 17,
       "draws": 1,
       "noContests": 0,
@@ -2511,7 +2511,7 @@
     },
     "Bogdan Stoica": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -2574,7 +2574,7 @@
     },
     "Roman Zentsov": {
       "wins": 2,
-      "kos": 0,
+      "kos": 2,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -2587,7 +2587,7 @@
     },
     "Alexander Ustinov": {
       "wins": 36,
-      "kos": 0,
+      "kos": 27,
       "losses": 6,
       "draws": 1,
       "noContests": 0,
@@ -2625,7 +2625,7 @@
     },
     "Mike Bernardo": {
       "wins": 11,
-      "kos": 0,
+      "kos": 9,
       "losses": 1,
       "draws": 1,
       "noContests": 0,
@@ -2637,7 +2637,7 @@
     },
     "Jan Nortje": {
       "wins": 11,
-      "kos": 0,
+      "kos": 10,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -2674,7 +2674,7 @@
     },
     "Yodsanan Sor Nanthachai": {
       "wins": 56,
-      "kos": 0,
+      "kos": 45,
       "losses": 3,
       "draws": 1,
       "noContests": 0,
@@ -2687,7 +2687,7 @@
     },
     "Yokthai Sithoar": {
       "wins": 28,
-      "kos": 0,
+      "kos": 17,
       "losses": 6,
       "draws": 3,
       "noContests": 0,
@@ -2699,7 +2699,7 @@
     },
     "Amanda Brundage": {
       "wins": 2,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -2707,6 +2707,28 @@
       "nationality": "U.S.",
       "weightClass": "Strawweight",
       "birthDate": "1991-10-22",
+      "gender": "female"
+    },
+    "Lisa Ellis (martial artist)": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "birthDate": "1982-11-15",
+      "gender": "female"
+    },
+    "Jodie Esquibel": {
+      "wins": 7,
+      "kos": 2,
+      "losses": 7,
+      "draws": 1,
+      "noContests": 0,
+      "total": 15,
+      "nationality": "U.S.",
+      "weightClass": "Strawweight",
+      "birthDate": "1986-05-07",
       "gender": "female"
     },
     "Nursulton Ruziboev": {
@@ -2724,7 +2746,7 @@
     },
     "Holly Holm": {
       "wins": 34,
-      "kos": 0,
+      "kos": 9,
       "losses": 4,
       "draws": 3,
       "noContests": 0,
@@ -2735,9 +2757,21 @@
       "birthDate": "1981",
       "gender": "female"
     },
+    "Kathy Long": {
+      "wins": 2,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 3,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kathy_Long.jpg",
+      "birthDate": "1964",
+      "gender": "female"
+    },
     "Felice Herrig": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -2746,16 +2780,6 @@
       "weightClass": "Strawweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Felice_Herrig_at_UFC_229.jpg",
       "birthDate": "1984-09-18",
-      "gender": "female"
-    },
-    "Lisa Ellis (martial artist)": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "birthDate": "1982-11-15",
       "gender": "female"
     },
     "Ana Julaton": {
@@ -2769,18 +2793,6 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ana_Julaton_(cropped).jpg",
       "birthDate": "1983-11-28",
-      "gender": "female"
-    },
-    "Jodie Esquibel": {
-      "wins": 7,
-      "kos": 0,
-      "losses": 7,
-      "draws": 1,
-      "noContests": 0,
-      "total": 15,
-      "nationality": "U.S.",
-      "weightClass": "Strawweight",
-      "birthDate": "1986-05-07",
       "gender": "female"
     },
     "Justine Kish": {
@@ -2797,7 +2809,7 @@
     },
     "Heather Hardy": {
       "wins": 24,
-      "kos": 0,
+      "kos": 4,
       "losses": 3,
       "draws": 0,
       "noContests": 1,
@@ -2809,7 +2821,7 @@
     },
     "Ava Knight": {
       "wins": 20,
-      "kos": 0,
+      "kos": 5,
       "losses": 2,
       "draws": 5,
       "noContests": 0,
@@ -2834,7 +2846,7 @@
     },
     "Martha Salazar": {
       "wins": 13,
-      "kos": 0,
+      "kos": 3,
       "losses": 5,
       "draws": 0,
       "noContests": 0,
@@ -2846,7 +2858,7 @@
     },
     "Elena Reid": {
       "wins": 19,
-      "kos": 0,
+      "kos": 5,
       "losses": 6,
       "draws": 6,
       "noContests": 0,
@@ -2854,18 +2866,6 @@
       "nationality": "Arizona",
       "weightClass": "Strawweight",
       "birthDate": "1981",
-      "gender": "female"
-    },
-    "Kathy Long": {
-      "wins": 2,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kathy_Long.jpg",
-      "birthDate": "1964",
       "gender": "female"
     },
     "Claressa Shields": {
@@ -2896,7 +2896,7 @@
     },
     "Miriam Nakamoto": {
       "wins": 2,
-      "kos": 0,
+      "kos": 1,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -2956,7 +2956,7 @@
     },
     "Arlene Blencowe": {
       "wins": 4,
-      "kos": 0,
+      "kos": 2,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -2993,7 +2993,7 @@
     },
     "Shelby Walker": {
       "wins": 7,
-      "kos": 0,
+      "kos": 6,
       "losses": 6,
       "draws": 1,
       "noContests": 0,
@@ -3054,7 +3054,7 @@
     },
     "Jennifer Maia": {
       "wins": 3,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -3067,7 +3067,7 @@
     },
     "Michele Aboro": {
       "wins": 21,
-      "kos": 0,
+      "kos": 12,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -3079,7 +3079,7 @@
     },
     "Jessica Rakoczy": {
       "wins": 33,
-      "kos": 0,
+      "kos": 12,
       "losses": 3,
       "draws": 0,
       "noContests": 1,
@@ -3091,7 +3091,7 @@
     },
     "Duda Yankovich": {
       "wins": 11,
-      "kos": 0,
+      "kos": 5,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -3104,7 +3104,7 @@
     },
     "Lindsay Garbatt": {
       "wins": 8,
-      "kos": 0,
+      "kos": 3,
       "losses": 7,
       "draws": 0,
       "noContests": 0,
@@ -3129,7 +3129,7 @@
     },
     "Jujeath Nagaowa": {
       "wins": 13,
-      "kos": 0,
+      "kos": 8,
       "losses": 19,
       "draws": 1,
       "noContests": 0,
@@ -3163,6 +3163,18 @@
       "birthDate": "1967",
       "gender": "female"
     },
+    "Emiko Raika": {
+      "wins": 25,
+      "kos": 10,
+      "losses": 8,
+      "draws": 1,
+      "noContests": 0,
+      "total": 34,
+      "nationality": "Japanese",
+      "weightClass": "Lightweight",
+      "birthDate": "1975",
+      "gender": "female"
+    },
     "Rena Kubota": {
       "wins": 35,
       "kos": 11,
@@ -3187,21 +3199,9 @@
       "birthDate": "1980",
       "gender": "female"
     },
-    "Emiko Raika": {
-      "wins": 25,
-      "kos": 0,
-      "losses": 8,
-      "draws": 1,
-      "noContests": 0,
-      "total": 34,
-      "nationality": "Japanese",
-      "weightClass": "Lightweight",
-      "birthDate": "1975",
-      "gender": "female"
-    },
     "Sexy Star": {
       "wins": 5,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -3248,7 +3248,7 @@
     },
     "Valentina Shevchenko": {
       "wins": 2,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -3257,6 +3257,18 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Valentina_Shevchenko_2020.jpg",
       "birthDate": "1988",
+      "gender": "female"
+    },
+    "Gentiane Lupi": {
+      "wins": 7,
+      "kos": 4,
+      "losses": 3,
+      "draws": 1,
+      "noContests": 0,
+      "total": 11,
+      "nationality": "New Zealand",
+      "weightClass": "Bantamweight",
+      "birthDate": "1975",
       "gender": "female"
     },
     "Genah Fabian": {
@@ -3295,18 +3307,6 @@
       "birthDate": "1983",
       "gender": "female"
     },
-    "Gentiane Lupi": {
-      "wins": 7,
-      "kos": 0,
-      "losses": 3,
-      "draws": 1,
-      "noContests": 0,
-      "total": 11,
-      "nationality": "New Zealand",
-      "weightClass": "Bantamweight",
-      "birthDate": "1975",
-      "gender": "female"
-    },
     "Loma Lookboonmee": {
       "wins": 6,
       "kos": 0,
@@ -3321,7 +3321,7 @@
     },
     "Laura Grzyb": {
       "wins": 12,
-      "kos": 0,
+      "kos": 3,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -3369,7 +3369,7 @@
     },
     "Randall \"Tex\" Cobb": {
       "wins": 42,
-      "kos": 0,
+      "kos": 35,
       "losses": 7,
       "draws": 1,
       "noContests": 1,
@@ -3381,7 +3381,7 @@
     },
     "Dennis Alexio": {
       "wins": 6,
-      "kos": 0,
+      "kos": 4,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -3393,7 +3393,7 @@
     },
     "Curtis Bush": {
       "wins": 12,
-      "kos": 0,
+      "kos": 10,
       "losses": 5,
       "draws": 2,
       "noContests": 0,
@@ -3406,7 +3406,7 @@
     },
     "Dale Cook": {
       "wins": 19,
-      "kos": 0,
+      "kos": 10,
       "losses": 2,
       "draws": 1,
       "noContests": 0,
@@ -3452,7 +3452,7 @@
     },
     "Troy Dorsey": {
       "wins": 15,
-      "kos": 0,
+      "kos": 11,
       "losses": 11,
       "draws": 4,
       "noContests": 0,
@@ -3465,7 +3465,7 @@
     },
     "Howard Jackson (kickboxer)": {
       "wins": 12,
-      "kos": 0,
+      "kos": 6,
       "losses": 7,
       "draws": 1,
       "noContests": 0,
@@ -3476,7 +3476,7 @@
     },
     "Jean-Claude Leuyer": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -3520,7 +3520,7 @@
     },
     "Jarrell Miller": {
       "wins": 28,
-      "kos": 0,
+      "kos": 22,
       "losses": 1,
       "draws": 2,
       "noContests": 0,
@@ -3542,7 +3542,7 @@
     },
     "Don Wilson (kickboxer)": {
       "wins": 6,
-      "kos": 0,
+      "kos": 4,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -3580,7 +3580,7 @@
     },
     "Adam Watt": {
       "wins": 14,
-      "kos": 0,
+      "kos": 14,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -3613,7 +3613,7 @@
     },
     "John Wayne Parr": {
       "wins": 11,
-      "kos": 0,
+      "kos": 10,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -3625,7 +3625,7 @@
     },
     "Daniel Dawson": {
       "wins": 40,
-      "kos": 0,
+      "kos": 26,
       "losses": 5,
       "draws": 1,
       "noContests": 0,
@@ -3648,7 +3648,7 @@
     },
     "Steve Moxon": {
       "wins": 5,
-      "kos": 0,
+      "kos": 4,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -3685,7 +3685,7 @@
     },
     "Marc de Bonte": {
       "wins": 4,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -3697,7 +3697,7 @@
     },
     "Ahmed Krnjić": {
       "wins": 9,
-      "kos": 0,
+      "kos": 6,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -3710,7 +3710,7 @@
     },
     "Anis Bouzid": {
       "wins": 3,
-      "kos": 0,
+      "kos": 3,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -3721,7 +3721,7 @@
     },
     "Gary Hamilton (kickboxer)": {
       "wins": 2,
-      "kos": 0,
+      "kos": 1,
       "losses": 6,
       "draws": 0,
       "noContests": 0,
@@ -3758,7 +3758,7 @@
     },
     "Igor Mihaljević": {
       "wins": 5,
-      "kos": 0,
+      "kos": 2,
       "losses": 9,
       "draws": 0,
       "noContests": 0,
@@ -3770,7 +3770,7 @@
     },
     "Zack Mwekassa": {
       "wins": 15,
-      "kos": 0,
+      "kos": 14,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -3782,7 +3782,7 @@
     },
     "Václav Sivák": {
       "wins": 2,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -3794,7 +3794,7 @@
     },
     "Albert Kraus": {
       "wins": 7,
-      "kos": 0,
+      "kos": 5,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -3807,7 +3807,7 @@
     },
     "Nieky Holzken": {
       "wins": 15,
-      "kos": 0,
+      "kos": 11,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -3820,7 +3820,7 @@
     },
     "Chico Kwasi": {
       "wins": 5,
-      "kos": 0,
+      "kos": 2,
       "losses": 3,
       "draws": 1,
       "noContests": 0,
@@ -3833,7 +3833,7 @@
     },
     "Rico Verhoeven": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -3858,7 +3858,7 @@
     },
     "Fabrice Aurieng": {
       "wins": 25,
-      "kos": 0,
+      "kos": 3,
       "losses": 8,
       "draws": 1,
       "noContests": 1,
@@ -3941,7 +3941,7 @@
     },
     "Baker Barakat": {
       "wins": 41,
-      "kos": 0,
+      "kos": 27,
       "losses": 19,
       "draws": 4,
       "noContests": 0,
@@ -3965,7 +3965,7 @@
     },
     "Roberto Cocco": {
       "wins": 20,
-      "kos": 0,
+      "kos": 8,
       "losses": 16,
       "draws": 1,
       "noContests": 0,
@@ -3977,7 +3977,7 @@
     },
     "Kyotaro Fujimoto": {
       "wins": 21,
-      "kos": 0,
+      "kos": 13,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -4003,7 +4003,7 @@
     },
     "Dillian Whyte": {
       "wins": 31,
-      "kos": 0,
+      "kos": 21,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -4015,7 +4015,7 @@
     },
     "Kento Haraguchi": {
       "wins": 4,
-      "kos": 0,
+      "kos": 2,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -4027,7 +4027,7 @@
     },
     "Mattia Faraoni": {
       "wins": 8,
-      "kos": 0,
+      "kos": 4,
       "losses": 1,
       "draws": 1,
       "noContests": 0,
@@ -4040,7 +4040,7 @@
     },
     "Ryuji Kajiwara": {
       "wins": 14,
-      "kos": 0,
+      "kos": 5,
       "losses": 5,
       "draws": 3,
       "noContests": 0,
@@ -4051,7 +4051,7 @@
     },
     "Kenji Kubo": {
       "wins": 5,
-      "kos": 0,
+      "kos": 2,
       "losses": 4,
       "draws": 1,
       "noContests": 0,
@@ -4075,7 +4075,7 @@
     },
     "Tsukuru Midorikawa": {
       "wins": 6,
-      "kos": 0,
+      "kos": 4,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -4097,7 +4097,7 @@
     },
     "Yasuomi Soda": {
       "wins": 10,
-      "kos": 0,
+      "kos": 5,
       "losses": 2,
       "draws": 1,
       "noContests": 0,
@@ -4108,7 +4108,7 @@
     },
     "Taiju Shiratori": {
       "wins": 8,
-      "kos": 0,
+      "kos": 5,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -4120,7 +4120,7 @@
     },
     "Junki Sasaki": {
       "wins": 19,
-      "kos": 0,
+      "kos": 7,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -4143,7 +4143,7 @@
     },
     "Yoshiki Takei": {
       "wins": 13,
-      "kos": 0,
+      "kos": 9,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -4178,7 +4178,7 @@
     },
     "Jordan Tai": {
       "wins": 10,
-      "kos": 0,
+      "kos": 9,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -4189,7 +4189,7 @@
     },
     "Shane Chapman": {
       "wins": 9,
-      "kos": 0,
+      "kos": 5,
       "losses": 1,
       "draws": 1,
       "noContests": 0,
@@ -4213,7 +4213,7 @@
     },
     "Marek Piotrowski": {
       "wins": 21,
-      "kos": 0,
+      "kos": 11,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -4239,7 +4239,7 @@
     },
     "Amansio Paraschiv": {
       "wins": 9,
-      "kos": 0,
+      "kos": 3,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -4263,7 +4263,7 @@
     },
     "Eduard Gafencu": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -4286,7 +4286,7 @@
     },
     "Ionuț Iancu": {
       "wins": 2,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -4298,7 +4298,7 @@
     },
     "Piotr Stępień (boxer)": {
       "wins": 8,
-      "kos": 0,
+      "kos": 6,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -4309,7 +4309,7 @@
     },
     "Jan Lodzik": {
       "wins": 12,
-      "kos": 0,
+      "kos": 3,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -4332,7 +4332,7 @@
     },
     "Artem Levin": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -4345,7 +4345,7 @@
     },
     "Alexei Papin": {
       "wins": 18,
-      "kos": 0,
+      "kos": 17,
       "losses": 1,
       "draws": 0,
       "noContests": 1,
@@ -4369,7 +4369,7 @@
     },
     "Vlad Tuinov": {
       "wins": 6,
-      "kos": 0,
+      "kos": 4,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -4382,7 +4382,7 @@
     },
     "Timur Nadrov": {
       "wins": 2,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -4404,7 +4404,7 @@
     },
     "Francois Botha": {
       "wins": 48,
-      "kos": 0,
+      "kos": 29,
       "losses": 11,
       "draws": 3,
       "noContests": 1,
@@ -4428,7 +4428,7 @@
     },
     "Virgil Kalakoda": {
       "wins": 25,
-      "kos": 0,
+      "kos": 16,
       "losses": 8,
       "draws": 3,
       "noContests": 0,
@@ -4440,7 +4440,7 @@
     },
     "Nenad Pagonis": {
       "wins": 8,
-      "kos": 0,
+      "kos": 6,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -4464,7 +4464,7 @@
     },
     "César Córdoba": {
       "wins": 11,
-      "kos": 0,
+      "kos": 9,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -4488,7 +4488,7 @@
     },
     "Aleksandar Konovalov": {
       "wins": 3,
-      "kos": 0,
+      "kos": 3,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -4524,7 +4524,7 @@
     },
     "Bonnie Canino": {
       "wins": 11,
-      "kos": 0,
+      "kos": 5,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -4575,7 +4575,7 @@
     },
     "Graciela Casillas": {
       "wins": 5,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 1,
       "noContests": 0,
@@ -4588,7 +4588,7 @@
     },
     "Pavel Zhuravlev (kickboxer)": {
       "wins": 11,
-      "kos": 0,
+      "kos": 7,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -4600,7 +4600,7 @@
     },
     "Tsotne Rogava": {
       "wins": 13,
-      "kos": 0,
+      "kos": 8,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -4612,7 +4612,7 @@
     },
     "Dmitri Bezus": {
       "wins": 10,
-      "kos": 0,
+      "kos": 5,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -4670,7 +4670,7 @@
     },
     "Sharon Anyos": {
       "wins": 14,
-      "kos": 0,
+      "kos": 4,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -4682,7 +4682,7 @@
     },
     "Doris Köhler": {
       "wins": 18,
-      "kos": 0,
+      "kos": 5,
       "losses": 16,
       "draws": 2,
       "noContests": 0,
@@ -4695,7 +4695,7 @@
     },
     "Jeri Sitzes": {
       "wins": 15,
-      "kos": 0,
+      "kos": 6,
       "losses": 10,
       "draws": 1,
       "noContests": 0,
@@ -4707,7 +4707,7 @@
     },
     "Lucia Rijker": {
       "wins": 17,
-      "kos": 0,
+      "kos": 14,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -4719,7 +4719,7 @@
     },
     "Michelle Sutcliffe": {
       "wins": 7,
-      "kos": 0,
+      "kos": 2,
       "losses": 5,
       "draws": 0,
       "noContests": 0,
@@ -4731,7 +4731,7 @@
     },
     "Cathy Brown (boxer)": {
       "wins": 15,
-      "kos": 0,
+      "kos": 6,
       "losses": 6,
       "draws": 0,
       "noContests": 0,
@@ -4756,7 +4756,7 @@
     },
     "Nevenka Mikulic": {
       "wins": 7,
-      "kos": 0,
+      "kos": 5,
       "losses": 8,
       "draws": 1,
       "noContests": 0,
@@ -4802,7 +4802,7 @@
     },
     "Asiye Özlem Sahin": {
       "wins": 25,
-      "kos": 0,
+      "kos": 8,
       "losses": 2,
       "draws": 1,
       "noContests": 0,
@@ -4900,7 +4900,7 @@
     },
     "Sachiyo Shibata": {
       "wins": 4,
-      "kos": 0,
+      "kos": 3,
       "losses": 1,
       "draws": 2,
       "noContests": 0,
@@ -4996,7 +4996,7 @@
     },
     "Baby Nansen": {
       "wins": 9,
-      "kos": 0,
+      "kos": 1,
       "losses": 5,
       "draws": 1,
       "noContests": 0,
@@ -5008,7 +5008,7 @@
     },
     "Eva Naranjo": {
       "wins": 12,
-      "kos": 0,
+      "kos": 3,
       "losses": 18,
       "draws": 0,
       "noContests": 0,
@@ -5068,7 +5068,7 @@
     },
     "Matt Skelton": {
       "wins": 28,
-      "kos": 0,
+      "kos": 23,
       "losses": 9,
       "draws": 0,
       "noContests": 0,
@@ -5102,7 +5102,7 @@
     },
     "Apidej Sit-Hirun": {
       "wins": 13,
-      "kos": 0,
+      "kos": 9,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -5115,7 +5115,7 @@
     },
     "Amnat Ruenroeng": {
       "wins": 23,
-      "kos": 0,
+      "kos": 8,
       "losses": 7,
       "draws": 0,
       "noContests": 0,
@@ -5127,7 +5127,7 @@
     },
     "Chatchai Sasakul": {
       "wins": 63,
-      "kos": 0,
+      "kos": 38,
       "losses": 4,
       "draws": 1,
       "noContests": 0,
@@ -5150,7 +5150,7 @@
     },
     "Berkrerk Chartvanchai": {
       "wins": 16,
-      "kos": 0,
+      "kos": 3,
       "losses": 8,
       "draws": 0,
       "noContests": 0,
@@ -5175,7 +5175,7 @@
     },
     "Chamuekpet Hapalang": {
       "wins": 10,
-      "kos": 0,
+      "kos": 6,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -5213,7 +5213,7 @@
     },
     "Chaloemporn Sawatsuk": {
       "wins": 21,
-      "kos": 0,
+      "kos": 14,
       "losses": 9,
       "draws": 0,
       "noContests": 0,
@@ -5260,7 +5260,7 @@
     },
     "Jomthong Chuwattana": {
       "wins": 9,
-      "kos": 0,
+      "kos": 4,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -5272,7 +5272,7 @@
     },
     "Kaensak Sor.Ploenjit": {
       "wins": 1,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -5284,7 +5284,7 @@
     },
     "Jongsanan Fairtex": {
       "wins": 3,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -5344,7 +5344,7 @@
     },
     "Kongtoranee Payakaroon": {
       "wins": 12,
-      "kos": 0,
+      "kos": 9,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -5368,7 +5368,7 @@
     },
     "Lakhin Wassantasit": {
       "wins": 27,
-      "kos": 0,
+      "kos": 18,
       "losses": 0,
       "draws": 2,
       "noContests": 0,
@@ -5415,7 +5415,7 @@
     },
     "Panomroonglek Kratingdaenggym": {
       "wins": 50,
-      "kos": 0,
+      "kos": 31,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -5449,7 +5449,7 @@
     },
     "Oley Kiatoneway": {
       "wins": 2,
-      "kos": 0,
+      "kos": 1,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -5461,7 +5461,7 @@
     },
     "Nungubon Sitlerchai": {
       "wins": 15,
-      "kos": 0,
+      "kos": 4,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -5486,7 +5486,7 @@
     },
     "Nongbee Kiatyongyut": {
       "wins": 3,
-      "kos": 0,
+      "kos": 2,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -5510,7 +5510,7 @@
     },
     "Muangfahlek Kiatwichian": {
       "wins": 17,
-      "kos": 0,
+      "kos": 11,
       "losses": 11,
       "draws": 0,
       "noContests": 0,
@@ -5547,7 +5547,7 @@
     },
     "Pichit Chor Siriwat": {
       "wins": 34,
-      "kos": 0,
+      "kos": 14,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -5609,7 +5609,7 @@
     },
     "Samart Payakaroon": {
       "wins": 21,
-      "kos": 0,
+      "kos": 12,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -5622,7 +5622,7 @@
     },
     "Saensak Muangsurin": {
       "wins": 14,
-      "kos": 0,
+      "kos": 11,
       "losses": 6,
       "draws": 0,
       "noContests": 0,
@@ -5674,7 +5674,7 @@
     },
     "Sagat Petchyindee": {
       "wins": 12,
-      "kos": 0,
+      "kos": 8,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -5756,7 +5756,7 @@
     },
     "Samson Dutch Boy Gym": {
       "wins": 43,
-      "kos": 0,
+      "kos": 36,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
@@ -5780,7 +5780,7 @@
     },
     "Songkram Porpaoin": {
       "wins": 23,
-      "kos": 0,
+      "kos": 12,
       "losses": 5,
       "draws": 2,
       "noContests": 0,
@@ -5792,7 +5792,7 @@
     },
     "Sontaya Wongprates": {
       "wins": 2,
-      "kos": 0,
+      "kos": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -5804,7 +5804,7 @@
     },
     "Satanmuanglek CP Freshmart": {
       "wins": 11,
-      "kos": 0,
+      "kos": 5,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -5829,7 +5829,7 @@
     },
     "Takrawlek Dejrath": {
       "wins": 5,
-      "kos": 0,
+      "kos": 2,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
@@ -5841,7 +5841,7 @@
     },
     "Sanghiran Lukbanyai": {
       "wins": 21,
-      "kos": 0,
+      "kos": 15,
       "losses": 2,
       "draws": 1,
       "noContests": 0,
@@ -5852,7 +5852,7 @@
     },
     "Sod Looknongyangtoy": {
       "wins": 64,
-      "kos": 0,
+      "kos": 28,
       "losses": 3,
       "draws": 1,
       "noContests": 0,
@@ -5864,7 +5864,7 @@
     },
     "Veeraphol Sahaprom": {
       "wins": 66,
-      "kos": 0,
+      "kos": 47,
       "losses": 4,
       "draws": 3,
       "noContests": 0,
@@ -5900,7 +5900,7 @@
     },
     "Toto Pongsawang": {
       "wins": 10,
-      "kos": 0,
+      "kos": 3,
       "losses": 3,
       "draws": 0,
       "noContests": 0,
@@ -5923,7 +5923,7 @@
     },
     "Yuttapong Tongdee": {
       "wins": 15,
-      "kos": 0,
+      "kos": 9,
       "losses": 2,
       "draws": 0,
       "noContests": 0,
@@ -5983,7 +5983,7 @@
     },
     "Bárbara Aguiar": {
       "wins": 40,
-      "kos": 0,
+      "kos": 9,
       "losses": 9,
       "draws": 2,
       "noContests": 0,
@@ -6029,7 +6029,7 @@
     },
     "Kompayak Porpramook": {
       "wins": 61,
-      "kos": 0,
+      "kos": 41,
       "losses": 14,
       "draws": 1,
       "noContests": 0,
@@ -6041,7 +6041,7 @@
     },
     "Michelle Preston": {
       "wins": 11,
-      "kos": 0,
+      "kos": 2,
       "losses": 10,
       "draws": 1,
       "noContests": 0,
@@ -6065,7 +6065,7 @@
     },
     "Terri Moss": {
       "wins": 9,
-      "kos": 0,
+      "kos": 3,
       "losses": 9,
       "draws": 0,
       "noContests": 0,
@@ -6193,7 +6193,7 @@
     },
     "Myriam Lamare": {
       "wins": 22,
-      "kos": 0,
+      "kos": 10,
       "losses": 4,
       "draws": 0,
       "noContests": 0,
@@ -6335,7 +6335,7 @@
     },
     "Professor Mike Donovan": {
       "wins": 25,
-      "kos": 0,
+      "kos": 2,
       "losses": 4,
       "draws": 7,
       "noContests": 0,
@@ -6369,7 +6369,7 @@
     },
     "Britain Hart": {
       "wins": 4,
-      "kos": 0,
+      "kos": 3,
       "losses": 4,
       "draws": 3,
       "noContests": 0,
