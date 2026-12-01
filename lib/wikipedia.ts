@@ -326,13 +326,13 @@ function parseWikitextInfobox(wikitext: string): ParsedInfobox {
             } else if (key === 'box_win') {
               const n = parseInt(value, 10)
               if (!isNaN(n)) result.boxWin = n
-            } else if (key === 'box_kowin') {
+          } else if (key === 'box_kowin' || key === 'box_ko_win') {
               const n = parseInt(value, 10)
               if (!isNaN(n)) result.boxKOWin = n
             } else if (key === 'box_loss') {
               const n = parseInt(value, 10)
               if (!isNaN(n)) result.boxLoss = n
-            } else if (key === 'box_koloss') {
+          } else if (key === 'box_koloss' || key === 'box_ko_loss') {
               const n = parseInt(value, 10)
               if (!isNaN(n)) result.boxKOLoss = n
             } else if (key === 'box_draw') {
@@ -344,13 +344,13 @@ function parseWikitextInfobox(wikitext: string): ParsedInfobox {
             } else if (key === 'kickbox_win') {
               const n = parseInt(value, 10)
               if (!isNaN(n)) result.kickWin = n
-            } else if (key === 'kickbox_kowin') {
+          } else if (key === 'kickbox_kowin' || key === 'kickbox_ko_win') {
               const n = parseInt(value, 10)
               if (!isNaN(n)) result.kickKOWin = n
             } else if (key === 'kickbox_loss') {
               const n = parseInt(value, 10)
               if (!isNaN(n)) result.kickLoss = n
-            } else if (key === 'kickbox_koloss') {
+          } else if (key === 'kickbox_koloss' || key === 'kickbox_ko_loss') {
               const n = parseInt(value, 10)
               if (!isNaN(n)) result.kickKOLoss = n
             } else if (key === 'kickbox_draw') {
@@ -1082,7 +1082,7 @@ export function extractSportRecords(wikitext: string): Partial<Record<SportKey, 
         const l = parsed.get('losses')
         const d = parsed.get('draws')
         const ncRaw = parsed.get('no_contests') ?? parsed.get('nc')
-        const koRaw = parsed.get('ko') ?? parsed.get('KOs')
+        const koRaw = parsed.get('ko') ?? parsed.get('KOs') ?? parsed.get('box_kowin') ?? parsed.get('box_ko_win')
         if (w) { const n = parseInt(stripWikiMarkup(w), 10); if (!isNaN(n)) wins = n }
         if (l) { const n = parseInt(stripWikiMarkup(l), 10); if (!isNaN(n)) losses = n }
         if (d) { const n = parseInt(stripWikiMarkup(d), 10); if (!isNaN(n)) draws = n }
@@ -1123,7 +1123,7 @@ export function extractSportRecords(wikitext: string): Partial<Record<SportKey, 
     if (boxWin !== null && boxLoss !== null) {
       addRecord('boxing', {
         wins: boxWin,
-        kos: get('box_kowin') ?? 0,
+        kos: get('box_kowin') ?? get('box_ko_win') ?? 0,
         losses: boxLoss,
         draws: get('box_draw') ?? 0,
         noContests: get('box_nc') ?? 0,
@@ -1136,7 +1136,7 @@ export function extractSportRecords(wikitext: string): Partial<Record<SportKey, 
     if (kickWin !== null && kickLoss !== null) {
       addRecord('kickboxing', {
         wins: kickWin,
-        kos: get('kickbox_kowin') ?? get('kickboxingkowins') ?? 0,
+        kos: get('kickbox_kowin') ?? get('kickbox_ko_win') ?? get('kickboxingkowins') ?? 0,
         losses: kickLoss,
         draws: get('kickbox_draw') ?? get('kickboxingdraws') ?? 0,
         noContests: get('kickbox_nc') ?? 0,
