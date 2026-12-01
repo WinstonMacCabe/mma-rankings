@@ -190,17 +190,6 @@ function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord;
             {fighter.weightClass || ''}
           </p>
 
-          <div className="mt-4 flex items-center justify-center gap-5">
-            {isWorst ? (
-              <>
-                <Stat value={String(fighter.losses)} label="Losses" />
-                <StatDivider />
-                <Stat value={String(fighter.total)} label="Fights" />
-              </>
-            ) : null}
-          </div>
-          <RecordBreakdown fighter={fighter} />
-
           <div className="mt-auto flex min-h-[48px] items-center justify-center gap-3 pt-4">
             {flagUrl ? (
               <img src={flagUrl} alt="" className="h-7 w-10 object-cover" />

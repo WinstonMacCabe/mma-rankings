@@ -128,6 +128,23 @@ async function fetchPageWikitext(title: string): Promise<string | null> {
   return null
 }
 
+const eventSearchCache = new Map<string, string[]>()
+async function searchWikipediaTitles(query: string): Promise<string[]> {
+  const cached = eventSearchCache.get(query)
+  if (cached) return cached
+  const params = new URLSearchParams({ action: 'query', list: 'search', srnamespace: '0', srlimit: '20', format: 'json', origin: '*', srsearch: query })
+  try {
+    const data = await wikiGate(async () => {
+      const res = await fetch(`${WIKI_API}?${params.toString()}`, { headers: { 'user-agent': WIKI_UA, accept: 'application/json' } })
+      if (!res.ok) throw new Error(`wiki HTTP ${res.status}`)
+      return await res.json() as { query?: { search?: { title?: string }[] } }
+    })
+    const titles = (data.query?.search ?? []).map(x => x.title).filter((x): x is string => !!x)
+    eventSearchCache.set(query, titles)
+    return titles
+  } catch { return [] }
+}
+
 // Fighter record passed from buildRoster: { name, clean, keyword } (plus sport-grouping via rankings.sports for mma)
 export interface WikiRosterFighter {
   name: string
@@ -158,6 +175,17 @@ function monthIndex(tok: string): number | null {
   if (i >= 0) return i
   i = MONTHS_FULL.indexOf(t)
   return i >= 0 ? i : null
+}
+
+function eventDateFromWikitext(wikitext: string, ref: Date): DateCandidate | null {
+  const start = /\{\{\s*start date\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i.exec(wikitext)
+  if (start) {
+    const year = Number(start[1]), month = Number(start[2]) - 1, day = Number(start[3])
+    const ts = new Date(year, month, day)
+    if (year >= 2000 && ts > ref) return { ts, granularity: 'day', year, month, day }
+  }
+  const token = findDateToken(wikitext, ref)
+  return token ? extractWikiDate(token, ref) : null
 }
 
 function toInteger(s: string | undefined | null): number | null {
@@ -419,14 +447,14 @@ function normalizeForCompare(s: string): string {
   return s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
 }
 
-const NON_PERSON_OPPONENT = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|tournament|prelim|main event|promotion|world|cup|record|event|university|college|school|team)/i
+const NON_PERSON_OPPONENT = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|tournament|prelim|main event|promotion|real american freestyle|\braf\b|world|cup|record|event|university|college|school|team)/i
 
 // A cell that is only a presentation attribute ("align=left", "style=\"...\""),
 // not a value. Record tables carry these mid-row as `|| || align=left | Name`,
 // so a positional column read must skip them or it reads the attribute as the
 // opponent. Matched against the trimmed cell.
 const CELL_ATTRIBUTE_RE = /^(?:style|align|valign|colspan|rowspan|class|scope|bgcolor|width|height)\s*[=:]/i
-const LOCATION_OPPONENT = /(bangkok|jakarta|yokohama|tokyo|osaka|pattaya|phnom penh|siem reap|angkor|battambang|cambodia|south africa|antwerp|rotterdam|amsterdam|paris|london|las vegas|los angeles|new york|glendale|salt lake|abu dhabi|dubai|riyadh|singapore|hong kong|beijing|manila|seoul|melbourne|sydney|moscow|chicago|miami|houston|dallas|atlanta|toronto)/i
+const LOCATION_OPPONENT = /(bangkok|jakarta|yokohama|tokyo|osaka|pattaya|phnom penh|siem reap|angkor|battambang|cambodia|south africa|antwerp|rotterdam|amsterdam|paris|london|las vegas|los angeles|new york|glendale|salt lake|abu dhabi|dubai|riyadh|singapore|hong kong|beijing|manila|seoul|melbourne|sydney|moscow|chicago|miami|houston|dallas|atlanta|toronto|coliseum|arena|stadium)/i
 
 // An opponent string must look like a person's name: no digits (event numbers
 // like "BKFC 94" / "RAF 14"), no commas ("Bangkok, Thailand"), and no obvious
@@ -441,6 +469,19 @@ function looksLikeOpponent(candidate: string, clean: string): boolean {
   // Single-word names (Muay Thai short names like "Buakaw", "Rodtang") are fine;
   // multi-word names just need a capitalized Leading word.
   return /^[A-Z][\p{L}' .-]{1,49}$/u.test(c)
+}
+
+function opponentLinkedAfterFighter(wikitext: string, fighter: WikiRosterFighter): string | null {
+  const escaped = fighter.clean.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '[ _-]+')
+  const matches = [...wikitext.matchAll(new RegExp(`\\[\\[${escaped}(?:\\|[^\\]]+)?\\]\\]([\\s\\S]{0,260})`, 'gi'))]
+  const m = matches.find(x => /\band\b|\bversus\b|\bvs\.?\b/i.test(x[1]!)) ?? matches[0]
+  if (!m) return null
+  const links = [...m[1]!.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)]
+  for (const link of links) {
+    const candidate = stripWikiMarkup(link[1]!).trim()
+    if (looksLikeOpponent(candidate, fighter.clean)) return candidate
+  }
+  return null
 }
 
 // ---------- Detector 1: fighter-page prose ----------
@@ -824,21 +865,38 @@ export async function scheduledInPromotionEvents(
   const res: PromotionScanResult = { entries: [], promotionsSeen: [] }
   if (!mmaOnly) return res
 
-  const tokens = (await promotionOf(wikitext)) as string[]
+  // Keep the fallback promotion searches active even when the fighter's page
+  // does not mention the promotion by name. This is necessary for standalone
+  // event cards such as RAF 16, whose fighters may only be linked from the
+  // event page itself.
+  const tokens = Array.from(new Set([...(await promotionOf(wikitext)), 'Real American Freestyle']))
   res.promotionsSeen = tokens
   const listTitles = promoListsFor(tokens, {}, true)
   for (const listTitle of listTitles) {
     const listWiki = await fetchPageWikitext(listTitle)
-    if (!listWiki) continue
+    // Some promotions have no event index page (for example, RAF's list page
+    // is a red link). Search for concrete event pages as a fallback.
+    const searchBase = listTitle.replace(/^List of /i, '')
+    const searchTerms = /real american freestyle/i.test(searchBase)
+      ? [`RAF ${ref.getFullYear()}`, `RAF ${ref.getFullYear() + 1}`, 'RAF']
+      : [`${searchBase} ${ref.getFullYear()}`, `${searchBase} ${ref.getFullYear() + 1}`, searchBase]
+    const searchedEvents = listWiki ? [] : (await Promise.all(searchTerms.map(q => searchWikipediaTitles(q))))
+      .flat().filter((t, i, all) => all.indexOf(t) === i)
+      .filter(t => /\b(?:RAF|UFC|Bellator|ONE|PFL|RIZIN|GLORY|K-1|BKFC)\b/i.test(t))
+    if (!listWiki && searchedEvents.length === 0) continue
     const clean = fighter.clean.toLowerCase()
-    for (const row of listWiki.split(/\n\|-/)) {
+    const candidateRows = listWiki
+      ? listWiki.split(/\n\|-/).map(row => ({ row, eventTitle: '' }))
+      : searchedEvents.map(eventTitle => ({ row: '', eventTitle }))
+    for (const candidate of candidateRows) {
+      const row = candidate.row
       // Event row = a [[event-pipe|event display]] link + a date. Date appears as
       //   | {{dts|2026|Oct|24}} |  (after the event link)   OR
       //   | 2026-10-24 || [[Event Name]]  (before the event link)
       const link = /\[{2}([^\]|]+)(?:\|([^\]|]*?))?\]{2}/.exec(row)
-      if (!link) continue
-      const eventTitleRaw = stripWikiMarkup(link[1]).trim()
-      const display = (link[2] ? stripWikiMarkup(link[2]).trim() : eventTitleRaw) || eventTitleRaw
+      const eventTitleRaw = candidate.eventTitle || (link ? stripWikiMarkup(link[1]).trim() : '')
+      if (!eventTitleRaw) continue
+      const display = candidate.eventTitle || ((link?.[2] ? stripWikiMarkup(link[2]).trim() : eventTitleRaw) || eventTitleRaw)
       // Reject series pages before spending a fetch on them.
       if (isSkippedEventPage(eventTitleRaw)) continue
       const dts = /\{\{\s*dts\s*\|\s*(\d{4})\s*\|\s*([A-Za-z]{3,9})\s*\|\s*(\d{1,2})\s*\}\}/i.exec(row)
@@ -853,27 +911,54 @@ export async function scheduledInPromotionEvents(
             return { ts, granularity: 'day', year: y, month: mi, day: d }
           })()
         : findDateToken(row) && extractWikiDate(findDateToken(row)!, ref)
-      if (!dateCand || dateCand.granularity !== 'day') continue
+      if (listWiki && (!dateCand || dateCand.granularity !== 'day')) continue
       if (/win|lost|defeated|knockout|finished/i.test(row)) continue
       // Always verify the linked event page. A venue/event-list row can contain a
       // fighter name without proving that the fighter has a scheduled bout.
       const eventWiki = await fetchPageWikitext(eventTitleRaw)
       if (!eventWiki) continue
+      const effectiveDate = listWiki ? dateCand : eventDateFromWikitext(eventWiki, ref)
+      if (!effectiveDate || effectiveDate.granularity !== 'day') continue
       const eventText = stripTags(eventWiki).toLowerCase()
       const fighterAt = eventText.indexOf(clean)
       if (fighterAt < 0) continue
       const nearby = eventText.slice(Math.max(0, fighterAt - 300), fighterAt + clean.length + 300)
       if (!/\b(?:vs\.?|versus|opponent|bout|fight|challenger|champion)\b/i.test(nearby)) continue
-      const dateStr = `${dateCand.year}-${String(dateCand.month + 1).padStart(2, '0')}-${String(dateCand.day).padStart(2, '0')}`
+      const announced = scheduledInProse(eventWiki, fighter, ref)[0]
+      if (announced?.matchup) {
+        const linkedOpponent = opponentLinkedAfterFighter(eventWiki, fighter)
+        if (linkedOpponent) {
+          announced.opponent = linkedOpponent
+          announced.matchup = `${fighter.name} vs ${linkedOpponent}`
+          announced.headline = `${fighter.name} vs ${linkedOpponent} on ${display} (${announced.date})`
+        }
+        announced.url = `https://en.wikipedia.org/wiki/${encodeURIComponent(eventTitleRaw.replace(/ /g, '_'))}`
+        announced.source = `Wikipedia (event page: ${eventTitleRaw})`
+        res.entries.push(announced)
+        break
+      }
+      const cardRow = eventWiki.split(/\n\|-/).find(r => r.toLowerCase().includes(clean) && /\bvs\.?\b|\|\s*versus\s*\|/i.test(r)) ?? ''
+      const linkRe = /\[{2}([^\]|]+)(?:\|[^\]]+)?\]{2}/g
+      const opponents: string[] = []
+      let om: RegExpExecArray | null
+      while ((om = linkRe.exec(cardRow)) !== null) {
+        const candidateOpponent = stripWikiMarkup(om[1]!).trim()
+        if (candidateOpponent.split(/\s+/).length >= 2 && looksLikeOpponent(candidateOpponent, fighter.clean) && !opponents.includes(candidateOpponent)) opponents.push(candidateOpponent)
+      }
+      const opponent = opponents[0]
+      if (!opponent) continue
+      const dateStr = `${effectiveDate.year}-${String(effectiveDate.month + 1).padStart(2, '0')}-${String(effectiveDate.day).padStart(2, '0')}`
       res.entries.push({
         boxerName: fighter.name,
         sport: fighter.keyword,
-        headline: `${fighter.name} on ${display} (${dateStr})`,
+        headline: `${fighter.name} vs ${opponent} on ${display} (${dateStr})`,
         url: `https://en.wikipedia.org/wiki/${encodeURIComponent(eventTitleRaw.replace(/ /g, '_'))}`,
-        source: `Wikipedia (${listTitle})`,
+        source: `Wikipedia (event page: ${eventTitleRaw})`,
         publishedAt: new Date().toISOString(),
         date: dateStr,
         granularity: 'day',
+        matchup: `${fighter.name} vs ${opponent}`,
+        opponent,
         confidence: 'high',
         detectedAt: new Date().toISOString(),
       })
