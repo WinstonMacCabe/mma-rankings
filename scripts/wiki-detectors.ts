@@ -731,7 +731,7 @@ export function scheduledInRecordTable(
 async function promotionOf(wikitext: string): Promise<string[]> {
   const out = new Set<string>()
   // Prose + category detection of promotion names.
-  const re = /(?:UFC|Bellator|ONE Championship|PFL|RIZIN|K-1|GLORY|BKFC|Bare Knuckle Fighting Championship|MAX Muay Thai|Real American Freestyle)\b/gi
+  const re = /(?:UFC|Bellator|ONE Championship|PFL|RIZIN|K-1|GLORY|BKFC|Bare Knuckle Fighting Championship|MAX Muay Thai|Real American Freestyle|Sumo)\b/gi
   let m: RegExpExecArray | null
   while ((m = re.exec(wikitext)) !== null) {
     if (/(?:Win|Won|Loss|Lose|Defeated|Beat|Knockout|results)\b/i.test(wikitext.slice(Math.max(0, m.index - 120), m.index))) continue
@@ -794,6 +794,10 @@ function promoListsFor(tokens: string[], locales: Record<string, string>, mmaOnl
     const map = mmaOnly ? { ...PROMO_LIST_PAGES } : {}
     const title = map[t]
     if (title) out.push(title)
+    if (/^sumo$/i.test(t)) {
+      const year = new Date().getFullYear()
+      out.push(`${year} in sumo`, `${year + 1} in sumo`)
+    }
   }
   return Array.from(new Set(out))
 }
