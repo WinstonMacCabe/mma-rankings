@@ -196,12 +196,6 @@ function FighterCard({ fighter, rank, isWorst, isBest }: { fighter: BoxerRecord;
                 <StatDivider />
                 <Stat value={String(fighter.total)} label="Fights" />
               </>
-            ) : isBest ? (
-              <>
-                <Stat value={`${fighter.wins}-${fighter.losses}`} label="W-L" />
-                <StatDivider />
-                <Stat value={String(fighter.kos)} label="KO" />
-              </>
             ) : (
               <>
                 <Stat value={String(fighter.kos)} label="KO" />
