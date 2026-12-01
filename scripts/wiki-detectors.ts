@@ -419,7 +419,7 @@ function normalizeForCompare(s: string): string {
   return s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
 }
 
-const NON_PERSON_OPPONENT = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|tournament|prelim|main event|promotion|world|cup|record|event)/i
+const NON_PERSON_OPPONENT = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|tournament|prelim|main event|promotion|world|cup|record|event|university|college|school|team)/i
 
 // A cell that is only a presentation attribute ("align=left", "style=\"...\""),
 // not a value. Record tables carry these mid-row as `|| || align=left | Name`,
@@ -539,15 +539,17 @@ export function scheduledInProse(
         /\b(scheduled|planned|set|expected|booked|slated|schedule|announced|confirmed|reported|revealed|agreed|fight|rematch|defend)\b/i.test(s),
       )
       const announcement = dateSentence ?? (announcementIndex >= 0 ? contextSentences[announcementIndex]! : context)
+      if (/\b(?:withdrawn|withdrew|cancelled|canceled|unable to compete|did not compete|could not compete|pulled out)\b/i.test(announcement)) continue
       const headline = stripWikiMarkup(announcement).replace(/\s+/g, ' ').trim().slice(0, 200)
       if (!headline) continue
       const opponent = opponentFromSentence(announcement, fighter.clean)
+      if (!opponent && /\b(?:university|college|school|team)\b/i.test(announcement)) continue
       // Do not turn historical recaps or announcement dates into bookings.
       // These patterns commonly contain a future-looking yearless date but no
       // opponent tied to the actual bout (e.g. "announced the fight on ...").
-      if (!opponent && /\b(?:made|completed|finished)\b[^.]{0,80}\b(?:defen[cs]e|fight|bout)\b/i.test(context)) continue
-      if (!opponent && /\b(?:announced|revealed)\s+(?:the|their|his|her)\s+fight\s+on\b/i.test(context)) continue
-      if (!opponent && /\bfight\s+was\s+(?:subsequently\s+)?rescheduled\s+for\b/i.test(context)) continue
+      if (!opponent && /\b(?:made|completed|finished)\b[^.]{0,80}\b(?:defen[cs]e|fight|bout)\b/i.test(announcement)) continue
+      if (!opponent && /\b(?:announced|revealed)\s+(?:the|their|his|her)\s+fight\s+on\b/i.test(announcement)) continue
+      if (!opponent && /\bfight\s+was\s+(?:subsequently\s+)?rescheduled\s+for\b/i.test(announcement)) continue
       const matchup = opponent ? `${fighter.clean} vs ${opponent}` : undefined
 
       const entry: WikiScheduledEntry = {
