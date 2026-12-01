@@ -212,20 +212,6 @@
       "detectedAt": "2026-12-01T02:01:36.176Z"
     },
     {
-      "boxerName": "Jonathan Di Bella",
-      "sport": "kickboxing",
-      "headline": "Jonathan Di Bella — scheduled vs Wang Junguang",
-      "url": "https://en.wikipedia.org/wiki/Jonathan_Di_Bella",
-      "source": "Wikipedia (record table)",
-      "publishedAt": "2026-11-29T00:46:23.992Z",
-      "date": "2026-12-12",
-      "granularity": "day",
-      "matchup": "Jonathan Di Bella vs Wang Junguang",
-      "opponent": "Wang Junguang",
-      "confidence": "high",
-      "detectedAt": "2026-11-29T00:46:23.992Z"
-    },
-    {
       "boxerName": "Pich Sambath",
       "sport": "kickboxing",
       "headline": "Pich Sambath — scheduled vs TBD",
