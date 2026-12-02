@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T00:44:15.852Z",
+  "lastUpdated": "2026-12-02T03:21:17.051Z",
   "fights": [
     {
       "boxerName": "Monika Chochlíková",
@@ -98,6 +98,48 @@
       "opponent": "Dustin Pague",
       "confidence": "high",
       "detectedAt": "2026-12-02T01:47:21.798Z"
+    },
+    {
+      "boxerName": "Sharabutdin Magomedov",
+      "sport": "mma",
+      "headline": "Magomedov is scheduled to face former two-time UFC Middleweight Champion Israel Adesanya on December 5, 2026 at UFC Fight Night 295.",
+      "url": "https://en.wikipedia.org/wiki/Sharabutdin_Magomedov",
+      "source": "Wikipedia (fighter page prose)",
+      "publishedAt": "2026-11-29T00:43:08.241Z",
+      "date": "2026-12-05",
+      "granularity": "day",
+      "matchup": "Sharabutdin Magomedov vs Israel Adesanya",
+      "opponent": "Israel Adesanya",
+      "confidence": "high",
+      "detectedAt": "2026-11-29T00:43:08.241Z"
+    },
+    {
+      "boxerName": "Mario Pinto",
+      "sport": "mma",
+      "headline": "Pinto is scheduled to face Serghei Spivac on 5 December 2026 at UFC Fight Night 295.",
+      "url": "https://en.wikipedia.org/wiki/Mario_Pinto",
+      "source": "Wikipedia (fighter page prose)",
+      "publishedAt": "2026-11-29T00:43:40.460Z",
+      "date": "2026-12-05",
+      "granularity": "day",
+      "matchup": "Mario Pinto vs Serghei Spivac",
+      "opponent": "Serghei Spivac",
+      "confidence": "high",
+      "detectedAt": "2026-11-29T00:43:40.460Z"
+    },
+    {
+      "boxerName": "Israel Adesanya",
+      "sport": "kickboxing",
+      "headline": "Adesanya is scheduled to face Sharabutdin Magomedov on 5 December 2026 at UFC Fight Night 295.",
+      "url": "https://en.wikipedia.org/wiki/Israel_Adesanya",
+      "source": "Wikipedia (fighter page prose)",
+      "publishedAt": "2026-11-29T00:46:32.047Z",
+      "date": "2026-12-05",
+      "granularity": "day",
+      "matchup": "Israel Adesanya vs Sharabutdin Magomedov",
+      "opponent": "Sharabutdin Magomedov",
+      "confidence": "high",
+      "detectedAt": "2026-11-29T00:46:32.047Z"
     },
     {
       "boxerName": "Jonathan Di Bella",
