@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T03:21:17.051Z",
+  "lastUpdated": "2026-12-02T03:27:12.784Z",
   "fights": [
     {
       "boxerName": "Monika Chochlíková",
@@ -484,6 +484,20 @@
       "opponent": "Yoshiro Tsuzaki",
       "confidence": "high",
       "detectedAt": "2026-12-02T01:15:58.337Z"
+    },
+    {
+      "boxerName": "Magomed Zaynukov",
+      "sport": "mma",
+      "headline": "Zaynukov is scheduled to face promotional newcomer Piero Guaylupo on January 16, 2027 at UFC Fight Night 296.",
+      "url": "https://en.wikipedia.org/wiki/Magomed_Zaynukov",
+      "source": "Wikipedia (fighter page prose)",
+      "publishedAt": "2026-11-29T00:44:36.832Z",
+      "date": "2027-01-16",
+      "granularity": "day",
+      "matchup": "Magomed Zaynukov vs Piero Guaylupo",
+      "opponent": "Piero Guaylupo",
+      "confidence": "high",
+      "detectedAt": "2026-11-29T00:44:36.832Z"
     },
     {
       "boxerName": "Gabriel Bonfim",
