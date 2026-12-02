@@ -100,48 +100,6 @@
       "detectedAt": "2026-12-02T01:47:21.798Z"
     },
     {
-      "boxerName": "Sharabutdin Magomedov",
-      "sport": "mma",
-      "headline": "Sharabutdin Magomedov vs Dana White on UFC Fight Night: Adesanya vs. Magomedov (2026-12-05)",
-      "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Magomedov",
-      "source": "Wikipedia (event page: UFC Fight Night: Adesanya vs. Magomedov)",
-      "publishedAt": "2026-12-02T00:47:24.790Z",
-      "date": "2026-12-05",
-      "granularity": "day",
-      "matchup": "Sharabutdin Magomedov vs Dana White",
-      "opponent": "Dana White",
-      "confidence": "high",
-      "detectedAt": "2026-12-02T00:47:24.790Z"
-    },
-    {
-      "boxerName": "Mario Pinto",
-      "sport": "mma",
-      "headline": "Mario Pinto vs Dana White on UFC Fight Night: Adesanya vs. Magomedov (2026-12-05)",
-      "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Magomedov",
-      "source": "Wikipedia (event page: UFC Fight Night: Adesanya vs. Magomedov)",
-      "publishedAt": "2026-12-02T00:49:19.867Z",
-      "date": "2026-12-05",
-      "granularity": "day",
-      "matchup": "Mario Pinto vs Dana White",
-      "opponent": "Dana White",
-      "confidence": "high",
-      "detectedAt": "2026-12-02T00:49:19.867Z"
-    },
-    {
-      "boxerName": "Israel Adesanya",
-      "sport": "kickboxing",
-      "headline": "Israel Adesanya vs Dana White on UFC Fight Night: Adesanya vs. Magomedov (2026-12-05)",
-      "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Magomedov",
-      "source": "Wikipedia (event page: UFC Fight Night: Adesanya vs. Magomedov)",
-      "publishedAt": "2026-12-02T01:01:04.532Z",
-      "date": "2026-12-05",
-      "granularity": "day",
-      "matchup": "Israel Adesanya vs Dana White",
-      "opponent": "Dana White",
-      "confidence": "high",
-      "detectedAt": "2026-12-02T01:01:04.532Z"
-    },
-    {
       "boxerName": "Jonathan Di Bella",
       "sport": "kickboxing",
       "headline": "Jonathan Di Bella — scheduled vs Wang Junguang",
@@ -266,20 +224,6 @@
       "detectedAt": "2026-12-02T00:48:27.657Z"
     },
     {
-      "boxerName": "Raul Rosas Jr.",
-      "sport": "mma",
-      "headline": "Raul Rosas Jr. vs Raul Rosas Jr on RAF 16 (2026-12-19)",
-      "url": "https://en.wikipedia.org/wiki/RAF_16",
-      "source": "Wikipedia (event page: RAF 16)",
-      "publishedAt": "2026-12-02T00:49:48.710Z",
-      "date": "2026-12-19",
-      "granularity": "day",
-      "matchup": "Raul Rosas Jr. vs Raul Rosas Jr",
-      "opponent": "Raul Rosas Jr",
-      "confidence": "high",
-      "detectedAt": "2026-12-02T00:49:48.710Z"
-    },
-    {
       "boxerName": "Bo Nickal",
       "sport": "mma",
       "headline": "Bo Nickal vs Yoel Romero on RAF 16 (2026-12-19)",
@@ -292,20 +236,6 @@
       "opponent": "Yoel Romero",
       "confidence": "high",
       "detectedAt": "2026-12-02T00:52:47.815Z"
-    },
-    {
-      "boxerName": "Marlon Moraes",
-      "sport": "muay thai",
-      "headline": "Marlon Moraes vs Ridge Lovett on RAF 16 (2026-12-19)",
-      "url": "https://en.wikipedia.org/wiki/RAF_16",
-      "source": "Wikipedia (event page: RAF 16)",
-      "publishedAt": "2026-12-02T01:10:27.628Z",
-      "date": "2026-12-19",
-      "granularity": "day",
-      "matchup": "Marlon Moraes vs Ridge Lovett",
-      "opponent": "Ridge Lovett",
-      "confidence": "high",
-      "detectedAt": "2026-12-02T01:10:27.628Z"
     },
     {
       "boxerName": "Abdulrashid Sadulaev",
@@ -334,20 +264,6 @@
       "opponent": "Shamil Mamedov",
       "confidence": "high",
       "detectedAt": "2026-12-02T01:23:02.905Z"
-    },
-    {
-      "boxerName": "David Baev",
-      "sport": "freestyle wrestling",
-      "headline": "David Baev vs Ridge Lovett on RAF 16 (2026-12-19)",
-      "url": "https://en.wikipedia.org/wiki/RAF_16",
-      "source": "Wikipedia (event page: RAF 16)",
-      "publishedAt": "2026-12-02T01:23:57.876Z",
-      "date": "2026-12-19",
-      "granularity": "day",
-      "matchup": "David Baev vs Ridge Lovett",
-      "opponent": "Ridge Lovett",
-      "confidence": "high",
-      "detectedAt": "2026-12-02T01:23:57.876Z"
     },
     {
       "boxerName": "Tajmuraz Salkazanov",
@@ -528,20 +444,6 @@
       "detectedAt": "2026-12-02T01:15:58.337Z"
     },
     {
-      "boxerName": "Magomed Zaynukov",
-      "sport": "mma",
-      "headline": "Magomed Zaynukov vs American Airlines Center on UFC Fight Night: Rodríguez vs. Garcia (2027-01-16)",
-      "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Rodr%C3%ADguez_vs._Garcia",
-      "source": "Wikipedia (event page: UFC Fight Night: Rodríguez vs. Garcia)",
-      "publishedAt": "2026-12-02T00:52:47.114Z",
-      "date": "2027-01-16",
-      "granularity": "day",
-      "matchup": "Magomed Zaynukov vs American Airlines Center",
-      "opponent": "American Airlines Center",
-      "confidence": "high",
-      "detectedAt": "2026-12-02T00:52:47.114Z"
-    },
-    {
       "boxerName": "Gabriel Bonfim",
       "sport": "mma",
       "headline": "Gabriel Bonfim vs Sean Brady on UFC Fight Night: Bonfim vs. Brady (2027-01-23)",
@@ -568,20 +470,6 @@
       "opponent": "Bryan Duran",
       "confidence": "high",
       "detectedAt": "2026-12-02T01:43:07.588Z"
-    },
-    {
-      "boxerName": "Islam Makhachev",
-      "sport": "mma",
-      "headline": "Islam Makhachev vs Ramadan on UFC 336 (2027-01-30)",
-      "url": "https://en.wikipedia.org/wiki/UFC_336",
-      "source": "Wikipedia (event page: UFC 336)",
-      "publishedAt": "2026-12-02T00:44:23.628Z",
-      "date": "2027-01-30",
-      "granularity": "day",
-      "matchup": "Islam Makhachev vs Ramadan",
-      "opponent": "Ramadan",
-      "confidence": "high",
-      "detectedAt": "2026-12-02T00:44:23.628Z"
     },
     {
       "boxerName": "Joshua Van",

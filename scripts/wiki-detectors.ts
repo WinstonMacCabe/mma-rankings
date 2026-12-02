@@ -447,7 +447,7 @@ function normalizeForCompare(s: string): string {
   return s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
 }
 
-const NON_PERSON_OPPONENT = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|tournament|prelim|main event|promotion|real american freestyle|\braf\b|world|cup|record|event|university|college|school|team)/i
+const NON_PERSON_OPPONENT = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|\bcenter\b|tournament|prelim|main event|promotion|real american freestyle|\braf\b|world|cup|record|event|university|college|school|team)/i
 
 // A cell that is only a presentation attribute ("align=left", "style=\"...\""),
 // not a value. Record tables carry these mid-row as `|| || align=left | Name`,
@@ -462,7 +462,7 @@ const LOCATION_OPPONENT = /(bangkok|jakarta|yokohama|tokyo|osaka|pattaya|phnom p
 function looksLikeOpponent(candidate: string, clean: string): boolean {
   const c = candidate.trim()
   if (!c || c.length < 2 || c.length > 50) return false
-  if (c.toLowerCase() === clean.toLowerCase()) return false
+  if (normalizeForCompare(c) === normalizeForCompare(clean)) return false
   if (/[0-9,]/.test(c)) return false
   if (NON_PERSON_OPPONENT.test(c)) return false
   if (LOCATION_OPPONENT.test(c)) return false
@@ -516,17 +516,20 @@ function eventPageOpponent(wikitext: string, fighter: WikiRosterFighter): string
   // to opponents (e.g. Dana White and American Airlines Center).
   const escaped = fighter.clean.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '[ _-]+')
   const fighterLink = new RegExp(`\\[\\[${escaped}(?:\\|[^\\]]+)?\\]\\]`, 'i')
-  for (const row of wikitext.split(/\n\s*\|-\s*/).filter(Boolean)) {
-    if (!fighterLink.test(row) && !new RegExp(`\\b${escaped}\\b`, 'i').test(stripWikiMarkup(row))) continue
-    const vs = /\|\s*(?:vs\.?|versus)\s*\|/i.exec(row)
-    if (!vs) continue
-    const left = row.slice(0, vs.index)
-    const right = row.slice(vs.index + vs[0].length)
-    const side = fighterLink.test(left) || new RegExp(`\\b${escaped}\\b`, 'i').test(stripWikiMarkup(left)) ? right : left
-    const candidates = [...side.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)]
-      .map(m => stripWikiMarkup(m[1]!).trim())
-      .filter(candidate => looksLikeOpponent(candidate, fighter.clean))
-    if (candidates.length > 0) return candidates[0]!
+  const tableRows = wikitext.split(/\n\s*\|-\s*/)
+  if (tableRows.length > 1) {
+    for (const row of tableRows.filter(Boolean)) {
+      if (!fighterLink.test(row) && !new RegExp(`\\b${escaped}\\b`, 'i').test(stripWikiMarkup(row))) continue
+      const vs = /\|\s*(?:vs\.?|versus)\s*\|/i.exec(row)
+      if (!vs) continue
+      const left = row.slice(0, vs.index)
+      const right = row.slice(vs.index + vs[0].length)
+      const side = fighterLink.test(left) || new RegExp(`\\b${escaped}\\b`, 'i').test(stripWikiMarkup(left)) ? right : left
+      const candidates = [...side.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)]
+        .map(m => stripWikiMarkup(m[1]!).trim())
+        .filter(candidate => looksLikeOpponent(candidate, fighter.clean))
+      if (candidates.length > 0) return candidates[0]!
+    }
   }
   return null
 }
@@ -973,19 +976,29 @@ export async function scheduledInPromotionEvents(
       if (!/\b(?:vs\.?|versus|opponent|bout|fight|challenger|champion)\b/i.test(nearby)) continue
       const eventOpponent = eventPageOpponent(eventWiki, fighter)
       const announced = scheduledInProse(eventWiki, fighter, ref)[0]
-      if (announced?.matchup) {
+      if (announced) {
         const linkedOpponent = eventOpponent ?? opponentLinkedAfterFighter(eventWiki, fighter)
         if (linkedOpponent) {
           announced.opponent = linkedOpponent
           announced.matchup = `${fighter.name} vs ${linkedOpponent}`
           announced.headline = `${fighter.name} vs ${linkedOpponent} on ${display} (${announced.date})`
         }
-        announced.url = `https://en.wikipedia.org/wiki/${encodeURIComponent(eventTitleRaw.replace(/ /g, '_'))}`
-        announced.source = `Wikipedia (event page: ${eventTitleRaw})`
-        res.entries.push(announced)
-        break
+        if (announced.matchup) {
+          announced.url = `https://en.wikipedia.org/wiki/${encodeURIComponent(eventTitleRaw.replace(/ /g, '_'))}`
+          announced.source = `Wikipedia (event page: ${eventTitleRaw})`
+          res.entries.push(announced)
+          break
+        }
+        // Date-only prose on an event page: prefer structured event opponent over
+        // the loose card-row fallback below (which can pick page-level links).
+        if (!linkedOpponent) continue
       }
-      const cardRow = eventWiki.split(/\n\|-/).find(r => r.toLowerCase().includes(clean) && /\bvs\.?\b|\|\s*versus\s*\|/i.test(r)) ?? ''
+      // Only scan actual wikitable rows. MMAevent-template pages have no "|-"
+      // separators, so splitting would return the whole page and pick unrelated links.
+      const tableRows = eventWiki.split(/\n\|-/)
+      const cardRow = tableRows.length > 1
+        ? tableRows.find(r => r.toLowerCase().includes(clean) && /\bvs\.?\b|\|\s*versus\s*\|/i.test(r)) ?? ''
+        : ''
       const linkRe = /\[{2}([^\]|]+)(?:\|[^\]]+)?\]{2}/g
       const opponents: string[] = []
       let om: RegExpExecArray | null
@@ -993,7 +1006,7 @@ export async function scheduledInPromotionEvents(
         const candidateOpponent = stripWikiMarkup(om[1]!).trim()
         if (candidateOpponent.split(/\s+/).length >= 2 && looksLikeOpponent(candidateOpponent, fighter.clean) && !opponents.includes(candidateOpponent)) opponents.push(candidateOpponent)
       }
-      const opponent = opponents[0]
+      const opponent = opponents[0] ?? eventOpponent ?? undefined
       if (!opponent) continue
       const dateStr = `${effectiveDate.year}-${String(effectiveDate.month + 1).padStart(2, '0')}-${String(effectiveDate.day).padStart(2, '0')}`
       res.entries.push({
