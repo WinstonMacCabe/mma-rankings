@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T01:58:15.209Z",
+  "lastUpdated": "2026-12-02T00:44:15.226Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -2709,28 +2709,6 @@
       "birthDate": "1991-10-22",
       "gender": "female"
     },
-    "Lisa Ellis (martial artist)": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "birthDate": "1982-11-15",
-      "gender": "female"
-    },
-    "Jodie Esquibel": {
-      "wins": 7,
-      "kos": 2,
-      "losses": 7,
-      "draws": 1,
-      "noContests": 0,
-      "total": 15,
-      "nationality": "U.S.",
-      "weightClass": "Strawweight",
-      "birthDate": "1986-05-07",
-      "gender": "female"
-    },
     "Nursulton Ruziboev": {
       "wins": 2,
       "kos": 0,
@@ -2757,18 +2735,6 @@
       "birthDate": "1981",
       "gender": "female"
     },
-    "Kathy Long": {
-      "wins": 2,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kathy_Long.jpg",
-      "birthDate": "1964",
-      "gender": "female"
-    },
     "Felice Herrig": {
       "wins": 1,
       "kos": 1,
@@ -2782,6 +2748,16 @@
       "birthDate": "1984-09-18",
       "gender": "female"
     },
+    "Lisa Ellis (martial artist)": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "birthDate": "1982-11-15",
+      "gender": "female"
+    },
     "Ana Julaton": {
       "wins": 14,
       "kos": 2,
@@ -2793,6 +2769,18 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ana_Julaton_(cropped).jpg",
       "birthDate": "1983-11-28",
+      "gender": "female"
+    },
+    "Jodie Esquibel": {
+      "wins": 7,
+      "kos": 2,
+      "losses": 7,
+      "draws": 1,
+      "noContests": 0,
+      "total": 15,
+      "nationality": "U.S.",
+      "weightClass": "Strawweight",
+      "birthDate": "1986-05-07",
       "gender": "female"
     },
     "Justine Kish": {
@@ -2866,6 +2854,18 @@
       "nationality": "Arizona",
       "weightClass": "Strawweight",
       "birthDate": "1981",
+      "gender": "female"
+    },
+    "Kathy Long": {
+      "wins": 2,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 3,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kathy_Long.jpg",
+      "birthDate": "1964",
       "gender": "female"
     },
     "Claressa Shields": {
@@ -3163,18 +3163,6 @@
       "birthDate": "1967",
       "gender": "female"
     },
-    "Emiko Raika": {
-      "wins": 25,
-      "kos": 10,
-      "losses": 8,
-      "draws": 1,
-      "noContests": 0,
-      "total": 34,
-      "nationality": "Japanese",
-      "weightClass": "Lightweight",
-      "birthDate": "1975",
-      "gender": "female"
-    },
     "Rena Kubota": {
       "wins": 35,
       "kos": 11,
@@ -3197,6 +3185,18 @@
       "nationality": "Japan",
       "weightClass": "Bantamweight",
       "birthDate": "1980",
+      "gender": "female"
+    },
+    "Emiko Raika": {
+      "wins": 25,
+      "kos": 10,
+      "losses": 8,
+      "draws": 1,
+      "noContests": 0,
+      "total": 34,
+      "nationality": "Japanese",
+      "weightClass": "Lightweight",
+      "birthDate": "1975",
       "gender": "female"
     },
     "Sexy Star": {
@@ -3259,18 +3259,6 @@
       "birthDate": "1988",
       "gender": "female"
     },
-    "Gentiane Lupi": {
-      "wins": 7,
-      "kos": 4,
-      "losses": 3,
-      "draws": 1,
-      "noContests": 0,
-      "total": 11,
-      "nationality": "New Zealand",
-      "weightClass": "Bantamweight",
-      "birthDate": "1975",
-      "gender": "female"
-    },
     "Genah Fabian": {
       "wins": 0,
       "kos": 0,
@@ -3305,6 +3293,18 @@
       "nationality": "Russian",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Julia_Berezikova.jpg",
       "birthDate": "1983",
+      "gender": "female"
+    },
+    "Gentiane Lupi": {
+      "wins": 7,
+      "kos": 4,
+      "losses": 3,
+      "draws": 1,
+      "noContests": 0,
+      "total": 11,
+      "nationality": "New Zealand",
+      "weightClass": "Bantamweight",
+      "birthDate": "1975",
       "gender": "female"
     },
     "Loma Lookboonmee": {
@@ -5568,19 +5568,6 @@
       "birthDate": "1991",
       "gender": "male"
     },
-    "Prajanchai P.K.Saenchaimuaythaigym": {
-      "wins": 3,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "Thailand",
-      "weightClass": "Bantamweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Prajanchai_Por._Petnamtong_5.jpg",
-      "birthDate": "1994",
-      "gender": "male"
-    },
     "Poot Lorlek": {
       "wins": 8,
       "kos": 3,
@@ -5707,16 +5694,17 @@
       "birthDate": "1998",
       "gender": "male"
     },
-    "Samliam Singmanee": {
-      "wins": 0,
+    "Prajanchai P.K.Saenchaimuaythaigym": {
+      "wins": 3,
       "kos": 0,
-      "losses": 1,
+      "losses": 0,
       "draws": 0,
       "noContests": 0,
-      "total": 1,
-      "nationality": "Nakhon Si Thammarat",
-      "weightClass": "Flyweight",
-      "birthDate": "1974-06-26",
+      "total": 3,
+      "nationality": "Thailand",
+      "weightClass": "Bantamweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Prajanchai_Por._Petnamtong_5.jpg",
+      "birthDate": "1994",
       "gender": "male"
     },
     "Saengsakda Kittikasem": {
@@ -5837,6 +5825,18 @@
       "nationality": "Thai",
       "weightClass": "Flyweight",
       "birthDate": "1972-04-24",
+      "gender": "male"
+    },
+    "Samliam Singmanee": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Nakhon Si Thammarat",
+      "weightClass": "Flyweight",
+      "birthDate": "1974-06-26",
       "gender": "male"
     },
     "Sanghiran Lukbanyai": {
@@ -6238,18 +6238,6 @@
       "birthDate": "1979-10-03",
       "gender": "male"
     },
-    "Charley Burley": {
-      "wins": 83,
-      "kos": 48,
-      "losses": 12,
-      "draws": 2,
-      "noContests": 1,
-      "total": 98,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/CharleyBurley.jpeg",
-      "birthDate": "1917-09-06",
-      "gender": "male"
-    },
     "Denys Berinchyk": {
       "wins": 19,
       "kos": 4,
@@ -6297,16 +6285,16 @@
       "birthDate": "1866",
       "gender": "male"
     },
-    "John L. Sullivan": {
-      "wins": 47,
-      "kos": 34,
-      "losses": 1,
+    "Charley Burley": {
+      "wins": 83,
+      "kos": 48,
+      "losses": 12,
       "draws": 2,
       "noContests": 1,
-      "total": 51,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/John_L_Sullivan.png",
-      "birthDate": "1858",
+      "total": 98,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/CharleyBurley.jpeg",
+      "birthDate": "1917-09-06",
       "gender": "male"
     },
     "Paulie Malignaggi": {
@@ -6379,16 +6367,16 @@
       "birthDate": "1990",
       "gender": "male"
     },
-    "Jem Mace": {
-      "wins": 27,
-      "kos": 14,
-      "losses": 5,
-      "draws": 7,
-      "noContests": 0,
-      "total": 39,
-      "nationality": "British",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jem_Mace%2C_1831-1910_LCCN2002706367.jpg",
-      "birthDate": "1831-04-08",
+    "John L. Sullivan": {
+      "wins": 47,
+      "kos": 34,
+      "losses": 1,
+      "draws": 2,
+      "noContests": 1,
+      "total": 51,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/John_L_Sullivan.png",
+      "birthDate": "1858",
       "gender": "male"
     },
     "James DeGale": {
@@ -6413,6 +6401,18 @@
       "nationality": "American",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Nonpareil_Jack_Dempsey_portrait.jpg",
       "birthDate": "1862-12-15",
+      "gender": "male"
+    },
+    "Jem Mace": {
+      "wins": 27,
+      "kos": 14,
+      "losses": 5,
+      "draws": 7,
+      "noContests": 0,
+      "total": 39,
+      "nationality": "British",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jem_Mace%2C_1831-1910_LCCN2002706367.jpg",
+      "birthDate": "1831-04-08",
       "gender": "male"
     },
     "John Morrissey": {

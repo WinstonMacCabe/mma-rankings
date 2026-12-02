@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:12:27.226Z",
+  "generatedAt": "2026-12-02T01:52:44.604Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 10,
+      "count": 11,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 36,
+      "count": 35,
       "ok": true
     },
     {
@@ -55,7 +55,7 @@
       "name": "Cagliari",
       "short": "Cagliari",
       "label": "Soccer",
-      "count": 14,
+      "count": 13,
       "ok": true
     },
     {
@@ -101,44 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-11-30-nashville-predators-ottawa-senators",
-      "date": "2026-11-30",
-      "kickoff": "2026-11-30T18:00Z",
-      "home": "Nashville Predators",
-      "away": "Ottawa Senators",
-      "homeShort": "Predators",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Bridgestone Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-11-30-cagliari-ac-milan",
-      "date": "2026-11-30",
-      "kickoff": "2026-11-30T19:45Z",
-      "home": "Cagliari",
-      "away": "AC Milan",
-      "homeShort": "Cagliari",
-      "awayShort": "MIL",
-      "competition": "Serie A",
-      "venue": "Unipol Domus",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [
-        "cagliari"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-01-houston-rockets-toronto-raptors",
       "date": "2026-12-01",
@@ -3143,6 +3105,25 @@
       ],
       "awayKeys": [],
       "source": "ESPN"
+    },
+    {
+      "id": "2027-03-01-toronto-blue-jays-pittsburgh-pirates",
+      "date": "2027-03-01",
+      "kickoff": "2027-03-01T18:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "Pittsburgh Pirates",
+      "homeShort": "Blue Jays",
+      "awayShort": "PIT",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
     }
   ]
 }
