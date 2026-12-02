@@ -982,6 +982,7 @@ export async function scheduledInPromotionEvents(
           announced.opponent = linkedOpponent
           announced.matchup = `${fighter.name} vs ${linkedOpponent}`
           announced.headline = `${fighter.name} vs ${linkedOpponent} on ${display} (${announced.date})`
+          announced.confidence = announced.granularity === 'day' ? 'high' : 'medium'
         }
         if (announced.matchup) {
           announced.url = `https://en.wikipedia.org/wiki/${encodeURIComponent(eventTitleRaw.replace(/ /g, '_'))}`
