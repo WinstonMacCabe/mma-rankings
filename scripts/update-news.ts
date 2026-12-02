@@ -914,7 +914,14 @@ function selectInWindowItems(items: RssItem[], cutoff: string, cap: number): Rss
 }
 
 function fightKey(f: ScheduledEntry): string {
-  return `${f.boxerName.toLowerCase()}|${f.date}`
+  const normalize = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
+  if (f.matchup && f.opponent) {
+    const names = [f.boxerName, f.opponent]
+      .map(normalize)
+      .sort()
+    return `${f.sport}|${f.date}|${names.join('|')}`
+  }
+  return `${f.sport}|${normalize(f.boxerName)}|${f.date}`
 }
 
 // Older scans could roll a yearless date into the following year after the
@@ -975,6 +982,19 @@ function isUnsupportedBooking(dated: boolean, paired: boolean, booked: boolean):
 function isUnsupportedNewsRow(f: ScheduledEntry): boolean {
   if (/wikipedia\.org/.test(f.url)) return false
   return isUnsupportedBooking(assertsOwnDate(f.headline), Boolean(f.matchup), BOOKING_RE.test(f.headline))
+}
+
+// Event-page rows are exempt from the news headline gate, but malformed rows
+// from older event scans still need to be retired when the nightly merge runs.
+// These are the exact failure modes the structured event-card parser now
+// prevents: a venue/promoter used as an opponent, or a fighter matched with
+// themself.
+function isMalformedEventPageRow(f: ScheduledEntry): boolean {
+  if (!/wikipedia\.org/.test(f.url) || !/^Wikipedia \(event page:/i.test(f.source)) return false
+  if (!f.opponent || !f.matchup) return false
+  const normalize = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
+  if (normalize(f.boxerName) === normalize(f.opponent)) return true
+  return /\b(?:arena|stadium|center|centre|airlines|championship|promotion|promoter|president|owner|venue)\b/i.test(f.opponent)
 }
 
 async function main() {
@@ -1154,6 +1174,7 @@ async function main() {
     // forward forever. Retire them here instead.
     if (isSkippedEventUrl(f.url)) continue
     if (isUnsupportedNewsRow(f)) continue
+    if (isMalformedEventPageRow(f)) continue
     if (isStaleYearRollover(f)) continue
     const ts = new Date(f.granularity === 'day' ? f.date : `${f.date}-01`)
     if (isNaN(ts.getTime()) || ts < keepFrom) continue

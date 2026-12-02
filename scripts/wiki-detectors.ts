@@ -509,20 +509,24 @@ function eventPageOpponent(wikitext: string, fighter: WikiRosterFighter): string
       .filter(candidate => looksLikeOpponent(candidate, fighter.clean))
     if (candidates.length > 0) return candidates[candidates.length - 1]!
   }
-  const chunks = wikitext.split(/\n\s*\n/).filter(chunk => {
-    const low = stripWikiMarkup(chunk).toLowerCase()
-    return low.includes(clean) || low.includes(surname)
-  })
-  for (const raw of chunks) {
-    const sentence = stripToProse(raw)
-    const low = sentence.toLowerCase()
-    if (!low.includes(clean) && !low.includes(surname)) continue
-    const links = [...sentence.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)]
+  // Generic event cards often use ordinary wikitable rows rather than the
+  // MMAevent template. Only accept an opponent from the same row and the side
+  // after an explicit `vs` separator. The old paragraph fallback scanned all
+  // nearby links and consequently promoted venues, promoters, and other bouts
+  // to opponents (e.g. Dana White and American Airlines Center).
+  const escaped = fighter.clean.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '[ _-]+')
+  const fighterLink = new RegExp(`\\[\\[${escaped}(?:\\|[^\\]]+)?\\]\\]`, 'i')
+  for (const row of wikitext.split(/\n\s*\|-\s*/).filter(Boolean)) {
+    if (!fighterLink.test(row) && !new RegExp(`\\b${escaped}\\b`, 'i').test(stripWikiMarkup(row))) continue
+    const vs = /\|\s*(?:vs\.?|versus)\s*\|/i.exec(row)
+    if (!vs) continue
+    const left = row.slice(0, vs.index)
+    const right = row.slice(vs.index + vs[0].length)
+    const side = fighterLink.test(left) || new RegExp(`\\b${escaped}\\b`, 'i').test(stripWikiMarkup(left)) ? right : left
+    const candidates = [...side.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)]
       .map(m => stripWikiMarkup(m[1]!).trim())
       .filter(candidate => looksLikeOpponent(candidate, fighter.clean))
-    if (links.length > 0 && /\b(?:between|against|face|fight|bout|scheduled|versus|vs\.?)\b/i.test(sentence)) {
-      return links[links.length - 1]!
-    }
+    if (candidates.length > 0) return candidates[0]!
   }
   return null
 }
