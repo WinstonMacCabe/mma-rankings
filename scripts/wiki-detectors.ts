@@ -106,7 +106,54 @@ async function requestWikitext(url: string): Promise<string | null> {
   })
 }
 
+// The promotion scan asks for the same list/event pages once per fighter. Cache
+// the in-flight promise so concurrent fighters share one fetch, but never keep a
+// null result: a transient 429/5xx or an API error body must not hide that page
+// for the rest of the run.
+const pageCache = new Map<string, Promise<string | null>>()
+let pageCacheHits = 0
+let pageCacheMisses = 0
+let pageCacheFailures = 0
+
+function normalizeWikiTitle(title: string): string {
+  return title.replace(/_/g, ' ').replace(/\s+/g, ' ').trim()
+}
+
+function wikiTitleFromUrl(url: string): string | null {
+  const raw = url.split('/wiki/')[1]
+  if (!raw) return null
+  try {
+    return decodeURIComponent(raw).replace(/_/g, ' ')
+  } catch {
+    return raw.replace(/_/g, ' ')
+  }
+}
+
+export function getWikiPageCacheStats(): {
+  hits: number
+  misses: number
+  failures: number
+  size: number
+} {
+  return { hits: pageCacheHits, misses: pageCacheMisses, failures: pageCacheFailures, size: pageCache.size }
+}
+
+export function clearWikiPageCache(): void {
+  pageCache.clear()
+  pageCacheHits = 0
+  pageCacheMisses = 0
+  pageCacheFailures = 0
+}
+
 async function fetchPageWikitext(title: string): Promise<string | null> {
+  const key = normalizeWikiTitle(title)
+  const cached = pageCache.get(key)
+  if (cached) {
+    pageCacheHits++
+    return cached
+  }
+
+  pageCacheMisses++
   const params = new URLSearchParams({
     action: 'query',
     prop: 'revisions',
@@ -114,18 +161,29 @@ async function fetchPageWikitext(title: string): Promise<string | null> {
     rvslots: 'main',
     format: 'json',
     origin: '*',
-    titles: title,
+    titles: key,
   })
   const url = `${WIKI_API}?${params.toString()}`
-  for (let attempt = 1; attempt <= WIKI_ATTEMPTS; attempt++) {
-    try {
-      return await requestWikitext(url)
-    } catch {
-      // 429/HTTP blips are transient; the gate keeps global request spacing.
+  const pending = (async () => {
+    for (let attempt = 1; attempt <= WIKI_ATTEMPTS; attempt++) {
+      try {
+        return await requestWikitext(url)
+      } catch {
+        // 429/HTTP blips are transient; the gate keeps global request spacing.
+      }
+      await new Promise(r => setTimeout(r, 1000 * attempt))
     }
-    await new Promise(r => setTimeout(r, 1000 * attempt))
+    return null
+  })().catch(() => null)
+
+  pageCache.set(key, pending)
+  const result = await pending
+  if (result === null) {
+    // Do not memoize failures. A later fighter may succeed on a retry.
+    pageCache.delete(key)
+    pageCacheFailures++
   }
-  return null
+  return result
 }
 
 const eventSearchCache = new Map<string, string[]>()
@@ -1064,14 +1122,16 @@ export async function scanFighterFromWikipedia(
   // those rows once more before the date merge so an earlier fighter-page
   // prose result cannot win with a stale/other-card opponent.
   for (const entry of out.filter(e => e.source.startsWith('Wikipedia (event page:'))) {
-    const title = entry.url.split('/wiki/')[1]?.replace(/_/g, ' ')
-    if (!title) continue
-    const eventWiki = await fetchPageWikitext(title)
+    // entry.url is percent-encoded; decode it so the page cache sees the same
+    // title the promotion scan used.
+    const eventTitle = wikiTitleFromUrl(entry.url)
+    if (!eventTitle) continue
+    const eventWiki = await fetchPageWikitext(eventTitle)
     const opponent = eventWiki ? eventPageOpponent(eventWiki, fighter) : null
     if (opponent) {
       entry.opponent = opponent
       entry.matchup = `${fighter.name} vs ${opponent}`
-      entry.headline = `${fighter.name} vs ${opponent} on ${title} (${entry.date})`
+      entry.headline = `${fighter.name} vs ${opponent} on ${eventTitle} (${entry.date})`
     }
   }
 

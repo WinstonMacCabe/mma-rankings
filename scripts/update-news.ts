@@ -1,5 +1,5 @@
 import { readRankings } from '../lib/storage'
-import { scanFighterFromWikipedia, isSkippedEventUrl } from './wiki-detectors'
+import { scanFighterFromWikipedia, isSkippedEventUrl, getWikiPageCacheStats } from './wiki-detectors'
 import * as fs from 'fs/promises'
 import * as path from 'path'
 import { load as loadHtml } from 'cheerio'
@@ -1140,6 +1140,9 @@ async function main() {
       console.error(`[schedule-scan] wiki scan failed for ${fighter.clean}: ${err instanceof Error ? err.message : String(err)}`)
     }
   })
+
+  const wikiCache = getWikiPageCacheStats()
+  console.log(`[schedule-scan] wiki page cache: ${wikiCache.hits} hits, ${wikiCache.misses} misses, ${wikiCache.failures} failed, ${wikiCache.size} cached`)
 
   if (!WIKIPEDIA_ONLY && fetched === 0) {
     console.error(`[schedule-scan] all ${scanList.length} feeds failed. Leaving existing data untouched.`)
