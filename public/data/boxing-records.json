@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T00:44:15.226Z",
+  "lastUpdated": "2026-12-03T00:43:44.486Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -6250,18 +6250,6 @@
       "birthDate": "1988",
       "gender": "male"
     },
-    "Emil Novruzov": {
-      "wins": 3,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "Azerbaijani Russian",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Emil_Novruzov.jpg",
-      "birthDate": "1995",
-      "gender": "male"
-    },
     "Ashley Brace": {
       "wins": 8,
       "kos": 2,
@@ -6353,6 +6341,18 @@
       "total": 12,
       "nationality": "American",
       "birthDate": "1996-01-04",
+      "gender": "male"
+    },
+    "Emil Novruzov": {
+      "wins": 3,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 3,
+      "nationality": "Azerbaijani Russian",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Emil_Novruzov.jpg",
+      "birthDate": "1995",
       "gender": "male"
     },
     "Britain Hart": {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:52:44.604Z",
+  "generatedAt": "2026-12-03T00:47:33.581Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 11,
+      "count": 12,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 35,
+      "count": 36,
       "ok": true
     },
     {
@@ -101,25 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-01-houston-rockets-toronto-raptors",
-      "date": "2026-12-01",
-      "kickoff": "2026-12-02T01:30Z",
-      "home": "Houston Rockets",
-      "away": "Toronto Raptors",
-      "homeShort": "Rockets",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Toyota Center (Houston)",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-02-san-antonio-spurs-toronto-raptors",
       "date": "2026-12-02",
@@ -3124,6 +3105,63 @@
       ],
       "awayKeys": [],
       "source": "MLB"
+    },
+    {
+      "id": "2027-03-02-new-york-yankees-toronto-blue-jays",
+      "date": "2027-03-02",
+      "kickoff": "2027-03-02T23:35:00Z",
+      "home": "New York Yankees",
+      "away": "Toronto Blue Jays",
+      "homeShort": "NYY",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "George M. Steinbrenner Field",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-02-miami-heat-toronto-raptors",
+      "date": "2027-03-02",
+      "kickoff": "2027-03-03T00:30Z",
+      "home": "Miami Heat",
+      "away": "Toronto Raptors",
+      "homeShort": "Heat",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Kaseya Center",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-02-new-jersey-devils-ottawa-senators",
+      "date": "2027-03-02",
+      "kickoff": "2027-03-03T00:00Z",
+      "home": "New Jersey Devils",
+      "away": "Ottawa Senators",
+      "homeShort": "Devils",
+      "awayShort": "Senators",
+      "competition": "NHL",
+      "venue": "Prudential Center",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "senators"
+      ],
+      "source": "ESPN"
     }
   ]
 }
