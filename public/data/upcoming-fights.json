@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T00:43:44.978Z",
+  "lastUpdated": "2026-12-03T01:25:20.595Z",
   "fights": [
     {
       "boxerName": "Monika Chochlíková",
@@ -196,20 +196,6 @@
       "opponent": "Joe Pyfer",
       "confidence": "high",
       "detectedAt": "2026-12-03T00:44:32.166Z"
-    },
-    {
-      "boxerName": "Ian Machado Garry",
-      "sport": "mma",
-      "headline": "Garry was scheduled to face Yaroslav Amosov on 12 December 2026 at UFC 335.",
-      "url": "https://en.wikipedia.org/wiki/Ian_Machado_Garry",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-03T00:44:35.209Z",
-      "date": "2026-12-12",
-      "granularity": "day",
-      "matchup": "Ian Machado Garry vs Yaroslav Amosov",
-      "opponent": "Yaroslav Amosov",
-      "confidence": "high",
-      "detectedAt": "2026-12-03T00:44:35.209Z"
     },
     {
       "boxerName": "Sergei Pavlovich",
