@@ -1088,6 +1088,27 @@ export async function scheduledInPromotionEvents(
   return res
 }
 
+/**
+ * Event cards are authoritative for the date as well as the opponent. Fighter
+ * pages often keep a stale "was scheduled to face X on [old date]" sentence
+ * after the bout moves; if an event page names the same opponent, drop the
+ * prose row so the old date cannot reappear on the calendar.
+ */
+function dropStaleProseRows(entries: WikiScheduledEntry[]): WikiScheduledEntry[] {
+  const eventOpponents = new Set(
+    entries
+      .filter(e => e.source.startsWith('Wikipedia (event page:'))
+      .map(e => normalizeForCompare(e.opponent ?? ''))
+      .filter(Boolean),
+  )
+  if (!eventOpponents.size) return entries
+  return entries.filter(e => {
+    if (e.source !== 'Wikipedia (fighter page prose)') return true
+    const opponent = normalizeForCompare(e.opponent ?? '')
+    return !opponent || !eventOpponents.has(opponent)
+  })
+}
+
 // ---------- orchestrator: one fetch of the fighter's own page, run all three ----------
 /**
  * Fetches the fighter's Wikipedia page ONCE and runs every detector that keys off
@@ -1135,11 +1156,17 @@ export async function scanFighterFromWikipedia(
     }
   }
 
+  // A fighter page can keep a stale "was scheduled to face X on [old date]"
+  // sentence after the bout moves. For MMA, let the event card's date win over
+  // that prose row so the old date cannot reappear on the calendar. Scoped to
+  // MMA so the shared boxing detector keeps its existing behaviour.
+  const rowsForDateMerge = mmaOnly ? dropStaleProseRows(out) : out
+
   // Dedupe wiki rows within a single fighter by date (prose/record win over the
   // promo event-list row for the same date). Keeps the email clean when the same
   // booking is detected both in the fighter prose and on the promotion event page.
   const seenDates = new Map<string, WikiScheduledEntry>()
-  for (const e of out) {
+  for (const e of rowsForDateMerge) {
     const existing = seenDates.get(e.date)
     if (!existing || e.source.startsWith('Wikipedia (event page:')) seenDates.set(e.date, e)
   }
