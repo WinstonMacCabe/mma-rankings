@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T01:25:20.595Z",
+  "lastUpdated": "2026-12-03T01:30:57.855Z",
   "fights": [
     {
       "boxerName": "Monika Chochlíková",
@@ -182,20 +182,6 @@
       "opponent": "Desiree Yanez",
       "confidence": "high",
       "detectedAt": "2026-12-03T00:47:25.554Z"
-    },
-    {
-      "boxerName": "Bo Nickal",
-      "sport": "mma",
-      "headline": "Nickal was scheduled to face Joe Pyfer on December 12, 2026 at UFC 335.",
-      "url": "https://en.wikipedia.org/wiki/Bo_Nickal",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-03T00:44:32.166Z",
-      "date": "2026-12-12",
-      "granularity": "day",
-      "matchup": "Bo Nickal vs Joe Pyfer",
-      "opponent": "Joe Pyfer",
-      "confidence": "high",
-      "detectedAt": "2026-12-03T00:44:32.166Z"
     },
     {
       "boxerName": "Sergei Pavlovich",
