@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:47:33.581Z",
+  "generatedAt": "2026-12-04T00:46:09.387Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 12,
+      "count": 13,
       "ok": true
     },
     {
@@ -47,7 +47,7 @@
       "name": "Hamburger SV",
       "short": "Hamburg",
       "label": "Soccer",
-      "count": 12,
+      "count": 13,
       "ok": true
     },
     {
@@ -87,7 +87,7 @@
       "name": "Clube do Remo",
       "short": "Remo",
       "label": "Soccer",
-      "count": 1,
+      "count": 0,
       "ok": true
     },
     {
@@ -101,63 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-02-san-antonio-spurs-toronto-raptors",
-      "date": "2026-12-02",
-      "kickoff": "2026-12-03T01:00Z",
-      "home": "San Antonio Spurs",
-      "away": "Toronto Raptors",
-      "homeShort": "Spurs",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Frost Bank Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-02-manchester-city-leeds-united",
-      "date": "2026-12-02",
-      "kickoff": "2026-12-02T19:30Z",
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "homeShort": "Man City",
-      "awayShort": "LEE",
-      "competition": "Premier League",
-      "venue": "Etihad Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [
-        "man-city"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-02-remo-corinthians",
-      "date": "2026-12-02",
-      "kickoff": "2026-12-03T00:30Z",
-      "home": "Remo",
-      "away": "Corinthians",
-      "homeShort": "Remo",
-      "awayShort": "COR",
-      "competition": "Série A",
-      "venue": "Mangueirão",
-      "teamKeys": [
-        "remo"
-      ],
-      "homeKeys": [
-        "remo"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-03-ottawa-senators-new-jersey-devils",
       "date": "2026-12-03",
@@ -3161,6 +3104,82 @@
       "awayKeys": [
         "senators"
       ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-03-hamburg-sv-sc-paderborn-07",
+      "date": "2027-03-03",
+      "kickoff": "2027-03-03T20:00Z",
+      "home": "Hamburg SV",
+      "away": "SC Paderborn 07",
+      "homeShort": "Hamburg",
+      "awayShort": "SCP",
+      "competition": "Bundesliga",
+      "venue": "Volksparkstadion",
+      "teamKeys": [
+        "hamburger-sv"
+      ],
+      "homeKeys": [
+        "hamburger-sv"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-03-toronto-blue-jays-tampa-bay-rays",
+      "date": "2027-03-03",
+      "kickoff": "2027-03-03T18:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "Tampa Bay Rays",
+      "homeShort": "Blue Jays",
+      "awayShort": "TB",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-03-miami-heat-toronto-raptors",
+      "date": "2027-03-03",
+      "kickoff": "2027-03-04T00:30Z",
+      "home": "Miami Heat",
+      "away": "Toronto Raptors",
+      "homeShort": "Heat",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Kaseya Center",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-03-manchester-city-everton",
+      "date": "2027-03-03",
+      "kickoff": "2027-03-03T20:00Z",
+      "home": "Manchester City",
+      "away": "Everton",
+      "homeShort": "Man City",
+      "awayShort": "EVE",
+      "competition": "Premier League",
+      "venue": "Etihad Stadium",
+      "teamKeys": [
+        "man-city"
+      ],
+      "homeKeys": [
+        "man-city"
+      ],
+      "awayKeys": [],
       "source": "ESPN"
     }
   ]
