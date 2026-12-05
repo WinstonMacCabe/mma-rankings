@@ -518,20 +518,6 @@
       "detectedAt": "2026-12-05T00:45:32.249Z"
     },
     {
-      "boxerName": "Darren Till",
-      "sport": "bare knuckle",
-      "headline": "On 29 December, Till's new opponent was announced to be American mixed martial artist Anthony Taylor.",
-      "url": "https://en.wikipedia.org/wiki/Darren_Till",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-05T00:45:48.354Z",
-      "date": "2026-12-29",
-      "granularity": "day",
-      "matchup": "Darren Till vs Anthony Taylor",
-      "opponent": "Anthony Taylor",
-      "confidence": "high",
-      "detectedAt": "2026-12-05T00:45:48.354Z"
-    },
-    {
       "boxerName": "Chhut Serey Vannthong",
       "sport": "kun khmer",
       "headline": "Chhut Serey Vannthong on K-1 World MAX 2026 -70kg World Championship Tournament Final (2026-12-29)",

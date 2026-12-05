@@ -689,6 +689,21 @@ export function scheduledInProse(
       )
       const announcement = dateSentence ?? (announcementIndex >= 0 ? contextSentences[announcementIndex]! : context)
       if (/\b(?:withdrawn|withdrew|cancelled|canceled|unable to compete|did not compete|could not compete|pulled out)\b/i.test(announcement)) continue
+      // "On 29 December, Till's new opponent was announced to be Anthony
+      // Taylor" carries the date of the announcement, not the fight. The fight
+      // itself may be months earlier or later (there it was Jan 18, 2025 and
+      // already past), so never turn the leading date into a future booking.
+      // Keep the sentence only when it has a second date the normal date-token
+      // selection can use as the actual fight date.
+      const leadingAnnouncementDate = /^On\s+(?:\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}|[A-Za-z]{3,9}\s+\d{1,2}(?:st|nd|rd|th)?)(?:,?\s+20\d{2})?,?\s+/i.exec(announcement)
+      if (
+        leadingAnnouncementDate &&
+        /\b(?:new\s+)?opponent\s+(?:was|were|is|are)\s+(?:announced|confirmed|revealed|named)\b/i.test(announcement)
+      ) {
+        const afterDate = announcement.slice(leadingAnnouncementDate[0].length)
+        const hasSecondDate = /\b(?:\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}|[A-Za-z]{3,9}\s+\d{1,2}(?:st|nd|rd|th)?)(?:\s+20\d{2})?\b/i.test(afterDate)
+        if (!hasSecondDate) continue
+      }
       const headline = stripWikiMarkup(announcement).replace(/\s+/g, ' ').trim().slice(0, 200)
       if (!headline) continue
       const opponent = opponentFromSentence(announcement, fighter.clean)
