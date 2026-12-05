@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T00:42:19.265Z",
+  "lastUpdated": "2026-12-05T03:03:03.844Z",
   "fights": [
     {
       "boxerName": "Monika Chochlíková",
@@ -100,6 +100,20 @@
       "detectedAt": "2026-12-03T00:47:15.647Z"
     },
     {
+      "boxerName": "Ian Machado Garry",
+      "sport": "mma",
+      "headline": "Ian Machado Garry vs Yaroslav Amosov on UFC Fight Night: Adesanya vs. Kopylov (2026-12-05)",
+      "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov",
+      "source": "Wikipedia (event page: UFC Fight Night: Adesanya vs. Kopylov)",
+      "publishedAt": "2026-12-05T03:03:07.167Z",
+      "date": "2026-12-05",
+      "granularity": "day",
+      "matchup": "Ian Machado Garry vs Yaroslav Amosov",
+      "opponent": "Yaroslav Amosov",
+      "confidence": "high",
+      "detectedAt": "2026-12-05T03:03:07.167Z"
+    },
+    {
       "boxerName": "Sharabutdin Magomedov",
       "sport": "mma",
       "headline": "Magomedov was scheduled to face former two-time UFC Middleweight Champion Israel Adesanya on December 5, 2026 at UFC Fight Night 295.",
@@ -126,20 +140,6 @@
       "opponent": "Serghei Spivac",
       "confidence": "high",
       "detectedAt": "2026-12-04T00:42:56.883Z"
-    },
-    {
-      "boxerName": "Ian Machado Garry",
-      "sport": "mma",
-      "headline": "Ian Machado Garry vs Yaroslav Amosov on UFC Fight Night: Adesanya vs. Kopylov (2026-12-05)",
-      "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov",
-      "source": "Wikipedia (event page: UFC Fight Night: Adesanya vs. Kopylov)",
-      "publishedAt": "2026-12-04T00:43:11.937Z",
-      "date": "2026-12-05",
-      "granularity": "day",
-      "matchup": "Ian Machado Garry vs Yaroslav Amosov",
-      "opponent": "Yaroslav Amosov",
-      "confidence": "high",
-      "detectedAt": "2026-12-04T00:43:11.937Z"
     },
     {
       "boxerName": "Israel Adesanya",
@@ -196,20 +196,6 @@
       "opponent": "Desiree Yanez",
       "confidence": "high",
       "detectedAt": "2026-12-05T00:46:01.313Z"
-    },
-    {
-      "boxerName": "Ian Machado Garry",
-      "sport": "mma",
-      "headline": "Garry was scheduled to face Yaroslav Amosov on 12 December 2026 at UFC 335.",
-      "url": "https://en.wikipedia.org/wiki/Ian_Machado_Garry",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-05T00:43:10.436Z",
-      "date": "2026-12-12",
-      "granularity": "day",
-      "matchup": "Ian Machado Garry vs Yaroslav Amosov",
-      "opponent": "Yaroslav Amosov",
-      "confidence": "high",
-      "detectedAt": "2026-12-05T00:43:10.436Z"
     },
     {
       "boxerName": "Sergei Pavlovich",

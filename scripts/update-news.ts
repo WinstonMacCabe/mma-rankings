@@ -1168,6 +1168,18 @@ async function main() {
   keepFrom.setHours(0, 0, 0, 0)
   keepFrom.setDate(keepFrom.getDate() - PAST_DAYS_KEPT)
 
+  // Event pages are authoritative for the date. A fighter page can keep a stale
+  // "was scheduled to face X on [old date]" sentence after the bout moves, and
+  // the event-page scan may not re-detect the card on the day of the event. Use
+  // every event-page row in this merge (fresh + already stored) to retire
+  // matching MMA prose rows before the first-wins dedupe, not just rows found in
+  // this run. Scoped to MMA so the boxing data keeps its existing behaviour.
+  const eventPageFights = new Set(
+    [...entries, ...existing]
+      .filter(f => f.sport === 'mma' && f.source.startsWith('Wikipedia (event page:') && f.opponent)
+      .map(f => `${normalizeNameText(f.boxerName)}|${normalizeNameText(f.opponent ?? '')}`),
+  )
+
   const seen = new Set<string>()
   const merged: ScheduledEntry[] = []
   for (const f of [...entries, ...existing]) {
@@ -1179,6 +1191,15 @@ async function main() {
     if (isUnsupportedNewsRow(f)) continue
     if (isMalformedEventPageRow(f)) continue
     if (isStaleYearRollover(f)) continue
+    // Event card dates outrank fighter-page prose. This second pass also uses
+    // event-page rows kept from earlier scans, so a prose row cannot slip back
+    // in on a run where the card itself was not re-detected (e.g. fight day).
+    if (
+      f.sport === 'mma' &&
+      f.source === 'Wikipedia (fighter page prose)' &&
+      f.opponent &&
+      eventPageFights.has(`${normalizeNameText(f.boxerName)}|${normalizeNameText(f.opponent)}`)
+    ) continue
     const ts = new Date(f.granularity === 'day' ? f.date : `${f.date}-01`)
     if (isNaN(ts.getTime()) || ts < keepFrom) continue
     seen.add(fightKey(f))
