@@ -1168,21 +1168,48 @@ async function main() {
   keepFrom.setHours(0, 0, 0, 0)
   keepFrom.setDate(keepFrom.getDate() - PAST_DAYS_KEPT)
 
+  // The row's own `sport` is the fighter's roster category, which can be
+  // misleading: Adesanya is ranked in kickboxing but his UFC event page is MMA.
+  // Identify MMA event pages by promotion instead, so the guard stays scoped to
+  // MMA and does not affect the boxing data.
+  const isMmaEventPageSource = (source: string) =>
+    /^Wikipedia \(event page: (?:UFC|Bellator|PFL|RIZIN)\b/i.test(source)
+
   // Event pages are authoritative for the date. A fighter page can keep a stale
   // "was scheduled to face X on [old date]" sentence after the bout moves, and
   // the event-page scan may not re-detect the card on the day of the event. Use
   // every event-page row in this merge (fresh + already stored) to retire
   // matching MMA prose rows before the first-wins dedupe, not just rows found in
-  // this run. Scoped to MMA so the boxing data keeps its existing behaviour.
+  // this run.
   const eventPageFights = new Set(
     [...entries, ...existing]
-      .filter(f => f.sport === 'mma' && f.source.startsWith('Wikipedia (event page:') && f.opponent)
+      .filter(f => isMmaEventPageSource(f.source) && f.opponent)
       .map(f => `${normalizeNameText(f.boxerName)}|${normalizeNameText(f.opponent ?? '')}`),
   )
+
+  // A fighter can only fight once on a card, so an event-page row for the same
+  // date also retires a prose row that names a different opponent (e.g. a late
+  // replacement). Match full names to avoid surname collisions.
+  const eventPageParticipants = new Map<string, Set<string>>()
+  for (const f of [...entries, ...existing]) {
+    if (!isMmaEventPageSource(f.source)) continue
+    const names = [f.boxerName, f.opponent]
+      .map(n => normalizeNameText(n ?? ''))
+      .filter(Boolean)
+    if (!names.length) continue
+    const set = eventPageParticipants.get(f.date) ?? new Set<string>()
+    for (const name of names) set.add(name)
+    eventPageParticipants.set(f.date, set)
+  }
 
   const seen = new Set<string>()
   const merged: ScheduledEntry[] = []
   for (const f of [...entries, ...existing]) {
+    // A UFC/Bellator/PFL/RIZIN event card is MMA even when the fighter's
+    // roster category is another sport (e.g. Adesanya is also ranked in
+    // kickboxing). Normalise before the dedupe key so the same card does not
+    // survive once as kickboxing and once as MMA.
+    if (isMmaEventPageSource(f.source)) f.sport = 'mma'
     if (seen.has(fightKey(f))) continue
     // A stored row is never re-validated against its source, so rows booked
     // from a page that has since joined the event denylist would be carried
@@ -1194,12 +1221,17 @@ async function main() {
     // Event card dates outrank fighter-page prose. This second pass also uses
     // event-page rows kept from earlier scans, so a prose row cannot slip back
     // in on a run where the card itself was not re-detected (e.g. fight day).
-    if (
-      f.sport === 'mma' &&
-      f.source === 'Wikipedia (fighter page prose)' &&
-      f.opponent &&
-      eventPageFights.has(`${normalizeNameText(f.boxerName)}|${normalizeNameText(f.opponent)}`)
-    ) continue
+    if (f.source === 'Wikipedia (fighter page prose)') {
+      const opponent = normalizeNameText(f.opponent ?? '')
+      if (opponent && eventPageFights.has(`${normalizeNameText(f.boxerName)}|${opponent}`)) continue
+      const eventParticipants = eventPageParticipants.get(f.date)
+      if (eventParticipants) {
+        const participants = [f.boxerName, f.opponent]
+          .map(n => normalizeNameText(n ?? ''))
+          .filter(Boolean)
+        if (participants.some(n => eventParticipants.has(n))) continue
+      }
+    }
     const ts = new Date(f.granularity === 'day' ? f.date : `${f.date}-01`)
     if (isNaN(ts.getTime()) || ts < keepFrom) continue
     seen.add(fightKey(f))

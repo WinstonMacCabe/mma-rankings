@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T03:03:03.844Z",
+  "lastUpdated": "2026-12-05T03:15:23.860Z",
   "fights": [
     {
       "boxerName": "Monika Chochlíková",
@@ -100,6 +100,20 @@
       "detectedAt": "2026-12-03T00:47:15.647Z"
     },
     {
+      "boxerName": "Israel Adesanya",
+      "sport": "mma",
+      "headline": "Israel Adesanya vs Roman Kopylov on UFC Fight Night: Adesanya vs. Kopylov (2026-12-05)",
+      "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov",
+      "source": "Wikipedia (event page: UFC Fight Night: Adesanya vs. Kopylov)",
+      "publishedAt": "2026-12-05T03:15:27.137Z",
+      "date": "2026-12-05",
+      "granularity": "day",
+      "matchup": "Israel Adesanya vs Roman Kopylov",
+      "opponent": "Roman Kopylov",
+      "confidence": "high",
+      "detectedAt": "2026-12-05T03:15:27.137Z"
+    },
+    {
       "boxerName": "Ian Machado Garry",
       "sport": "mma",
       "headline": "Ian Machado Garry vs Yaroslav Amosov on UFC Fight Night: Adesanya vs. Kopylov (2026-12-05)",
@@ -114,20 +128,6 @@
       "detectedAt": "2026-12-05T03:03:07.167Z"
     },
     {
-      "boxerName": "Sharabutdin Magomedov",
-      "sport": "mma",
-      "headline": "Magomedov was scheduled to face former two-time UFC Middleweight Champion Israel Adesanya on December 5, 2026 at UFC Fight Night 295.",
-      "url": "https://en.wikipedia.org/wiki/Sharabutdin_Magomedov",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-04T00:42:47.451Z",
-      "date": "2026-12-05",
-      "granularity": "day",
-      "matchup": "Sharabutdin Magomedov vs Israel Adesanya",
-      "opponent": "Israel Adesanya",
-      "confidence": "high",
-      "detectedAt": "2026-12-04T00:42:47.451Z"
-    },
-    {
       "boxerName": "Mario Pinto",
       "sport": "mma",
       "headline": "Pinto was scheduled to face Serghei Spivac on 5 December 2026 at UFC Fight Night 295.",
@@ -140,34 +140,6 @@
       "opponent": "Serghei Spivac",
       "confidence": "high",
       "detectedAt": "2026-12-04T00:42:56.883Z"
-    },
-    {
-      "boxerName": "Israel Adesanya",
-      "sport": "kickboxing",
-      "headline": "Israel Adesanya vs Roman Kopylov on UFC Fight Night: Adesanya vs. Kopylov (2026-12-05)",
-      "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov",
-      "source": "Wikipedia (event page: UFC Fight Night: Adesanya vs. Kopylov)",
-      "publishedAt": "2026-12-04T00:43:29.452Z",
-      "date": "2026-12-05",
-      "granularity": "day",
-      "matchup": "Israel Adesanya vs Roman Kopylov",
-      "opponent": "Roman Kopylov",
-      "confidence": "high",
-      "detectedAt": "2026-12-04T00:43:29.452Z"
-    },
-    {
-      "boxerName": "Israel Adesanya",
-      "sport": "kickboxing",
-      "headline": "Adesanya was scheduled to face Sharabutdin Magomedov on 5 December 2026 at UFC Fight Night 295.",
-      "url": "https://en.wikipedia.org/wiki/Israel_Adesanya",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-03T00:44:52.899Z",
-      "date": "2026-12-05",
-      "granularity": "day",
-      "matchup": "Israel Adesanya vs Sharabutdin Magomedov",
-      "opponent": "Sharabutdin Magomedov",
-      "confidence": "high",
-      "detectedAt": "2026-12-03T00:44:52.899Z"
     },
     {
       "boxerName": "Jonathan Di Bella",
@@ -627,7 +599,7 @@
     },
     {
       "boxerName": "Carlos Prates",
-      "sport": "muay thai",
+      "sport": "mma",
       "headline": "Carlos Prates vs Michael Morales on UFC 336 (2027-01-30)",
       "url": "https://en.wikipedia.org/wiki/UFC_336",
       "source": "Wikipedia (event page: UFC 336)",
@@ -641,7 +613,7 @@
     },
     {
       "boxerName": "Gable Steveson",
-      "sport": "freestyle wrestling",
+      "sport": "mma",
       "headline": "Gable Steveson vs Terrance Chatman on UFC 336 (2027-01-30)",
       "url": "https://en.wikipedia.org/wiki/UFC_336",
       "source": "Wikipedia (event page: UFC 336)",
