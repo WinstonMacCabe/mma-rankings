@@ -341,8 +341,8 @@ export default function Home() {
           borderBottom: '1px solid rgba(0,0,0,0.12)',
         }}
       >
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
-          <nav className="flex items-center gap-3">
+        <div className="mx-auto flex min-h-16 max-w-7xl flex-wrap items-center justify-between gap-y-1 px-4 py-1 sm:h-16 sm:flex-nowrap sm:gap-y-0 sm:py-0">
+          <nav className="flex w-full items-center gap-3 sm:w-auto">
             <a href="https://boxingpugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[17px] uppercase tracking-[0.05em] text-black/40 transition-colors hover:text-[#1d1d1f]">Boxing</a>
             <a href="https://mmapugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[17px] uppercase tracking-[0.05em] text-[#1d1d1f] underline decoration-2 underline-offset-8">MMA</a>
             <a href="https://generalspugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[17px] uppercase tracking-[0.05em] text-black/40 transition-colors hover:text-[#1d1d1f]">Generals</a>
@@ -353,7 +353,7 @@ export default function Home() {
             Winston&apos;s Rankings
           </div>
 
-          <div ref={controlsRef} className="relative flex items-center gap-2">
+          <div ref={controlsRef} className="relative flex w-full items-center justify-end gap-2 sm:w-auto">
             <button
               onClick={() => { setFilterOpen(!filterOpen); setSearchOpen(false) }}
               className="flex items-center gap-2 rounded-sm border border-black/80 px-3.5 py-2 text-[17px] tracking-[0.05em] text-[#1d1d1f] transition-colors hover:bg-black hover:text-white"
@@ -366,7 +366,7 @@ export default function Home() {
 
             <button
               onClick={() => { setSearchOpen(!searchOpen); setFilterOpen(false) }}
-              className="flex h-[37px] w-[37px] items-center justify-center rounded-sm border border-black/80 text-[#1d1d1f] transition-colors hover:bg-black hover:text-white"
+              className="flex h-[37px] w-[37px] shrink-0 items-center justify-center rounded-sm border border-black/80 text-[#1d1d1f] transition-colors hover:bg-black hover:text-white"
               aria-label="Search"
               title="Search"
             >
@@ -377,7 +377,7 @@ export default function Home() {
             </button>
 
             {filterOpen && (
-              <div className="absolute right-0 top-full z-50 mt-2 max-h-[70vh] w-[240px] overflow-y-auto border border-black bg-white py-2 shadow-[0_16px_36px_rgba(0,0,0,0.18)]">
+              <div className="absolute right-0 top-full z-50 mt-2 max-h-[70vh] w-[240px] max-w-[calc(100vw_-_2rem)] overflow-y-auto border border-black bg-white py-2 shadow-[0_16px_36px_rgba(0,0,0,0.18)]">
                 <DropdownHeading>Rank</DropdownHeading>
                 <DropdownItem active={viewMode === 'best'} onClick={() => switchView('best')}>Best</DropdownItem>
                 <DropdownItem active={isArchived} onClick={() => switchView(isArchived ? 'best' : 'archivedBest')}>Archived</DropdownItem>
