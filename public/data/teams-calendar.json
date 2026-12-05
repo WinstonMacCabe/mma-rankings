@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:46:09.387Z",
+  "generatedAt": "2026-12-05T00:46:08.022Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 13,
+      "count": 14,
       "ok": true
     },
     {
@@ -101,25 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-03-ottawa-senators-new-jersey-devils",
-      "date": "2026-12-03",
-      "kickoff": "2026-12-04T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "New Jersey Devils",
-      "homeShort": "Senators",
-      "awayShort": "Devils",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-05-1-fc-union-berlin-hamburg-sv",
       "date": "2026-12-05",
@@ -3178,6 +3159,44 @@
       ],
       "homeKeys": [
         "man-city"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-04-pittsburgh-pirates-toronto-blue-jays",
+      "date": "2027-03-04",
+      "kickoff": "2027-03-04T23:05:00Z",
+      "home": "Pittsburgh Pirates",
+      "away": "Toronto Blue Jays",
+      "homeShort": "PIT",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "LECOM Park",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-04-ottawa-senators-boston-bruins",
+      "date": "2027-03-04",
+      "kickoff": "2027-03-05T00:00Z",
+      "home": "Ottawa Senators",
+      "away": "Boston Bruins",
+      "homeShort": "Senators",
+      "awayShort": "Bruins",
+      "competition": "NHL",
+      "venue": "Canadian Tire Centre",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [
+        "senators"
       ],
       "awayKeys": [],
       "source": "ESPN"
