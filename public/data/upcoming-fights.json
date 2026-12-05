@@ -680,18 +680,6 @@
       "opponent": "Demetrious Johnson",
       "confidence": "high",
       "detectedAt": "2026-12-05T00:44:46.739Z"
-    },
-    {
-      "boxerName": "Mahmoud Sattari",
-      "sport": "muay thai",
-      "headline": "Mahmoud Sattari on K-1 World GP 2027 -90kg World Championship Tournament Final (2027-05-09)",
-      "url": "https://en.wikipedia.org/wiki/2027_in_K-1%23K-1_World_GP_2027_-90kg_World_Championship_Tournament_Final",
-      "source": "Wikipedia (List of K-1 events)",
-      "publishedAt": "2026-12-01T02:05:17.156Z",
-      "date": "2027-05-09",
-      "granularity": "day",
-      "confidence": "high",
-      "detectedAt": "2026-12-01T02:05:17.156Z"
     }
   ]
 }
