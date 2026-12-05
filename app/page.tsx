@@ -228,7 +228,9 @@ export default function Home() {
   const [newsExpanded, setNewsExpanded] = useState(false)
   const [filterOpen, setFilterOpen] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
+  const [siteOpen, setSiteOpen] = useState(false)
   const controlsRef = useRef<HTMLDivElement>(null)
+  const siteRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     Promise.all([
@@ -255,6 +257,9 @@ export default function Home() {
       if (controlsRef.current && !controlsRef.current.contains(e.target as Node)) {
         setFilterOpen(false)
         setSearchOpen(false)
+      }
+      if (siteRef.current && !siteRef.current.contains(e.target as Node)) {
+        setSiteOpen(false)
       }
     }
     document.addEventListener('mousedown', onDown)
@@ -341,21 +346,37 @@ export default function Home() {
           borderBottom: '1px solid rgba(0,0,0,0.12)',
         }}
       >
-        <div className="mx-auto flex min-h-16 max-w-7xl flex-wrap items-center justify-between gap-y-1 px-4 py-1 sm:h-16 sm:flex-nowrap sm:gap-y-0 sm:py-0">
-          <nav className="flex w-full items-center gap-3 sm:w-auto">
-            <a href="https://boxingpugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[17px] uppercase tracking-[0.05em] text-black/40 transition-colors hover:text-[#1d1d1f]">Boxing</a>
-            <a href="https://mmapugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[17px] uppercase tracking-[0.05em] text-[#1d1d1f] underline decoration-2 underline-offset-8">MMA</a>
-            <a href="https://generalspugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[17px] uppercase tracking-[0.05em] text-black/40 transition-colors hover:text-[#1d1d1f]">Generals</a>
-            <a href="https://gamespugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[17px] uppercase tracking-[0.05em] text-black/40 transition-colors hover:text-[#1d1d1f]">Games</a>
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-4">
+          <nav ref={siteRef} className="relative flex items-center">
+            <button
+              onClick={() => { setSiteOpen(!siteOpen); setFilterOpen(false); setSearchOpen(false) }}
+              className="flex items-center gap-1.5 text-[17px] uppercase tracking-[0.05em] text-[#1d1d1f] transition-colors hover:text-black/60"
+              aria-label="Switch site"
+              aria-expanded={siteOpen}
+            >
+              <span className="underline decoration-2 underline-offset-8">MMA</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" className={`transition-transform duration-200 ${siteOpen ? 'rotate-180' : ''}`}>
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+
+            {siteOpen && (
+              <div className="absolute left-0 top-full z-50 mt-2 w-[180px] max-w-[calc(100vw_-_2rem)] border border-black bg-white py-2 shadow-[0_16px_36px_rgba(0,0,0,0.18)]">
+                <a href="https://boxingpugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="block w-full px-5 py-[7px] text-left text-[17px] font-semibold uppercase tracking-[0.04em] text-[#1d1d1f] transition-colors hover:bg-black hover:text-white">Boxing</a>
+                <a href="https://mmapugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="block w-full px-5 py-[7px] text-left text-[17px] font-semibold uppercase tracking-[0.04em] text-[#1d1d1f] underline decoration-2 underline-offset-4 transition-colors hover:bg-black hover:text-white">MMA</a>
+                <a href="https://generalspugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="block w-full px-5 py-[7px] text-left text-[17px] font-semibold uppercase tracking-[0.04em] text-[#1d1d1f] transition-colors hover:bg-black hover:text-white">Generals</a>
+                <a href="https://gamespugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="block w-full px-5 py-[7px] text-left text-[17px] font-semibold uppercase tracking-[0.04em] text-[#1d1d1f] transition-colors hover:bg-black hover:text-white">Games</a>
+              </div>
+            )}
           </nav>
 
           <div className="pointer-events-none absolute left-1/2 hidden -translate-x-1/2 text-[30px] font-bold uppercase tracking-[0.08em] text-[#1d1d1f] sm:block">
             Winston&apos;s Rankings
           </div>
 
-          <div ref={controlsRef} className="relative flex w-full items-center justify-end gap-2 sm:w-auto">
+          <div ref={controlsRef} className="relative flex items-center justify-end gap-2">
             <button
-              onClick={() => { setFilterOpen(!filterOpen); setSearchOpen(false) }}
+              onClick={() => { setFilterOpen(!filterOpen); setSearchOpen(false); setSiteOpen(false) }}
               className="flex items-center gap-2 rounded-sm border border-black/80 px-3.5 py-2 text-[17px] tracking-[0.05em] text-[#1d1d1f] transition-colors hover:bg-black hover:text-white"
             >
               {rankLabel}
@@ -365,7 +386,7 @@ export default function Home() {
             </button>
 
             <button
-              onClick={() => { setSearchOpen(!searchOpen); setFilterOpen(false) }}
+              onClick={() => { setSearchOpen(!searchOpen); setFilterOpen(false); setSiteOpen(false) }}
               className="flex h-[37px] w-[37px] shrink-0 items-center justify-center rounded-sm border border-black/80 text-[#1d1d1f] transition-colors hover:bg-black hover:text-white"
               aria-label="Search"
               title="Search"
@@ -415,7 +436,7 @@ export default function Home() {
             )}
 
             {searchOpen && (
-              <div className="absolute left-0 right-0 top-full z-50 mt-2 border border-black bg-white px-4 py-3 shadow-[0_16px_36px_rgba(0,0,0,0.18)]">
+              <div className="absolute right-0 top-full z-50 mt-2 w-[min(320px,calc(100vw-2rem))] border border-black bg-white px-4 py-3 shadow-[0_16px_36px_rgba(0,0,0,0.18)]">
                 <input
                   autoFocus
                   type="text"
