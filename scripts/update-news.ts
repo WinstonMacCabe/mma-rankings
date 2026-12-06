@@ -867,18 +867,18 @@ async function mapPool<T, R>(items: T[], limit: number, worker: (item: T) => Pro
   return results
 }
 
-function buildRoster(rankings: { thirdary?: unknown; sports?: Record<string, unknown> }, ref: Date): { name: string; clean: string; keyword: string }[] {
-  const seen = new Map<string, { name: string; clean: string; keyword: string }>()
+function buildRoster(rankings: { thirdary?: unknown; sports?: Record<string, unknown> }, ref: Date): { name: string; clean: string; keyword: string; wikipediaUrl?: string }[] {
+  const seen = new Map<string, { name: string; clean: string; keyword: string; wikipediaUrl?: string }>()
   const site: 'mma' | 'boxing' = rankings.sports ? 'mma' : 'boxing'
 
   const add = (f: unknown, keyword: string) => {
-    const rec = f as { name?: string; birthDate?: string }
+    const rec = f as { name?: string; birthDate?: string; wikipediaUrl?: string }
     if (!rec || typeof rec.name !== 'string') return
     const clean = cleanName(rec.name)
     if (seen.has(clean)) return
     const age = computeAge(rec.birthDate, ref)
     if (age === null || age >= SENIOR_AGE) return
-    seen.set(clean, { name: rec.name, clean, keyword })
+    seen.set(clean, { name: rec.name, clean, keyword, wikipediaUrl: typeof rec.wikipediaUrl === 'string' ? rec.wikipediaUrl : undefined })
   }
 
   if (Array.isArray(rankings.thirdary)) {

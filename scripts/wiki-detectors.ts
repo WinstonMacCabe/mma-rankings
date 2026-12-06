@@ -208,6 +208,7 @@ export interface WikiRosterFighter {
   name: string
   clean: string
   keyword: string
+  wikipediaUrl?: string
 }
 
 // Entry mirroring update-news.ts's ScheduledEntry shape for wiki-only rows.
@@ -1139,7 +1140,8 @@ export async function scanFighterFromWikipedia(
   ref: Date,
   { mmaOnly, pastDays = 0 }: { mmaOnly: boolean; pastDays?: number },
 ): Promise<WikiScheduledEntry[]> {
-  const title = fighter.clean ? fighter.clean.replace(/ /g, '_') : fighter.name.replace(/ /g, '_')
+  const title = wikiTitleFromUrl(fighter.wikipediaUrl ?? '')
+    ?? (fighter.name || fighter.clean).replace(/ /g, '_')
   const wikitext = await fetchPageWikitext(title)
   if (!wikitext) return []
 
