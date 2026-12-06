@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:46:08.022Z",
+  "generatedAt": "2026-12-06T00:46:18.265Z",
   "windowDays": 90,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 42,
+      "count": 43,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 14,
+      "count": 15,
       "ok": true
     },
     {
@@ -1000,7 +1000,7 @@
     {
       "id": "2027-01-03-m-laga-elche",
       "date": "2027-01-03",
-      "kickoff": "2027-01-03T20:00Z",
+      "kickoff": "2027-01-03T17:30Z",
       "home": "Málaga",
       "away": "Elche",
       "homeShort": "Malaga",
@@ -3197,6 +3197,44 @@
       ],
       "homeKeys": [
         "senators"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-05-toronto-blue-jays-detroit-tigers",
+      "date": "2027-03-05",
+      "kickoff": "2027-03-05T18:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "Detroit Tigers",
+      "homeShort": "Blue Jays",
+      "awayShort": "DET",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-05-toronto-raptors-portland-trail-blazers",
+      "date": "2027-03-05",
+      "kickoff": "2027-03-06T00:30Z",
+      "home": "Toronto Raptors",
+      "away": "Portland Trail Blazers",
+      "homeShort": "Raptors",
+      "awayShort": "Trail Blazers",
+      "competition": "NBA",
+      "venue": "Scotiabank Arena",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [
+        "raptors"
       ],
       "awayKeys": [],
       "source": "ESPN"
