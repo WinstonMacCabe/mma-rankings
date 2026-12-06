@@ -558,15 +558,15 @@
     {
       "boxerName": "Rafael Fiziev",
       "sport": "mma",
-      "headline": "Rafael Fiziev vs Esteban Ribovics on UFC Fight Night 300 (2027-02)",
+      "headline": "Rafael Fiziev vs Esteban Ribovics on UFC Fight Night 300 (2027-02-27)",
       "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
       "source": "Wikipedia (event page: UFC Fight Night 300)",
       "publishedAt": "2026-12-06T00:44:25.250Z",
-      "date": "2027-02",
-      "granularity": "month",
+      "date": "2027-02-27",
+      "granularity": "day",
       "matchup": "Rafael Fiziev vs Esteban Ribovics",
       "opponent": "Esteban Ribovics",
-      "confidence": "medium",
+      "confidence": "high",
       "detectedAt": "2026-12-06T00:44:25.250Z"
     },
     {

@@ -1053,6 +1053,12 @@ export async function scheduledInPromotionEvents(
       if (announced) {
         const linkedOpponent = eventOpponent ?? opponentLinkedAfterFighter(eventWiki, fighter)
         if (linkedOpponent) {
+          // Event-page infobox/list date is authoritative; don't let a noisy month-only
+          // prose match (e.g. a category/footer date) downgrade a precise event date.
+          if (effectiveDate.granularity === 'day' && announced.granularity !== 'day') {
+            announced.date = `${effectiveDate.year}-${String(effectiveDate.month + 1).padStart(2, '0')}-${String(effectiveDate.day).padStart(2, '0')}`
+            announced.granularity = 'day'
+          }
           announced.opponent = linkedOpponent
           announced.matchup = `${fighter.name} vs ${linkedOpponent}`
           announced.headline = `${fighter.name} vs ${linkedOpponent} on ${display} (${announced.date})`
