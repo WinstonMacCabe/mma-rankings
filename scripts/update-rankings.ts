@@ -55,7 +55,7 @@ const MIN_SCORE: Partial<Record<SportKey, number>> = {
   brazilianJiuJitsu: 1.26,
   ncaaWrestling: 1.14,
   bareKnuckle: 0.48,
-  sumo: 1.55,
+  sumo: 1.6024844720496894,
 }
 
 function recordOf(f: { wins: number; losses: number; draws: number }): string {
