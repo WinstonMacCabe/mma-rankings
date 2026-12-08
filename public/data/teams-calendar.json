@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:46:22.399Z",
+  "generatedAt": "2026-12-08T00:47:18.189Z",
   "windowDays": 90,
   "teams": [
     {
@@ -7,7 +7,7 @@
       "name": "New England Patriots",
       "short": "Patriots",
       "label": "NFL",
-      "count": 6,
+      "count": 5,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 16,
+      "count": 17,
       "ok": true
     },
     {
@@ -55,7 +55,7 @@
       "name": "Cagliari",
       "short": "Cagliari",
       "label": "Soccer",
-      "count": 13,
+      "count": 14,
       "ok": true
     },
     {
@@ -63,7 +63,7 @@
       "name": "CF Montréal",
       "short": "Montreal",
       "label": "Soccer",
-      "count": 2,
+      "count": 3,
       "ok": true
     },
     {
@@ -79,7 +79,7 @@
       "name": "Málaga CF",
       "short": "Malaga",
       "label": "Soccer",
-      "count": 12,
+      "count": 13,
       "ok": true
     },
     {
@@ -101,47 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-06-new-england-patriots-buffalo-bills",
-      "date": "2026-12-06",
-      "kickoff": "2026-12-06T21:25Z",
-      "home": "New England Patriots",
-      "away": "Buffalo Bills",
-      "homeShort": "Patriots",
-      "awayShort": "Bills",
-      "competition": "NFL",
-      "venue": "Gillette Stadium",
-      "teamKeys": [
-        "patriots"
-      ],
-      "homeKeys": [
-        "patriots"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-06-montreal-canadiens-ottawa-senators",
-      "date": "2026-12-06",
-      "kickoff": "2026-12-07T00:00Z",
-      "home": "Montreal Canadiens",
-      "away": "Ottawa Senators",
-      "homeShort": "Montreal",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Bell Centre",
-      "teamKeys": [
-        "cf-montreal",
-        "senators"
-      ],
-      "homeKeys": [
-        "cf-montreal"
-      ],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-07-sevilla-m-laga",
       "date": "2026-12-07",
@@ -3237,6 +3196,101 @@
         "senators"
       ],
       "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-07-elche-m-laga",
+      "date": "2027-03-07",
+      "kickoff": "2027-03-07T20:00Z",
+      "home": "Elche",
+      "away": "Málaga",
+      "homeShort": "ELC",
+      "awayShort": "Malaga",
+      "competition": "La Liga",
+      "venue": "Estadio Martínez Valero",
+      "teamKeys": [
+        "malaga"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "malaga"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-07-boston-red-sox-toronto-blue-jays",
+      "date": "2027-03-07",
+      "kickoff": "2027-03-07T08:33:00Z",
+      "home": "Boston Red Sox",
+      "away": "Toronto Blue Jays",
+      "homeShort": "BOS",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "JetBlue Park",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-07-cf-montr-al-d-c-united",
+      "date": "2027-03-07",
+      "kickoff": "2027-03-07T20:00Z",
+      "home": "CF Montréal",
+      "away": "D.C. United",
+      "homeShort": "Montreal",
+      "awayShort": "DC",
+      "competition": "MLS",
+      "venue": null,
+      "teamKeys": [
+        "cf-montreal"
+      ],
+      "homeKeys": [
+        "cf-montreal"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-07-ottawa-senators-buffalo-sabres",
+      "date": "2027-03-07",
+      "kickoff": "2027-03-07T20:00Z",
+      "home": "Ottawa Senators",
+      "away": "Buffalo Sabres",
+      "homeShort": "Senators",
+      "awayShort": "Sabres",
+      "competition": "NHL",
+      "venue": "Canadian Tire Centre",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [
+        "senators"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-07-ac-milan-cagliari",
+      "date": "2027-03-07",
+      "kickoff": "2027-03-07T20:00Z",
+      "home": "AC Milan",
+      "away": "Cagliari",
+      "homeShort": "MIL",
+      "awayShort": "Cagliari",
+      "competition": "Serie A",
+      "venue": "San Siro",
+      "teamKeys": [
+        "cagliari"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "cagliari"
+      ],
       "source": "ESPN"
     }
   ]
