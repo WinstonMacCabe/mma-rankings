@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T00:43:26.487Z",
+  "lastUpdated": "2026-12-09T00:43:31.537Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -6064,6 +6064,18 @@
       "birthDate": "1971",
       "gender": "female"
     },
+    "Duangdawnoi Looksaikongdin": {
+      "wins": 7,
+      "kos": 4,
+      "losses": 5,
+      "draws": 0,
+      "noContests": 0,
+      "total": 12,
+      "nationality": "Thailand",
+      "weightClass": "Flyweight",
+      "birthDate": "1998",
+      "gender": "female"
+    },
     "Terri Moss": {
       "wins": 9,
       "kos": 3,
@@ -6239,18 +6251,6 @@
       "birthDate": "1979-10-03",
       "gender": "male"
     },
-    "Charley Burley": {
-      "wins": 83,
-      "kos": 48,
-      "losses": 12,
-      "draws": 2,
-      "noContests": 1,
-      "total": 98,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/CharleyBurley.jpeg",
-      "birthDate": "1917-09-06",
-      "gender": "male"
-    },
     "Denys Berinchyk": {
       "wins": 19,
       "kos": 4,
@@ -6298,16 +6298,16 @@
       "birthDate": "1866",
       "gender": "male"
     },
-    "John L. Sullivan": {
-      "wins": 47,
-      "kos": 34,
-      "losses": 1,
+    "Charley Burley": {
+      "wins": 83,
+      "kos": 48,
+      "losses": 12,
       "draws": 2,
       "noContests": 1,
-      "total": 51,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/John_L_Sullivan.png",
-      "birthDate": "1858",
+      "total": 98,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/CharleyBurley.jpeg",
+      "birthDate": "1917-09-06",
       "gender": "male"
     },
     "Paulie Malignaggi": {
@@ -6357,6 +6357,18 @@
       "birthDate": "1982-10-10",
       "gender": "male"
     },
+    "Joseph Diaz": {
+      "wins": 34,
+      "kos": 11,
+      "losses": 10,
+      "draws": 1,
+      "noContests": 0,
+      "total": 45,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Diaz-Boxing.webp",
+      "birthDate": "1992-11-23",
+      "gender": "male"
+    },
     "Nico Hernandez": {
       "wins": 12,
       "kos": 5,
@@ -6380,16 +6392,16 @@
       "birthDate": "1990",
       "gender": "male"
     },
-    "Jem Mace": {
-      "wins": 27,
-      "kos": 14,
-      "losses": 5,
-      "draws": 7,
-      "noContests": 0,
-      "total": 39,
-      "nationality": "British",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jem_Mace%2C_1831-1910_LCCN2002706367.jpg",
-      "birthDate": "1831-04-08",
+    "John L. Sullivan": {
+      "wins": 47,
+      "kos": 34,
+      "losses": 1,
+      "draws": 2,
+      "noContests": 1,
+      "total": 51,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/John_L_Sullivan.png",
+      "birthDate": "1858",
       "gender": "male"
     },
     "James DeGale": {
@@ -6404,6 +6416,17 @@
       "birthDate": "1986-02-03",
       "gender": "male"
     },
+    "Matty Askin": {
+      "wins": 23,
+      "kos": 12,
+      "losses": 4,
+      "draws": 1,
+      "noContests": 0,
+      "total": 28,
+      "nationality": "England",
+      "birthDate": "1988",
+      "gender": "male"
+    },
     "Nonpareil Jack Dempsey": {
       "wins": 52,
       "kos": 24,
@@ -6414,6 +6437,18 @@
       "nationality": "American",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Nonpareil_Jack_Dempsey_portrait.jpg",
       "birthDate": "1862-12-15",
+      "gender": "male"
+    },
+    "Jem Mace": {
+      "wins": 27,
+      "kos": 14,
+      "losses": 5,
+      "draws": 7,
+      "noContests": 0,
+      "total": 39,
+      "nationality": "British",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jem_Mace%2C_1831-1910_LCCN2002706367.jpg",
+      "birthDate": "1831-04-08",
       "gender": "male"
     },
     "John Morrissey": {

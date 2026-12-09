@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:47:18.189Z",
+  "generatedAt": "2026-12-09T00:47:21.667Z",
   "windowDays": 90,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 43,
+      "count": 42,
       "ok": true
     },
     {
@@ -55,7 +55,7 @@
       "name": "Cagliari",
       "short": "Cagliari",
       "label": "Soccer",
-      "count": 14,
+      "count": 13,
       "ok": true
     },
     {
@@ -79,7 +79,7 @@
       "name": "Málaga CF",
       "short": "Malaga",
       "label": "Soccer",
-      "count": 13,
+      "count": 12,
       "ok": true
     },
     {
@@ -101,63 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-07-sevilla-m-laga",
-      "date": "2026-12-07",
-      "kickoff": "2026-12-07T20:00Z",
-      "home": "Sevilla",
-      "away": "Málaga",
-      "homeShort": "SEV",
-      "awayShort": "Malaga",
-      "competition": "La Liga",
-      "venue": "Ramón Sánchez Pizjuán Stadium",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "malaga"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-07-toronto-raptors-charlotte-hornets",
-      "date": "2026-12-07",
-      "kickoff": "2026-12-08T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Charlotte Hornets",
-      "homeShort": "Raptors",
-      "awayShort": "Hornets",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-07-fiorentina-cagliari",
-      "date": "2026-12-07",
-      "kickoff": "2026-12-07T19:45Z",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "homeShort": "FIO",
-      "awayShort": "Cagliari",
-      "competition": "Serie A",
-      "venue": "Stadio Artemio Franchi",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cagliari"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-08-ottawa-senators-anaheim-ducks",
       "date": "2026-12-08",
