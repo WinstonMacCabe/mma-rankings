@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:47:21.667Z",
+  "generatedAt": "2026-12-10T00:46:14.560Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 17,
+      "count": 18,
       "ok": true
     },
     {
@@ -101,25 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-08-ottawa-senators-anaheim-ducks",
-      "date": "2026-12-08",
-      "kickoff": "2026-12-09T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Anaheim Ducks",
-      "homeShort": "Senators",
-      "awayShort": "Ducks",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-10-milwaukee-bucks-toronto-raptors",
       "date": "2026-12-10",
@@ -3233,6 +3214,44 @@
       "homeKeys": [],
       "awayKeys": [
         "cagliari"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-09-toronto-blue-jays-minnesota-twins",
+      "date": "2027-03-09",
+      "kickoff": "2027-03-09T18:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "Minnesota Twins",
+      "homeShort": "Blue Jays",
+      "awayShort": "MIN",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-09-pittsburgh-penguins-ottawa-senators",
+      "date": "2027-03-09",
+      "kickoff": "2027-03-10T00:00Z",
+      "home": "Pittsburgh Penguins",
+      "away": "Ottawa Senators",
+      "homeShort": "Penguins",
+      "awayShort": "Senators",
+      "competition": "NHL",
+      "venue": "PPG Paints Arena",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "senators"
       ],
       "source": "ESPN"
     }
