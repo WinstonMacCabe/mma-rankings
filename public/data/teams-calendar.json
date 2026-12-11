@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:46:14.560Z",
+  "generatedAt": "2026-12-11T00:46:18.227Z",
   "windowDays": 90,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 42,
+      "count": 43,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 18,
+      "count": 19,
       "ok": true
     },
     {
@@ -3253,6 +3253,44 @@
       "awayKeys": [
         "senators"
       ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-10-baltimore-orioles-toronto-blue-jays",
+      "date": "2027-03-10",
+      "kickoff": "2027-03-10T18:05:00Z",
+      "home": "Baltimore Orioles",
+      "away": "Toronto Blue Jays",
+      "homeShort": "BAL",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "Ed Smith Stadium",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-10-toronto-raptors-oklahoma-city-thunder",
+      "date": "2027-03-10",
+      "kickoff": "2027-03-11T00:30Z",
+      "home": "Toronto Raptors",
+      "away": "Oklahoma City Thunder",
+      "homeShort": "Raptors",
+      "awayShort": "Thunder",
+      "competition": "NBA",
+      "venue": "Scotiabank Arena",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [
+        "raptors"
+      ],
+      "awayKeys": [],
       "source": "ESPN"
     }
   ]
