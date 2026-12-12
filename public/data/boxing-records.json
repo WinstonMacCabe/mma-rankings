@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T00:42:25.268Z",
+  "lastUpdated": "2026-12-12T00:42:22.848Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -4958,6 +4958,18 @@
       "birthDate": "1981-09-28",
       "gender": "female"
     },
+    "Natascha Ragosina": {
+      "wins": 22,
+      "kos": 11,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 22,
+      "nationality": "USSR",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/RagozinaNatalia7.JPG",
+      "birthDate": "1976",
+      "gender": "female"
+    },
     "Therese Gunnarsson": {
       "wins": 1,
       "kos": 1,
@@ -5188,18 +5200,6 @@
       "birthDate": "1973",
       "gender": "male"
     },
-    "Chatchainoi Chaoraioi": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "Thailand",
-      "weightClass": "Flyweight",
-      "birthDate": "1965",
-      "gender": "male"
-    },
     "Chaloemporn Sawatsuk": {
       "wins": 21,
       "kos": 14,
@@ -5221,30 +5221,6 @@
       "total": 2,
       "nationality": "Thailand",
       "birthDate": "1963",
-      "gender": "male"
-    },
-    "Kaokor Galaxy": {
-      "wins": 24,
-      "kos": 19,
-      "losses": 2,
-      "draws": 0,
-      "noContests": 0,
-      "total": 26,
-      "nationality": "Thailand",
-      "birthDate": "1959",
-      "gender": "male"
-    },
-    "Kaoklai Kaennorsing": {
-      "wins": 1,
-      "kos": 0,
-      "losses": 6,
-      "draws": 0,
-      "noContests": 0,
-      "total": 7,
-      "nationality": "Thailand",
-      "weightClass": "Light heavyweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kaoklai_Kaennorsing_(cropped).jpg",
-      "birthDate": "1983",
       "gender": "male"
     },
     "Jomthong Chuwattana": {
@@ -5296,6 +5272,18 @@
       "birthDate": "1968",
       "gender": "male"
     },
+    "Chatchainoi Chaoraioi": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Thailand",
+      "weightClass": "Flyweight",
+      "birthDate": "1965",
+      "gender": "male"
+    },
     "Dennuea Denmolee": {
       "wins": 1,
       "kos": 0,
@@ -5318,6 +5306,30 @@
       "nationality": "Thailand",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Khaosai_Galaxy_5.jpg",
       "birthDate": "1959",
+      "gender": "male"
+    },
+    "Kaokor Galaxy": {
+      "wins": 24,
+      "kos": 19,
+      "losses": 2,
+      "draws": 0,
+      "noContests": 0,
+      "total": 26,
+      "nationality": "Thailand",
+      "birthDate": "1959",
+      "gender": "male"
+    },
+    "Kaoklai Kaennorsing": {
+      "wins": 1,
+      "kos": 0,
+      "losses": 6,
+      "draws": 0,
+      "noContests": 0,
+      "total": 7,
+      "nationality": "Thailand",
+      "weightClass": "Light heavyweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kaoklai_Kaennorsing_(cropped).jpg",
+      "birthDate": "1983",
       "gender": "male"
     },
     "Knockout CP Freshmart": {
@@ -5402,18 +5414,6 @@
       "birthDate": "1978",
       "gender": "male"
     },
-    "Panomroonglek Kratingdaenggym": {
-      "wins": 50,
-      "kos": 31,
-      "losses": 3,
-      "draws": 0,
-      "noContests": 0,
-      "total": 53,
-      "nationality": "Thailand",
-      "weightClass": "Bantamweight",
-      "birthDate": "1984",
-      "gender": "male"
-    },
     "Paipharob Kokietgym": {
       "wins": 38,
       "kos": 24,
@@ -5423,17 +5423,6 @@
       "total": 47,
       "nationality": "Thailand",
       "birthDate": "1983-05-05",
-      "gender": "male"
-    },
-    "Palangpol CP Freshmart": {
-      "wins": 16,
-      "kos": 7,
-      "losses": 2,
-      "draws": 0,
-      "noContests": 0,
-      "total": 18,
-      "nationality": "Thai",
-      "birthDate": "1985",
       "gender": "male"
     },
     "Oley Kiatoneway": {
@@ -5485,18 +5474,6 @@
       "birthDate": "1981",
       "gender": "male"
     },
-    "Panomrunglek Chor.Sawat": {
-      "wins": 2,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Thailand",
-      "weightClass": "Lightweight",
-      "birthDate": "1969",
-      "gender": "male"
-    },
     "Muangfahlek Kiatwichian": {
       "wins": 17,
       "kos": 11,
@@ -5507,6 +5484,18 @@
       "nationality": "Thailand",
       "weightClass": "Super featherweight",
       "birthDate": "1971",
+      "gender": "male"
+    },
+    "Panomroonglek Kratingdaenggym": {
+      "wins": 50,
+      "kos": 31,
+      "losses": 3,
+      "draws": 0,
+      "noContests": 0,
+      "total": 53,
+      "nationality": "Thailand",
+      "weightClass": "Bantamweight",
+      "birthDate": "1984",
       "gender": "male"
     },
     "Pichit Sitbangprachan": {
@@ -5546,6 +5535,17 @@
       "birthDate": "1975",
       "gender": "male"
     },
+    "Palangpol CP Freshmart": {
+      "wins": 16,
+      "kos": 7,
+      "losses": 2,
+      "draws": 0,
+      "noContests": 0,
+      "total": 18,
+      "nationality": "Thai",
+      "birthDate": "1985",
+      "gender": "male"
+    },
     "Panya Pradabsri": {
       "wins": 44,
       "kos": 23,
@@ -5555,19 +5555,6 @@
       "total": 47,
       "nationality": "Thailand",
       "birthDate": "1991",
-      "gender": "male"
-    },
-    "Poot Lorlek": {
-      "wins": 8,
-      "kos": 3,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 8,
-      "nationality": "Thailand",
-      "weightClass": "Bantamweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Poot_Lorlek1.jpeg",
-      "birthDate": "1952",
       "gender": "male"
     },
     "Petchdam Lukborai": {
@@ -5583,17 +5570,16 @@
       "birthDate": "1963",
       "gender": "male"
     },
-    "Samart Payakaroon": {
-      "wins": 21,
-      "kos": 12,
-      "losses": 2,
+    "Panomrunglek Chor.Sawat": {
+      "wins": 2,
+      "kos": 0,
+      "losses": 0,
       "draws": 0,
       "noContests": 0,
-      "total": 23,
+      "total": 2,
       "nationality": "Thailand",
-      "weightClass": "Featherweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Samart_Payakaroon.jpg",
-      "birthDate": "1962-12-05",
+      "weightClass": "Lightweight",
+      "birthDate": "1969",
       "gender": "male"
     },
     "Saensak Muangsurin": {
@@ -5696,6 +5682,19 @@
       "birthDate": "1994",
       "gender": "male"
     },
+    "Poot Lorlek": {
+      "wins": 8,
+      "kos": 3,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 8,
+      "nationality": "Thailand",
+      "weightClass": "Bantamweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Poot_Lorlek1.jpeg",
+      "birthDate": "1952",
+      "gender": "male"
+    },
     "Saengsakda Kittikasem": {
       "wins": 2,
       "kos": 0,
@@ -5718,6 +5717,19 @@
       "nationality": "Thailand",
       "weightClass": "Lightweight",
       "birthDate": "1960",
+      "gender": "male"
+    },
+    "Samart Payakaroon": {
+      "wins": 21,
+      "kos": 12,
+      "losses": 2,
+      "draws": 0,
+      "noContests": 0,
+      "total": 23,
+      "nationality": "Thailand",
+      "weightClass": "Featherweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Samart_Payakaroon.jpg",
+      "birthDate": "1962-12-05",
       "gender": "male"
     },
     "Sirimongkol Singmanasak": {
@@ -5802,18 +5814,6 @@
       "weightClass": "Featherweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Samransak_in_2020.jpg",
       "birthDate": "1959",
-      "gender": "male"
-    },
-    "Takrawlek Dejrath": {
-      "wins": 5,
-      "kos": 2,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 6,
-      "nationality": "Thai",
-      "weightClass": "Flyweight",
-      "birthDate": "1972-04-24",
       "gender": "male"
     },
     "Samliam Singmanee": {
@@ -5910,6 +5910,52 @@
       "birthDate": "2001",
       "gender": "male"
     },
+    "Takrawlek Dejrath": {
+      "wins": 5,
+      "kos": 2,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 6,
+      "nationality": "Thai",
+      "weightClass": "Flyweight",
+      "birthDate": "1972-04-24",
+      "gender": "male"
+    },
+    "Pornsawan Porpramook": {
+      "wins": 28,
+      "kos": 16,
+      "losses": 6,
+      "draws": 1,
+      "noContests": 0,
+      "total": 35,
+      "nationality": "Thailand",
+      "birthDate": "1978",
+      "gender": "male"
+    },
+    "Phetjeeja Lukjaoporongtom": {
+      "wins": 5,
+      "kos": 4,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 5,
+      "nationality": "Thailand",
+      "weightClass": "Flyweight",
+      "birthDate": "2001",
+      "gender": "female"
+    },
+    "Bárbara Aguiar": {
+      "wins": 40,
+      "kos": 9,
+      "losses": 9,
+      "draws": 2,
+      "noContests": 0,
+      "total": 51,
+      "nationality": "Brazil",
+      "birthDate": "1995",
+      "gender": "female"
+    },
     "Yuttapong Tongdee": {
       "wins": 15,
       "kos": 9,
@@ -5935,17 +5981,6 @@
       "birthDate": "1986",
       "gender": "male"
     },
-    "Pornsawan Porpramook": {
-      "wins": 28,
-      "kos": 16,
-      "losses": 6,
-      "draws": 1,
-      "noContests": 0,
-      "total": 35,
-      "nationality": "Thailand",
-      "birthDate": "1978",
-      "gender": "male"
-    },
     "Teeraporn Saengano": {
       "wins": 2,
       "kos": 0,
@@ -5957,29 +5992,6 @@
       "weightClass": "Flyweight",
       "birthDate": "1962",
       "gender": "male"
-    },
-    "Phetjeeja Lukjaoporongtom": {
-      "wins": 5,
-      "kos": 4,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 5,
-      "nationality": "Thailand",
-      "weightClass": "Flyweight",
-      "birthDate": "2001",
-      "gender": "female"
-    },
-    "Bárbara Aguiar": {
-      "wins": 40,
-      "kos": 9,
-      "losses": 9,
-      "draws": 2,
-      "noContests": 0,
-      "total": 51,
-      "nationality": "Brazil",
-      "birthDate": "1995",
-      "gender": "female"
     },
     "Plinio Cruz": {
       "wins": 1,
@@ -6064,18 +6076,6 @@
       "birthDate": "1998",
       "gender": "female"
     },
-    "Terri Moss": {
-      "wins": 9,
-      "kos": 3,
-      "losses": 9,
-      "draws": 0,
-      "noContests": 0,
-      "total": 18,
-      "nationality": "American",
-      "weightClass": "Featherweight",
-      "birthDate": "1966-01-25",
-      "gender": "female"
-    },
     "Patricia Alcivar": {
       "wins": 8,
       "kos": 3,
@@ -6108,6 +6108,18 @@
       "nationality": "Argentina",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tigresa_Acu%C3%B1a_-presidenciagovar_-3MAY07.jpg",
       "birthDate": "1976",
+      "gender": "female"
+    },
+    "Terri Moss": {
+      "wins": 9,
+      "kos": 3,
+      "losses": 9,
+      "draws": 0,
+      "noContests": 0,
+      "total": 18,
+      "nationality": "American",
+      "weightClass": "Featherweight",
+      "birthDate": "1966-01-25",
       "gender": "female"
     },
     "Ebanie Bridges": {
@@ -6251,18 +6263,6 @@
       "birthDate": "1981",
       "gender": "male"
     },
-    "Lee Selby": {
-      "wins": 28,
-      "kos": 7,
-      "losses": 4,
-      "draws": 0,
-      "noContests": 0,
-      "total": 32,
-      "nationality": "Wales",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Lee_Selby_2015_(cropped).png",
-      "birthDate": "1987",
-      "gender": "male"
-    },
     "Denys Berinchyk": {
       "wins": 19,
       "kos": 4,
@@ -6381,6 +6381,18 @@
       "birthDate": "1985",
       "gender": "male"
     },
+    "Lee Selby": {
+      "wins": 28,
+      "kos": 7,
+      "losses": 4,
+      "draws": 0,
+      "noContests": 0,
+      "total": 32,
+      "nationality": "Wales",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Lee_Selby_2015_(cropped).png",
+      "birthDate": "1987",
+      "gender": "male"
+    },
     "Joseph Diaz": {
       "wins": 34,
       "kos": 11,
@@ -6475,18 +6487,6 @@
       "birthDate": "1831-04-08",
       "gender": "male"
     },
-    "John Morrissey": {
-      "wins": 3,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "Ireland",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/JohnMorrissey_(1).jpg",
-      "birthDate": "1831-02-12",
-      "gender": "male"
-    },
     "Tom Sayers": {
       "wins": 12,
       "kos": 0,
@@ -6497,18 +6497,6 @@
       "nationality": "British",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tom_Sayers.gif",
       "birthDate": "1826",
-      "gender": "male"
-    },
-    "George Gardiner (boxer)": {
-      "wins": 44,
-      "kos": 29,
-      "losses": 11,
-      "draws": 9,
-      "noContests": 3,
-      "total": 67,
-      "nationality": "Irish",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/George_Gardner_portrait.jpg",
-      "birthDate": "1877",
       "gender": "male"
     },
     "Bobby Gunn": {
@@ -6533,6 +6521,30 @@
       "birthDate": "1990",
       "gender": "male"
     },
+    "John Morrissey": {
+      "wins": 3,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 3,
+      "nationality": "Ireland",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/JohnMorrissey_(1).jpg",
+      "birthDate": "1831-02-12",
+      "gender": "male"
+    },
+    "George Gardiner (boxer)": {
+      "wins": 44,
+      "kos": 29,
+      "losses": 11,
+      "draws": 9,
+      "noContests": 3,
+      "total": 67,
+      "nationality": "Irish",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/George_Gardner_portrait.jpg",
+      "birthDate": "1877",
+      "gender": "male"
+    },
     "Usanakorn Thawilsuhannawang": {
       "wins": 21,
       "kos": 20,
@@ -6543,18 +6555,6 @@
       "nationality": "Thailand",
       "birthDate": "1987",
       "gender": "male"
-    },
-    "Natascha Ragosina": {
-      "wins": 22,
-      "kos": 11,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 22,
-      "nationality": "USSR",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/RagozinaNatalia7.JPG",
-      "birthDate": "1976",
-      "gender": "female"
     },
     "Prabtoranee Luklampakchee": {
       "wins": 13,
