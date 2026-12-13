@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:46:16.427Z",
+  "generatedAt": "2026-12-13T00:46:29.313Z",
   "windowDays": 90,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 42,
+      "count": 43,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 20,
+      "count": 21,
       "ok": true
     },
     {
@@ -47,7 +47,7 @@
       "name": "Hamburger SV",
       "short": "Hamburg",
       "label": "Soccer",
-      "count": 13,
+      "count": 12,
       "ok": true
     },
     {
@@ -101,25 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-11-hamburg-sv-schalke-04",
-      "date": "2026-12-11",
-      "kickoff": "2026-12-11T19:30Z",
-      "home": "Hamburg SV",
-      "away": "Schalke 04",
-      "homeShort": "Hamburg",
-      "awayShort": "S04",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [
-        "hamburger-sv"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-12-m-laga-barcelona",
       "date": "2026-12-12",
@@ -3272,6 +3253,44 @@
         "senators"
       ],
       "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-12-new-york-yankees-toronto-blue-jays",
+      "date": "2027-03-12",
+      "kickoff": "2027-03-12T23:35:00Z",
+      "home": "New York Yankees",
+      "away": "Toronto Blue Jays",
+      "homeShort": "NYY",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "George M. Steinbrenner Field",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-12-new-orleans-pelicans-toronto-raptors",
+      "date": "2027-03-12",
+      "kickoff": "2027-03-13T01:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Toronto Raptors",
+      "homeShort": "Pelicans",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Smoothie King Center",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
+      ],
       "source": "ESPN"
     }
   ]
