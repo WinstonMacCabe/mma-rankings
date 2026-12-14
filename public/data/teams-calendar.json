@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:46:29.313Z",
+  "generatedAt": "2026-12-14T00:45:54.086Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 21,
+      "count": 23,
       "ok": true
     },
     {
@@ -47,7 +47,7 @@
       "name": "Hamburger SV",
       "short": "Hamburg",
       "label": "Soccer",
-      "count": 12,
+      "count": 13,
       "ok": true
     },
     {
@@ -55,7 +55,7 @@
       "name": "Cagliari",
       "short": "Cagliari",
       "label": "Soccer",
-      "count": 13,
+      "count": 12,
       "ok": true
     },
     {
@@ -71,7 +71,7 @@
       "name": "AS Monaco",
       "short": "Monaco",
       "label": "Soccer",
-      "count": 10,
+      "count": 11,
       "ok": true
     },
     {
@@ -79,7 +79,7 @@
       "name": "Málaga CF",
       "short": "Malaga",
       "label": "Soccer",
-      "count": 12,
+      "count": 11,
       "ok": true
     },
     {
@@ -101,82 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-12-m-laga-barcelona",
-      "date": "2026-12-12",
-      "kickoff": "2026-12-12T17:30Z",
-      "home": "Málaga",
-      "away": "Barcelona",
-      "homeShort": "Malaga",
-      "awayShort": "BAR",
-      "competition": "La Liga",
-      "venue": "La Rosaleda",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [
-        "malaga"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-12-ottawa-senators-edmonton-oilers",
-      "date": "2026-12-12",
-      "kickoff": "2026-12-13T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Edmonton Oilers",
-      "homeShort": "Senators",
-      "awayShort": "Oilers",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-12-manchester-city-chelsea",
-      "date": "2026-12-12",
-      "kickoff": "2026-12-12T17:30Z",
-      "home": "Manchester City",
-      "away": "Chelsea",
-      "homeShort": "Man City",
-      "awayShort": "CHE",
-      "competition": "Premier League",
-      "venue": "Etihad Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [
-        "man-city"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-12-cagliari-venezia",
-      "date": "2026-12-12",
-      "kickoff": "2026-12-12T14:00Z",
-      "home": "Cagliari",
-      "away": "Venezia",
-      "homeShort": "Cagliari",
-      "awayShort": "VEN",
-      "competition": "Serie A",
-      "venue": "Unipol Domus",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [
-        "cagliari"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-13-stade-rennais-as-monaco",
       "date": "2026-12-13",
@@ -3290,6 +3214,123 @@
       "homeKeys": [],
       "awayKeys": [
         "raptors"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-13-borussia-m-nchengladbach-hamburg-sv",
+      "date": "2027-03-13",
+      "kickoff": "2027-03-13T20:00Z",
+      "home": "Borussia Mönchengladbach",
+      "away": "Hamburg SV",
+      "homeShort": "BMG",
+      "awayShort": "Hamburg",
+      "competition": "Bundesliga",
+      "venue": "BORUSSIA-PARK",
+      "teamKeys": [
+        "hamburger-sv"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "hamburger-sv"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-13-marseille-as-monaco",
+      "date": "2027-03-13",
+      "kickoff": "2027-03-13T20:00Z",
+      "home": "Marseille",
+      "away": "AS Monaco",
+      "homeShort": "OLM",
+      "awayShort": "Monaco",
+      "competition": "Ligue 1",
+      "venue": "Stade Vélodrome",
+      "teamKeys": [
+        "as-monaco"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "as-monaco"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-13-detroit-tigers-toronto-blue-jays",
+      "date": "2027-03-13",
+      "kickoff": "2027-03-13T18:05:00Z",
+      "home": "Detroit Tigers",
+      "away": "Toronto Blue Jays",
+      "homeShort": "DET",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "Publix Field at Joker Marchant Stadium",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-13-toronto-blue-jays-philadelphia-phillies",
+      "date": "2027-03-13",
+      "kickoff": "2027-03-13T18:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "Philadelphia Phillies",
+      "homeShort": "Blue Jays",
+      "awayShort": "PHI",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-13-ottawa-senators-montreal-canadiens",
+      "date": "2027-03-13",
+      "kickoff": "2027-03-14T00:00Z",
+      "home": "Ottawa Senators",
+      "away": "Montreal Canadiens",
+      "homeShort": "Senators",
+      "awayShort": "Montreal",
+      "competition": "NHL",
+      "venue": "Canadian Tire Centre",
+      "teamKeys": [
+        "senators",
+        "cf-montreal"
+      ],
+      "homeKeys": [
+        "senators"
+      ],
+      "awayKeys": [
+        "cf-montreal"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-13-coventry-city-manchester-city",
+      "date": "2027-03-13",
+      "kickoff": "2027-03-13T15:00Z",
+      "home": "Coventry City",
+      "away": "Manchester City",
+      "homeShort": "COV",
+      "awayShort": "Man City",
+      "competition": "Premier League",
+      "venue": "Coventry Building Society Arena",
+      "teamKeys": [
+        "man-city"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "man-city"
       ],
       "source": "ESPN"
     }

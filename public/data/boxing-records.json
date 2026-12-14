@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T00:42:35.556Z",
+  "lastUpdated": "2026-12-14T00:42:02.794Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -54,10 +54,10 @@
     "Charles Bennett (fighter)": {
       "wins": 0,
       "kos": 0,
-      "losses": 1,
+      "losses": 3,
       "draws": 0,
       "noContests": 0,
-      "total": 1,
+      "total": 3,
       "nationality": "United States",
       "weightClass": "Featherweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Krazy_Horse_Bennett.jpg",
@@ -2380,7 +2380,7 @@
       "draws": 1,
       "noContests": 0,
       "total": 2,
-      "nationality": "Australian",
+      "nationality": "New Zealand",
       "weightClass": "Light heavyweight",
       "birthDate": "1996",
       "gender": "male"
@@ -4238,18 +4238,6 @@
       "birthDate": "1985",
       "gender": "male"
     },
-    "Amansio Paraschiv": {
-      "wins": 9,
-      "kos": 3,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 9,
-      "nationality": "Romania",
-      "weightClass": "Middleweight",
-      "birthDate": "1992",
-      "gender": "male"
-    },
     "Łukasz Pławecki": {
       "wins": 11,
       "kos": 4,
@@ -4354,6 +4342,18 @@
       "nationality": "Russian",
       "weightClass": "Light heavyweight",
       "birthDate": "1987",
+      "gender": "male"
+    },
+    "Amansio Paraschiv": {
+      "wins": 9,
+      "kos": 3,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 9,
+      "nationality": "Romania",
+      "weightClass": "Middleweight",
+      "birthDate": "1992",
       "gender": "male"
     },
     "Sergey Lipinets": {
@@ -4704,7 +4704,7 @@
       "nationality": "United States",
       "weightClass": "Bantamweight",
       "birthDate": "1979",
-      "gender": "female"
+      "gender": "male"
     },
     "Lucia Rijker": {
       "wins": 17,
@@ -4767,18 +4767,6 @@
       "birthDate": "1979",
       "gender": "female"
     },
-    "Aurélie Froment": {
-      "wins": 3,
-      "kos": 0,
-      "losses": 0,
-      "draws": 1,
-      "noContests": 0,
-      "total": 4,
-      "nationality": "French",
-      "weightClass": "Super featherweight",
-      "birthDate": "1987",
-      "gender": "female"
-    },
     "Anaëlle Angerville": {
       "wins": 7,
       "kos": 1,
@@ -4799,6 +4787,18 @@
       "total": 23,
       "nationality": "German Turkish",
       "birthDate": "1974-02-23",
+      "gender": "female"
+    },
+    "Cecilia Brækhus": {
+      "wins": 39,
+      "kos": 7,
+      "losses": 2,
+      "draws": 1,
+      "noContests": 0,
+      "total": 42,
+      "nationality": "Norwegian",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Cecilia_Br%C3%A6khus_(looking_up).jpg",
+      "birthDate": "1981-09-28",
       "gender": "female"
     },
     "Asiye Özlem Sahin": {
@@ -4838,6 +4838,18 @@
       "birthDate": "1977",
       "gender": "female"
     },
+    "Baby Nansen": {
+      "wins": 9,
+      "kos": 1,
+      "losses": 5,
+      "draws": 1,
+      "noContests": 0,
+      "total": 15,
+      "nationality": "New Zealander",
+      "weightClass": "Super featherweight",
+      "birthDate": "1987",
+      "gender": "female"
+    },
     "Anissa Meksen": {
       "wins": 2,
       "kos": 0,
@@ -4863,16 +4875,28 @@
       "birthDate": "1992",
       "gender": "female"
     },
-    "Gloria Peritore": {
-      "wins": 7,
-      "kos": 3,
+    "Aurélie Froment": {
+      "wins": 3,
+      "kos": 0,
       "losses": 0,
       "draws": 1,
       "noContests": 0,
-      "total": 8,
-      "nationality": "Italian",
-      "weightClass": "Flyweight",
-      "birthDate": "1988",
+      "total": 4,
+      "nationality": "French",
+      "weightClass": "Super featherweight",
+      "birthDate": "1987",
+      "gender": "female"
+    },
+    "Sarah Long (fighter)": {
+      "wins": 3,
+      "kos": 0,
+      "losses": 3,
+      "draws": 1,
+      "noContests": 0,
+      "total": 7,
+      "nationality": "New Zealand",
+      "weightClass": "Light heavyweight",
+      "birthDate": "1987",
       "gender": "female"
     },
     "Raja Amasheh": {
@@ -4884,78 +4908,6 @@
       "total": 25,
       "nationality": "Jordan",
       "birthDate": "1982",
-      "gender": "female"
-    },
-    "Sachiyo Shibata": {
-      "wins": 4,
-      "kos": 3,
-      "losses": 1,
-      "draws": 2,
-      "noContests": 0,
-      "total": 7,
-      "nationality": "Japanese",
-      "weightClass": "Flyweight",
-      "birthDate": "1979",
-      "gender": "female"
-    },
-    "Naoko Kumagai": {
-      "wins": 1,
-      "kos": 0,
-      "losses": 2,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "Japan",
-      "birthDate": "1971",
-      "gender": "female"
-    },
-    "Ai Takahashi (kickboxer)": {
-      "wins": 18,
-      "kos": 9,
-      "losses": 5,
-      "draws": 0,
-      "noContests": 0,
-      "total": 23,
-      "nationality": "Japan",
-      "weightClass": "Flyweight",
-      "birthDate": "1982",
-      "gender": "female"
-    },
-    "Erika Kamimura": {
-      "wins": 28,
-      "kos": 15,
-      "losses": 3,
-      "draws": 0,
-      "noContests": 0,
-      "total": 31,
-      "nationality": "Japanese",
-      "weightClass": "Flyweight",
-      "birthDate": "1992",
-      "gender": "female"
-    },
-    "Chantal Ughi": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 2,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Italian",
-      "weightClass": "Lightweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/01Chantal-UGHI.jpg",
-      "birthDate": "1981",
-      "gender": "female"
-    },
-    "Cecilia Brækhus": {
-      "wins": 39,
-      "kos": 7,
-      "losses": 2,
-      "draws": 1,
-      "noContests": 0,
-      "total": 42,
-      "nationality": "Norwegian",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Cecilia_Br%C3%A6khus_(looking_up).jpg",
-      "birthDate": "1981-09-28",
       "gender": "female"
     },
     "Natascha Ragosina": {
@@ -4983,18 +4935,6 @@
       "birthDate": "1983-11-30",
       "gender": "female"
     },
-    "Baby Nansen": {
-      "wins": 9,
-      "kos": 1,
-      "losses": 5,
-      "draws": 1,
-      "noContests": 0,
-      "total": 15,
-      "nationality": "New Zealander",
-      "weightClass": "Super featherweight",
-      "birthDate": "1987",
-      "gender": "female"
-    },
     "Eva Naranjo": {
       "wins": 12,
       "kos": 3,
@@ -5005,30 +4945,6 @@
       "nationality": "Spanish",
       "weightClass": "Bantamweight#Boxing Bantamweight",
       "birthDate": "1978",
-      "gender": "female"
-    },
-    "Sarah Long (fighter)": {
-      "wins": 3,
-      "kos": 0,
-      "losses": 3,
-      "draws": 1,
-      "noContests": 0,
-      "total": 7,
-      "nationality": "New Zealand",
-      "weightClass": "Light heavyweight",
-      "birthDate": "1987",
-      "gender": "female"
-    },
-    "Mako Yamada": {
-      "wins": 7,
-      "kos": 2,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 7,
-      "nationality": "Japan",
-      "weightClass": "Flyweight",
-      "birthDate": "1994",
       "gender": "female"
     },
     "Dieselnoi Chor Thanasukarn": {
@@ -5126,18 +5042,6 @@
       "birthDate": "1979",
       "gender": "male"
     },
-    "Chatchai Sasakul": {
-      "wins": 63,
-      "kos": 38,
-      "losses": 4,
-      "draws": 1,
-      "noContests": 0,
-      "total": 68,
-      "nationality": "Thailand",
-      "weightClass": "Bantamweight",
-      "birthDate": "1970",
-      "gender": "male"
-    },
     "Chana Porpaoin": {
       "wins": 53,
       "kos": 19,
@@ -5223,6 +5127,18 @@
       "birthDate": "1963",
       "gender": "male"
     },
+    "Chatchai Sasakul": {
+      "wins": 63,
+      "kos": 38,
+      "losses": 4,
+      "draws": 1,
+      "noContests": 0,
+      "total": 68,
+      "nationality": "Thailand",
+      "weightClass": "Bantamweight",
+      "birthDate": "1970",
+      "gender": "male"
+    },
     "Jomthong Chuwattana": {
       "wins": 9,
       "kos": 4,
@@ -5233,18 +5149,6 @@
       "nationality": "Yasothon Province",
       "weightClass": "Super featherweight",
       "birthDate": "1989",
-      "gender": "male"
-    },
-    "Kaensak Sor.Ploenjit": {
-      "wins": 1,
-      "kos": 1,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Thailand",
-      "weightClass": "Featherweight",
-      "birthDate": "1970",
       "gender": "male"
     },
     "Jongsanan Fairtex": {
@@ -5365,6 +5269,18 @@
       "nationality": "Thailand",
       "weightClass": "Bantamweight",
       "birthDate": "1994",
+      "gender": "male"
+    },
+    "Kaensak Sor.Ploenjit": {
+      "wins": 1,
+      "kos": 1,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Thailand",
+      "weightClass": "Featherweight",
+      "birthDate": "1970",
       "gender": "male"
     },
     "Lakhin Wassantasit": {
@@ -5621,19 +5537,6 @@
       "birthDate": "1983",
       "gender": "male"
     },
-    "Sam-A Gaiyanghadao": {
-      "wins": 1,
-      "kos": 1,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "Thailand",
-      "weightClass": "Featherweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Sam-A_Kaiyanghadaogym_5.jpg",
-      "birthDate": "1983-10-13",
-      "gender": "male"
-    },
     "Sagat Petchyindee": {
       "wins": 12,
       "kos": 8,
@@ -5754,6 +5657,19 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Samson_Kevin.jpg",
       "birthDate": "1972",
+      "gender": "male"
+    },
+    "Sam-A Gaiyanghadao": {
+      "wins": 1,
+      "kos": 1,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Thailand",
+      "weightClass": "Featherweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Sam-A_Kaiyanghadaogym_5.jpg",
+      "birthDate": "1983-10-13",
       "gender": "male"
     },
     "Srisaket Sor Rungvisai": {
@@ -5943,7 +5859,7 @@
       "nationality": "Thailand",
       "weightClass": "Flyweight",
       "birthDate": "2001",
-      "gender": "female"
+      "gender": "male"
     },
     "Bárbara Aguiar": {
       "wins": 40,
@@ -5954,7 +5870,7 @@
       "total": 51,
       "nationality": "Brazil",
       "birthDate": "1995",
-      "gender": "female"
+      "gender": "male"
     },
     "Yuttapong Tongdee": {
       "wins": 15,
@@ -6016,18 +5932,6 @@
       "birthDate": "1962",
       "gender": "male"
     },
-    "Zaza Sor. Aree": {
-      "wins": 1,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Thai",
-      "weightClass": "Featherweight",
-      "birthDate": "1993",
-      "gender": "female"
-    },
     "Kompayak Porpramook": {
       "wins": 61,
       "kos": 41,
@@ -6039,53 +5943,6 @@
       "weightClass": "Flyweight",
       "birthDate": "1982-06-18",
       "gender": "male"
-    },
-    "Michelle Preston": {
-      "wins": 11,
-      "kos": 2,
-      "losses": 10,
-      "draws": 1,
-      "noContests": 0,
-      "total": 22,
-      "nationality": "New ZealanderBritish",
-      "weightClass": "Flyweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Michelle_Preston.jpg",
-      "birthDate": "1978",
-      "gender": "female"
-    },
-    "Denise Castle": {
-      "wins": 5,
-      "kos": 3,
-      "losses": 4,
-      "draws": 0,
-      "noContests": 0,
-      "total": 9,
-      "nationality": "England",
-      "birthDate": "1971",
-      "gender": "female"
-    },
-    "Duangdawnoi Looksaikongdin": {
-      "wins": 7,
-      "kos": 4,
-      "losses": 5,
-      "draws": 0,
-      "noContests": 0,
-      "total": 12,
-      "nationality": "Thailand",
-      "weightClass": "Flyweight",
-      "birthDate": "1998",
-      "gender": "female"
-    },
-    "Patricia Alcivar": {
-      "wins": 8,
-      "kos": 3,
-      "losses": 4,
-      "draws": 0,
-      "noContests": 0,
-      "total": 12,
-      "nationality": "{{plainlist|",
-      "birthDate": "1977-12-12",
-      "gender": "female"
     },
     "Dora and Cora Webber": {
       "wins": 4,
@@ -6122,6 +5979,17 @@
       "birthDate": "1966-01-25",
       "gender": "female"
     },
+    "Patricia Alcivar": {
+      "wins": 8,
+      "kos": 3,
+      "losses": 4,
+      "draws": 0,
+      "noContests": 0,
+      "total": 12,
+      "nationality": "{{plainlist|",
+      "birthDate": "1977-12-12",
+      "gender": "female"
+    },
     "Ebanie Bridges": {
       "wins": 10,
       "kos": 3,
@@ -6155,6 +6023,18 @@
       "total": 13,
       "nationality": "Japanese",
       "birthDate": "1994",
+      "gender": "female"
+    },
+    "Ai Takahashi (kickboxer)": {
+      "wins": 18,
+      "kos": 9,
+      "losses": 5,
+      "draws": 0,
+      "noContests": 0,
+      "total": 23,
+      "nationality": "Japan",
+      "weightClass": "Flyweight",
+      "birthDate": "1982",
       "gender": "female"
     },
     "Ray Mancini": {
@@ -6251,18 +6131,6 @@
       "birthDate": "1979-10-03",
       "gender": "male"
     },
-    "James J. Corbett": {
-      "wins": 23,
-      "kos": 10,
-      "losses": 4,
-      "draws": 5,
-      "noContests": 2,
-      "total": 34,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Stage_actor_James_J_Corbett_(SAYRE_22828).jpg",
-      "birthDate": "1866",
-      "gender": "male"
-    },
     "Charley Burley": {
       "wins": 83,
       "kos": 48,
@@ -6275,18 +6143,6 @@
       "birthDate": "1917-09-06",
       "gender": "male"
     },
-    "Paulie Malignaggi": {
-      "wins": 36,
-      "kos": 5,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 44,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
-      "birthDate": "1980-11-23",
-      "gender": "male"
-    },
     "Yuriorkis Gamboa": {
       "wins": 30,
       "kos": 15,
@@ -6297,42 +6153,6 @@
       "nationality": "Cuba",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Yuriorkis_Gamboa.jpg",
       "birthDate": "1981",
-      "gender": "male"
-    },
-    "Jack McAuliffe (boxer)": {
-      "wins": 28,
-      "kos": 19,
-      "losses": 0,
-      "draws": 10,
-      "noContests": 0,
-      "total": 38,
-      "nationality": "Irish",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
-      "birthDate": "1866",
-      "gender": "male"
-    },
-    "Professor Mike Donovan": {
-      "wins": 25,
-      "kos": 2,
-      "losses": 4,
-      "draws": 7,
-      "noContests": 0,
-      "total": 36,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Professor_Mike_Donovan.jpg",
-      "birthDate": "1847-09-27",
-      "gender": "male"
-    },
-    "Jamel Herring": {
-      "wins": 24,
-      "kos": 7,
-      "losses": 5,
-      "draws": 0,
-      "noContests": 0,
-      "total": 29,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jamel_Herring_MCRD_visit_(7)_(cropped).jpg",
-      "birthDate": "1985",
       "gender": "male"
     },
     "Lee Selby": {
@@ -6359,6 +6179,112 @@
       "birthDate": "1988",
       "gender": "male"
     },
+    "Emil Novruzov": {
+      "wins": 3,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 3,
+      "nationality": "Azerbaijani Russian",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Emil_Novruzov.jpg",
+      "birthDate": "1995",
+      "gender": "male"
+    },
+    "Ashley Brace": {
+      "wins": 8,
+      "kos": 2,
+      "losses": 0,
+      "draws": 1,
+      "noContests": 0,
+      "total": 9,
+      "nationality": "Wales",
+      "birthDate": "1991",
+      "gender": "male"
+    },
+    "James J. Corbett": {
+      "wins": 23,
+      "kos": 10,
+      "losses": 4,
+      "draws": 5,
+      "noContests": 2,
+      "total": 34,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Stage_actor_James_J_Corbett_(SAYRE_22828).jpg",
+      "birthDate": "1866",
+      "gender": "male"
+    },
+    "John L. Sullivan": {
+      "wins": 47,
+      "kos": 34,
+      "losses": 1,
+      "draws": 2,
+      "noContests": 1,
+      "total": 51,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/John_L_Sullivan.png",
+      "birthDate": "1858",
+      "gender": "male"
+    },
+    "Paulie Malignaggi": {
+      "wins": 36,
+      "kos": 5,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 44,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
+      "birthDate": "1980-11-23",
+      "gender": "male"
+    },
+    "Jack McAuliffe (boxer)": {
+      "wins": 28,
+      "kos": 19,
+      "losses": 0,
+      "draws": 10,
+      "noContests": 0,
+      "total": 38,
+      "nationality": "Irish",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
+      "birthDate": "1866",
+      "gender": "male"
+    },
+    "Professor Mike Donovan": {
+      "wins": 25,
+      "kos": 2,
+      "losses": 4,
+      "draws": 7,
+      "noContests": 0,
+      "total": 36,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Professor_Mike_Donovan.jpg",
+      "birthDate": "1847-09-27",
+      "gender": "male"
+    },
+    "Dat Nguyen (boxer)": {
+      "wins": 20,
+      "kos": 0,
+      "losses": 3,
+      "draws": 0,
+      "noContests": 0,
+      "total": 23,
+      "nationality": "American",
+      "birthDate": "1982-10-10",
+      "gender": "male"
+    },
+    "Jamel Herring": {
+      "wins": 24,
+      "kos": 7,
+      "losses": 5,
+      "draws": 0,
+      "noContests": 0,
+      "total": 29,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jamel_Herring_MCRD_visit_(7)_(cropped).jpg",
+      "birthDate": "1985",
+      "gender": "male"
+    },
     "Joseph Diaz": {
       "wins": 34,
       "kos": 11,
@@ -6382,18 +6308,6 @@
       "birthDate": "1996-01-04",
       "gender": "male"
     },
-    "Emil Novruzov": {
-      "wins": 3,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "Azerbaijani Russian",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Emil_Novruzov.jpg",
-      "birthDate": "1995",
-      "gender": "male"
-    },
     "Britain Hart": {
       "wins": 4,
       "kos": 3,
@@ -6404,75 +6318,6 @@
       "nationality": "Utah",
       "weightClass": "Featherweight",
       "birthDate": "1990",
-      "gender": "male"
-    },
-    "Ashley Brace": {
-      "wins": 8,
-      "kos": 2,
-      "losses": 0,
-      "draws": 1,
-      "noContests": 0,
-      "total": 9,
-      "nationality": "Wales",
-      "birthDate": "1991",
-      "gender": "male"
-    },
-    "John L. Sullivan": {
-      "wins": 47,
-      "kos": 34,
-      "losses": 1,
-      "draws": 2,
-      "noContests": 1,
-      "total": 51,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/John_L_Sullivan.png",
-      "birthDate": "1858",
-      "gender": "male"
-    },
-    "Dat Nguyen (boxer)": {
-      "wins": 20,
-      "kos": 0,
-      "losses": 3,
-      "draws": 0,
-      "noContests": 0,
-      "total": 23,
-      "nationality": "American",
-      "birthDate": "1982-10-10",
-      "gender": "male"
-    },
-    "Matty Askin": {
-      "wins": 23,
-      "kos": 12,
-      "losses": 4,
-      "draws": 1,
-      "noContests": 0,
-      "total": 28,
-      "nationality": "England",
-      "birthDate": "1988",
-      "gender": "male"
-    },
-    "Jem Mace": {
-      "wins": 27,
-      "kos": 14,
-      "losses": 5,
-      "draws": 7,
-      "noContests": 0,
-      "total": 39,
-      "nationality": "British",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jem_Mace%2C_1831-1910_LCCN2002706367.jpg",
-      "birthDate": "1831-04-08",
-      "gender": "male"
-    },
-    "Tom Sayers": {
-      "wins": 12,
-      "kos": 0,
-      "losses": 1,
-      "draws": 3,
-      "noContests": 0,
-      "total": 16,
-      "nationality": "British",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tom_Sayers.gif",
-      "birthDate": "1826",
       "gender": "male"
     },
     "James DeGale": {
@@ -6487,15 +6332,15 @@
       "birthDate": "1986-02-03",
       "gender": "male"
     },
-    "Hannah Rankin": {
-      "wins": 13,
-      "kos": 3,
-      "losses": 8,
-      "draws": 0,
+    "Matty Askin": {
+      "wins": 23,
+      "kos": 12,
+      "losses": 4,
+      "draws": 1,
       "noContests": 0,
-      "total": 21,
-      "nationality": "Scotland",
-      "birthDate": "1990",
+      "total": 28,
+      "nationality": "England",
+      "birthDate": "1988",
       "gender": "male"
     },
     "Nonpareil Jack Dempsey": {
@@ -6510,6 +6355,18 @@
       "birthDate": "1862-12-15",
       "gender": "male"
     },
+    "Jem Mace": {
+      "wins": 27,
+      "kos": 14,
+      "losses": 5,
+      "draws": 7,
+      "noContests": 0,
+      "total": 39,
+      "nationality": "British",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jem_Mace%2C_1831-1910_LCCN2002706367.jpg",
+      "birthDate": "1831-04-08",
+      "gender": "male"
+    },
     "John Morrissey": {
       "wins": 3,
       "kos": 0,
@@ -6520,6 +6377,18 @@
       "nationality": "Ireland",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/JohnMorrissey_(1).jpg",
       "birthDate": "1831-02-12",
+      "gender": "male"
+    },
+    "Tom Sayers": {
+      "wins": 12,
+      "kos": 0,
+      "losses": 1,
+      "draws": 3,
+      "noContests": 0,
+      "total": 16,
+      "nationality": "British",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tom_Sayers.gif",
+      "birthDate": "1826",
       "gender": "male"
     },
     "George Gardiner (boxer)": {
@@ -6545,6 +6414,17 @@
       "birthDate": "1973-12-25",
       "gender": "male"
     },
+    "Hannah Rankin": {
+      "wins": 13,
+      "kos": 3,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 21,
+      "nationality": "Scotland",
+      "birthDate": "1990",
+      "gender": "male"
+    },
     "Usanakorn Thawilsuhannawang": {
       "wins": 21,
       "kos": 20,
@@ -6555,6 +6435,126 @@
       "nationality": "Thailand",
       "birthDate": "1987",
       "gender": "male"
+    },
+    "Gloria Peritore": {
+      "wins": 7,
+      "kos": 3,
+      "losses": 0,
+      "draws": 1,
+      "noContests": 0,
+      "total": 8,
+      "nationality": "Italian",
+      "weightClass": "Flyweight",
+      "birthDate": "1988",
+      "gender": "female"
+    },
+    "Sachiyo Shibata": {
+      "wins": 4,
+      "kos": 3,
+      "losses": 1,
+      "draws": 2,
+      "noContests": 0,
+      "total": 7,
+      "nationality": "Japanese",
+      "weightClass": "Flyweight",
+      "birthDate": "1979",
+      "gender": "female"
+    },
+    "Naoko Kumagai": {
+      "wins": 1,
+      "kos": 0,
+      "losses": 2,
+      "draws": 0,
+      "noContests": 0,
+      "total": 3,
+      "nationality": "Japan",
+      "birthDate": "1971",
+      "gender": "female"
+    },
+    "Erika Kamimura": {
+      "wins": 28,
+      "kos": 15,
+      "losses": 3,
+      "draws": 0,
+      "noContests": 0,
+      "total": 31,
+      "nationality": "Japanese",
+      "weightClass": "Flyweight",
+      "birthDate": "1992",
+      "gender": "female"
+    },
+    "Chantal Ughi": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 2,
+      "draws": 0,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Italian",
+      "weightClass": "Lightweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/01Chantal-UGHI.jpg",
+      "birthDate": "1981",
+      "gender": "female"
+    },
+    "Mako Yamada": {
+      "wins": 7,
+      "kos": 2,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 7,
+      "nationality": "Japan",
+      "weightClass": "Flyweight",
+      "birthDate": "1994",
+      "gender": "female"
+    },
+    "Zaza Sor. Aree": {
+      "wins": 1,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Thai",
+      "weightClass": "Featherweight",
+      "birthDate": "1993",
+      "gender": "female"
+    },
+    "Michelle Preston": {
+      "wins": 11,
+      "kos": 2,
+      "losses": 10,
+      "draws": 1,
+      "noContests": 0,
+      "total": 22,
+      "nationality": "New ZealanderBritish",
+      "weightClass": "Flyweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Michelle_Preston.jpg",
+      "birthDate": "1978",
+      "gender": "female"
+    },
+    "Denise Castle": {
+      "wins": 5,
+      "kos": 3,
+      "losses": 4,
+      "draws": 0,
+      "noContests": 0,
+      "total": 9,
+      "nationality": "England",
+      "birthDate": "1971",
+      "gender": "female"
+    },
+    "Duangdawnoi Looksaikongdin": {
+      "wins": 7,
+      "kos": 4,
+      "losses": 5,
+      "draws": 0,
+      "noContests": 0,
+      "total": 12,
+      "nationality": "Thailand",
+      "weightClass": "Flyweight",
+      "birthDate": "1998",
+      "gender": "female"
     },
     "Prabtoranee Luklampakchee": {
       "wins": 13,
