@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:45:54.086Z",
+  "generatedAt": "2026-12-15T00:46:26.414Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 23,
+      "count": 24,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 36,
+      "count": 37,
       "ok": true
     },
     {
@@ -55,7 +55,7 @@
       "name": "Cagliari",
       "short": "Cagliari",
       "label": "Soccer",
-      "count": 12,
+      "count": 13,
       "ok": true
     },
     {
@@ -71,7 +71,7 @@
       "name": "AS Monaco",
       "short": "Monaco",
       "label": "Soccer",
-      "count": 11,
+      "count": 10,
       "ok": true
     },
     {
@@ -79,7 +79,7 @@
       "name": "Málaga CF",
       "short": "Malaga",
       "label": "Soccer",
-      "count": 11,
+      "count": 12,
       "ok": true
     },
     {
@@ -101,44 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-13-stade-rennais-as-monaco",
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T16:15Z",
-      "home": "Stade Rennais",
-      "away": "AS Monaco",
-      "homeShort": "REN",
-      "awayShort": "Monaco",
-      "competition": "Ligue 1",
-      "venue": "Roazhon Park",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "as-monaco"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-13-oklahoma-city-thunder-toronto-raptors",
-      "date": "2026-12-13",
-      "kickoff": "2026-12-13T20:30Z",
-      "home": "Oklahoma City Thunder",
-      "away": "Toronto Raptors",
-      "homeShort": "Thunder",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Paycom Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-14-charlotte-hornets-toronto-raptors",
       "date": "2026-12-14",
@@ -3332,6 +3294,101 @@
       "awayKeys": [
         "man-city"
       ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-14-m-laga-rayo-vallecano",
+      "date": "2027-03-14",
+      "kickoff": "2027-03-14T18:00Z",
+      "home": "Málaga",
+      "away": "Rayo Vallecano",
+      "homeShort": "Malaga",
+      "awayShort": "RAY",
+      "competition": "La Liga",
+      "venue": "La Rosaleda",
+      "teamKeys": [
+        "malaga"
+      ],
+      "homeKeys": [
+        "malaga"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-14-toronto-blue-jays-boston-red-sox",
+      "date": "2027-03-14",
+      "kickoff": "2027-03-14T17:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "Boston Red Sox",
+      "homeShort": "Blue Jays",
+      "awayShort": "BOS",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-14-toronto-raptors-detroit-pistons",
+      "date": "2027-03-14",
+      "kickoff": "2027-03-14T21:00Z",
+      "home": "Toronto Raptors",
+      "away": "Detroit Pistons",
+      "homeShort": "Raptors",
+      "awayShort": "Pistons",
+      "competition": "NBA",
+      "venue": "Scotiabank Arena",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [
+        "raptors"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-14-ottawa-senators-vancouver-canucks",
+      "date": "2027-03-14",
+      "kickoff": "2027-03-14T21:00Z",
+      "home": "Ottawa Senators",
+      "away": "Vancouver Canucks",
+      "homeShort": "Senators",
+      "awayShort": "Canucks",
+      "competition": "NHL",
+      "venue": "Canadian Tire Centre",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [
+        "senators"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-14-cagliari-fiorentina",
+      "date": "2027-03-14",
+      "kickoff": "2027-03-14T18:00Z",
+      "home": "Cagliari",
+      "away": "Fiorentina",
+      "homeShort": "Cagliari",
+      "awayShort": "FIO",
+      "competition": "Serie A",
+      "venue": "Unipol Domus",
+      "teamKeys": [
+        "cagliari"
+      ],
+      "homeKeys": [
+        "cagliari"
+      ],
+      "awayKeys": [],
       "source": "ESPN"
     }
   ]
