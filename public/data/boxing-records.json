@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T00:43:26.943Z",
+  "lastUpdated": "2026-12-17T00:42:38.876Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -2223,19 +2223,6 @@
       "birthDate": "1974",
       "gender": "male"
     },
-    "Ray Sefo": {
-      "wins": 5,
-      "kos": 4,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 6,
-      "nationality": "New Zealand",
-      "weightClass": "Light heavyweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/RaySefoXtremeCouture.jpg",
-      "birthDate": "1971",
-      "gender": "male"
-    },
     "Antz Nansen": {
       "wins": 4,
       "kos": 1,
@@ -2295,6 +2282,19 @@
       "nationality": "FR Yugoslavia",
       "weightClass": "Lightweight",
       "birthDate": "1997-05-03",
+      "gender": "male"
+    },
+    "Ray Sefo": {
+      "wins": 5,
+      "kos": 4,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 6,
+      "nationality": "New Zealand",
+      "weightClass": "Light heavyweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/RaySefoXtremeCouture.jpg",
+      "birthDate": "1971",
       "gender": "male"
     },
     "Jason Suttie": {
@@ -2869,19 +2869,6 @@
       "birthDate": "1964",
       "gender": "female"
     },
-    "Claressa Shields": {
-      "wins": 19,
-      "kos": 3,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 19,
-      "nationality": "U.S.",
-      "weightClass": "Light middleweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Claressa_GWOAT_Shields.jpg",
-      "birthDate": "1995",
-      "gender": "female"
-    },
     "Jessica Penne": {
       "wins": 1,
       "kos": 0,
@@ -2942,17 +2929,17 @@
       "birthDate": "1988-10-09",
       "gender": "female"
     },
-    "Bec Rawlings": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
+    "Claressa Shields": {
+      "wins": 19,
+      "kos": 3,
+      "losses": 0,
       "draws": 0,
       "noContests": 0,
-      "total": 1,
-      "nationality": "Australia",
-      "weightClass": "Strawweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Meet_Bareknuckle_Fighter_Bec_Rawlings_on_OnlyFans_Fighter_MMA_-_YouTube_-_0_35_(cropped).jpg",
-      "birthDate": "2012",
+      "total": 19,
+      "nationality": "U.S.",
+      "weightClass": "Light middleweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Claressa_GWOAT_Shields.jpg",
+      "birthDate": "1995",
       "gender": "female"
     },
     "Arlene Blencowe": {
@@ -3051,6 +3038,19 @@
       "nationality": "Brazil",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Gabi_Garcia.png",
       "birthDate": "1985",
+      "gender": "female"
+    },
+    "Bec Rawlings": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Australia",
+      "weightClass": "Strawweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Meet_Bareknuckle_Fighter_Bec_Rawlings_on_OnlyFans_Fighter_MMA_-_YouTube_-_0_35_(cropped).jpg",
+      "birthDate": "2012",
       "gender": "female"
     },
     "Jennifer Maia": {
@@ -5126,6 +5126,18 @@
       "birthDate": "1979",
       "gender": "male"
     },
+    "Chatchai Sasakul": {
+      "wins": 63,
+      "kos": 38,
+      "losses": 4,
+      "draws": 1,
+      "noContests": 0,
+      "total": 68,
+      "nationality": "Thailand",
+      "weightClass": "Bantamweight",
+      "birthDate": "1970",
+      "gender": "male"
+    },
     "Chana Porpaoin": {
       "wins": 53,
       "kos": 19,
@@ -5211,18 +5223,6 @@
       "birthDate": "1963",
       "gender": "male"
     },
-    "Chatchai Sasakul": {
-      "wins": 63,
-      "kos": 38,
-      "losses": 4,
-      "draws": 1,
-      "noContests": 0,
-      "total": 68,
-      "nationality": "Thailand",
-      "weightClass": "Bantamweight",
-      "birthDate": "1970",
-      "gender": "male"
-    },
     "Jomthong Chuwattana": {
       "wins": 9,
       "kos": 4,
@@ -5233,6 +5233,30 @@
       "nationality": "Yasothon Province",
       "weightClass": "Super featherweight",
       "birthDate": "1989",
+      "gender": "male"
+    },
+    "Kaensak Sor.Ploenjit": {
+      "wins": 1,
+      "kos": 1,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Thailand",
+      "weightClass": "Featherweight",
+      "birthDate": "1970",
+      "gender": "male"
+    },
+    "Jongsanan Fairtex": {
+      "wins": 3,
+      "kos": 1,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 4,
+      "nationality": "Thailand",
+      "weightClass": "Super featherweight",
+      "birthDate": "1974",
       "gender": "male"
     },
     "Dokmaipa Por.Pongsawang": {
@@ -5343,18 +5367,6 @@
       "birthDate": "1994",
       "gender": "male"
     },
-    "Kaensak Sor.Ploenjit": {
-      "wins": 1,
-      "kos": 1,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Thailand",
-      "weightClass": "Featherweight",
-      "birthDate": "1970",
-      "gender": "male"
-    },
     "Lakhin Wassantasit": {
       "wins": 27,
       "kos": 18,
@@ -5365,18 +5377,6 @@
       "nationality": "Thailand",
       "weightClass": "Light welterweight",
       "birthDate": "1972",
-      "gender": "male"
-    },
-    "Jongsanan Fairtex": {
-      "wins": 3,
-      "kos": 1,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 4,
-      "nationality": "Thailand",
-      "weightClass": "Super featherweight",
-      "birthDate": "1974",
       "gender": "male"
     },
     "Khunsueklek Boomdeksian": {
@@ -5621,6 +5621,19 @@
       "birthDate": "1983",
       "gender": "male"
     },
+    "Sam-A Gaiyanghadao": {
+      "wins": 1,
+      "kos": 1,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Thailand",
+      "weightClass": "Featherweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Sam-A_Kaiyanghadaogym_5.jpg",
+      "birthDate": "1983-10-13",
+      "gender": "male"
+    },
     "Sagat Petchyindee": {
       "wins": 12,
       "kos": 8,
@@ -5741,19 +5754,6 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Samson_Kevin.jpg",
       "birthDate": "1972",
-      "gender": "male"
-    },
-    "Sam-A Gaiyanghadao": {
-      "wins": 1,
-      "kos": 1,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "Thailand",
-      "weightClass": "Featherweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Sam-A_Kaiyanghadaogym_5.jpg",
-      "birthDate": "1983-10-13",
       "gender": "male"
     },
     "Srisaket Sor Rungvisai": {
@@ -6076,17 +6076,6 @@
       "birthDate": "1998",
       "gender": "female"
     },
-    "Patricia Alcivar": {
-      "wins": 8,
-      "kos": 3,
-      "losses": 4,
-      "draws": 0,
-      "noContests": 0,
-      "total": 12,
-      "nationality": "{{plainlist|",
-      "birthDate": "1977-12-12",
-      "gender": "female"
-    },
     "Dora and Cora Webber": {
       "wins": 4,
       "kos": 1,
@@ -6120,6 +6109,17 @@
       "nationality": "American",
       "weightClass": "Featherweight",
       "birthDate": "1966-01-25",
+      "gender": "female"
+    },
+    "Patricia Alcivar": {
+      "wins": 8,
+      "kos": 3,
+      "losses": 4,
+      "draws": 0,
+      "noContests": 0,
+      "total": 12,
+      "nationality": "{{plainlist|",
+      "birthDate": "1977-12-12",
       "gender": "female"
     },
     "Ebanie Bridges": {
@@ -6204,18 +6204,6 @@
       "birthDate": "1967",
       "gender": "male"
     },
-    "Myriam Lamare": {
-      "wins": 22,
-      "kos": 10,
-      "losses": 4,
-      "draws": 0,
-      "noContests": 0,
-      "total": 26,
-      "nationality": "French",
-      "weightClass": "Featherweight",
-      "birthDate": "1975",
-      "gender": "male"
-    },
     "Maïva Hamadouche": {
       "wins": 22,
       "kos": 16,
@@ -6226,6 +6214,18 @@
       "nationality": "France",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ma%C3%AFva_Hamadouche.jpg",
       "birthDate": "1989",
+      "gender": "male"
+    },
+    "Myriam Lamare": {
+      "wins": 22,
+      "kos": 10,
+      "losses": 4,
+      "draws": 0,
+      "noContests": 0,
+      "total": 26,
+      "nationality": "French",
+      "weightClass": "Featherweight",
+      "birthDate": "1975",
       "gender": "male"
     },
     "Chris Bacon (boxer)": {
