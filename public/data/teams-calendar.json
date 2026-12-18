@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:46:33.502Z",
+  "generatedAt": "2026-12-18T00:53:43.691Z",
   "windowDays": 90,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 43,
+      "count": 42,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 25,
+      "count": 26,
       "ok": true
     },
     {
@@ -63,7 +63,7 @@
       "name": "CF Montréal",
       "short": "Montreal",
       "label": "Soccer",
-      "count": 3,
+      "count": 4,
       "ok": true
     },
     {
@@ -101,25 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-16-toronto-raptors-san-antonio-spurs",
-      "date": "2026-12-16",
-      "kickoff": "2026-12-17T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "San Antonio Spurs",
-      "homeShort": "Raptors",
-      "awayShort": "Spurs",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-18-toronto-raptors-golden-state-warriors",
       "date": "2026-12-18",
@@ -3407,6 +3388,44 @@
       "homeKeys": [],
       "awayKeys": [
         "senators"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-17-toronto-blue-jays-detroit-tigers",
+      "date": "2027-03-17",
+      "kickoff": "2027-03-17T17:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "Detroit Tigers",
+      "homeShort": "Blue Jays",
+      "awayShort": "DET",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-17-philadelphia-union-cf-montr-al",
+      "date": "2027-03-17",
+      "kickoff": "2027-03-17T23:00Z",
+      "home": "Philadelphia Union",
+      "away": "CF Montréal",
+      "homeShort": "PHI",
+      "awayShort": "Montreal",
+      "competition": "MLS",
+      "venue": null,
+      "teamKeys": [
+        "cf-montreal"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "cf-montreal"
       ],
       "source": "ESPN"
     }
