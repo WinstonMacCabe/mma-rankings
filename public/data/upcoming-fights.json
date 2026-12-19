@@ -374,20 +374,6 @@
       "detectedAt": "2026-12-19T00:43:33.112Z"
     },
     {
-      "boxerName": "Gabriel Bonfim",
-      "sport": "mma",
-      "headline": "Bonfim (also known as UFC Fight Night 297 and UFC Vegas 125) is an upcoming mixed martial arts event produced by the Ultimate Fighting Championship that is scheduled to take place on January 23, 2027,",
-      "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Brady_vs._Bonfim",
-      "source": "Wikipedia (event page: UFC Fight Night: Brady vs. Bonfim)",
-      "publishedAt": "2026-12-19T00:43:04.771Z",
-      "date": "2027-01-23",
-      "granularity": "day",
-      "matchup": "Gabriel Bonfim vs Meta Apex",
-      "opponent": "Meta Apex",
-      "confidence": "high",
-      "detectedAt": "2026-12-19T00:43:04.771Z"
-    },
-    {
       "boxerName": "Umar Nurmagomedov",
       "sport": "mma",
       "headline": "Umar Nurmagomedov vs Farid Basharat on RAF 17 (2027-01-23)",
