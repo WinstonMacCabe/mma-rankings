@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:53:43.691Z",
+  "generatedAt": "2026-12-19T00:46:37.919Z",
   "windowDays": 90,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 42,
+      "count": 43,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 26,
+      "count": 27,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 37,
+      "count": 38,
       "ok": true
     },
     {
@@ -1434,7 +1434,7 @@
     {
       "id": "2027-01-30-mainz-hamburg-sv",
       "date": "2027-01-30",
-      "kickoff": "2027-01-30T20:00Z",
+      "kickoff": "2027-01-30T14:30Z",
       "home": "Mainz",
       "away": "Hamburg SV",
       "homeShort": "M05",
@@ -1605,7 +1605,7 @@
     {
       "id": "2027-02-06-hamburg-sv-rb-leipzig",
       "date": "2027-02-06",
-      "kickoff": "2027-02-06T20:00Z",
+      "kickoff": "2027-02-06T17:30Z",
       "home": "Hamburg SV",
       "away": "RB Leipzig",
       "homeShort": "Hamburg",
@@ -1833,7 +1833,7 @@
     {
       "id": "2027-02-13-fc-cologne-hamburg-sv",
       "date": "2027-02-13",
-      "kickoff": "2027-02-13T20:00Z",
+      "kickoff": "2027-02-13T17:30Z",
       "home": "FC Cologne",
       "away": "Hamburg SV",
       "homeShort": "KOE",
@@ -2078,25 +2078,6 @@
       "source": "MLB"
     },
     {
-      "id": "2027-02-20-hamburg-sv-tsg-hoffenheim",
-      "date": "2027-02-20",
-      "kickoff": "2027-02-20T20:00Z",
-      "home": "Hamburg SV",
-      "away": "TSG Hoffenheim",
-      "homeShort": "Hamburg",
-      "awayShort": "TSG",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [
-        "hamburger-sv"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
       "id": "2027-02-20-as-monaco-le-mans",
       "date": "2027-02-20",
       "kickoff": "2027-02-20T20:00Z",
@@ -2149,6 +2130,25 @@
       ],
       "homeKeys": [
         "man-city"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-21-hamburg-sv-tsg-hoffenheim",
+      "date": "2027-02-21",
+      "kickoff": "2027-02-21T16:30Z",
+      "home": "Hamburg SV",
+      "away": "TSG Hoffenheim",
+      "homeShort": "Hamburg",
+      "awayShort": "TSG",
+      "competition": "Bundesliga",
+      "venue": "Volksparkstadion",
+      "teamKeys": [
+        "hamburger-sv"
+      ],
+      "homeKeys": [
+        "hamburger-sv"
       ],
       "awayKeys": [],
       "source": "ESPN"
@@ -3427,6 +3427,63 @@
       "awayKeys": [
         "cf-montreal"
       ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-18-baltimore-orioles-toronto-blue-jays",
+      "date": "2027-03-18",
+      "kickoff": "2027-03-18T22:05:00Z",
+      "home": "Baltimore Orioles",
+      "away": "Toronto Blue Jays",
+      "homeShort": "BAL",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "Ed Smith Stadium",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-18-indiana-pacers-toronto-raptors",
+      "date": "2027-03-18",
+      "kickoff": "2027-03-18T23:00Z",
+      "home": "Indiana Pacers",
+      "away": "Toronto Raptors",
+      "homeShort": "Pacers",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Gainbridge Fieldhouse",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-18-ottawa-senators-florida-panthers",
+      "date": "2027-03-18",
+      "kickoff": "2027-03-18T23:00Z",
+      "home": "Ottawa Senators",
+      "away": "Florida Panthers",
+      "homeShort": "Senators",
+      "awayShort": "Panthers",
+      "competition": "NHL",
+      "venue": "Canadian Tire Centre",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [
+        "senators"
+      ],
+      "awayKeys": [],
       "source": "ESPN"
     }
   ]

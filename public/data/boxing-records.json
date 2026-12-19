@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T00:49:02.566Z",
+  "lastUpdated": "2026-12-19T00:42:42.762Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -2698,6 +2698,18 @@
       "birthDate": "1988",
       "gender": "male"
     },
+    "Amanda Brundage": {
+      "wins": 2,
+      "kos": 1,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 3,
+      "nationality": "U.S.",
+      "weightClass": "Strawweight",
+      "birthDate": "1991-10-22",
+      "gender": "female"
+    },
     "Nursulton Ruziboev": {
       "wins": 2,
       "kos": 0,
@@ -2711,40 +2723,6 @@
       "birthDate": "1993-11-19",
       "gender": "male"
     },
-    "Amanda Brundage": {
-      "wins": 2,
-      "kos": 1,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "U.S.",
-      "weightClass": "Strawweight",
-      "birthDate": "1991-10-22",
-      "gender": "female"
-    },
-    "Lisa Ellis (martial artist)": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "birthDate": "1982-11-15",
-      "gender": "female"
-    },
-    "Jodie Esquibel": {
-      "wins": 7,
-      "kos": 2,
-      "losses": 7,
-      "draws": 1,
-      "noContests": 0,
-      "total": 15,
-      "nationality": "U.S.",
-      "weightClass": "Strawweight",
-      "birthDate": "1986-05-07",
-      "gender": "female"
-    },
     "Holly Holm": {
       "wins": 34,
       "kos": 9,
@@ -2756,18 +2734,6 @@
       "weightClass": "Light welterweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Holly_Holm_at_UFC_246.jpg",
       "birthDate": "1981",
-      "gender": "female"
-    },
-    "Kathy Long": {
-      "wins": 2,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kathy_Long.jpg",
-      "birthDate": "1964",
       "gender": "female"
     },
     "Felice Herrig": {
@@ -2783,6 +2749,16 @@
       "birthDate": "1984-09-18",
       "gender": "female"
     },
+    "Lisa Ellis (martial artist)": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "birthDate": "1982-11-15",
+      "gender": "female"
+    },
     "Ana Julaton": {
       "wins": 14,
       "kos": 2,
@@ -2794,6 +2770,18 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ana_Julaton_(cropped).jpg",
       "birthDate": "1983-11-28",
+      "gender": "female"
+    },
+    "Jodie Esquibel": {
+      "wins": 7,
+      "kos": 2,
+      "losses": 7,
+      "draws": 1,
+      "noContests": 0,
+      "total": 15,
+      "nationality": "U.S.",
+      "weightClass": "Strawweight",
+      "birthDate": "1986-05-07",
       "gender": "female"
     },
     "Justine Kish": {
@@ -2845,18 +2833,6 @@
       "birthDate": "1999-08-14",
       "gender": "female"
     },
-    "Gina Mazany": {
-      "wins": 1,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "U.S.",
-      "weightClass": "Bantamweight",
-      "birthDate": "1988",
-      "gender": "female"
-    },
     "Martha Salazar": {
       "wins": 13,
       "kos": 3,
@@ -2881,17 +2857,16 @@
       "birthDate": "1981",
       "gender": "female"
     },
-    "Claressa Shields": {
-      "wins": 19,
-      "kos": 3,
-      "losses": 0,
+    "Kathy Long": {
+      "wins": 2,
+      "kos": 0,
+      "losses": 1,
       "draws": 0,
       "noContests": 0,
-      "total": 19,
+      "total": 3,
       "nationality": "U.S.",
-      "weightClass": "Light middleweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Claressa_GWOAT_Shields.jpg",
-      "birthDate": "1995",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kathy_Long.jpg",
+      "birthDate": "1964",
       "gender": "female"
     },
     "Jessica Penne": {
@@ -2919,6 +2894,18 @@
       "birthDate": "1976",
       "gender": "female"
     },
+    "Gina Mazany": {
+      "wins": 1,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "U.S.",
+      "weightClass": "Bantamweight",
+      "birthDate": "1988",
+      "gender": "female"
+    },
     "Erin Toughill": {
       "wins": 7,
       "kos": 0,
@@ -2942,17 +2929,17 @@
       "birthDate": "1988-10-09",
       "gender": "female"
     },
-    "Bec Rawlings": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
+    "Claressa Shields": {
+      "wins": 19,
+      "kos": 3,
+      "losses": 0,
       "draws": 0,
       "noContests": 0,
-      "total": 1,
-      "nationality": "Australia",
-      "weightClass": "Strawweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Meet_Bareknuckle_Fighter_Bec_Rawlings_on_OnlyFans_Fighter_MMA_-_YouTube_-_0_35_(cropped).jpg",
-      "birthDate": "2012",
+      "total": 19,
+      "nationality": "U.S.",
+      "weightClass": "Light middleweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Claressa_GWOAT_Shields.jpg",
+      "birthDate": "1995",
       "gender": "female"
     },
     "Arlene Blencowe": {
@@ -3053,6 +3040,19 @@
       "birthDate": "1985",
       "gender": "female"
     },
+    "Bec Rawlings": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Australia",
+      "weightClass": "Strawweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Meet_Bareknuckle_Fighter_Bec_Rawlings_on_OnlyFans_Fighter_MMA_-_YouTube_-_0_35_(cropped).jpg",
+      "birthDate": "2012",
+      "gender": "female"
+    },
     "Jennifer Maia": {
       "wins": 3,
       "kos": 1,
@@ -3076,18 +3076,6 @@
       "nationality": "England",
       "weightClass": "Bantamweight",
       "birthDate": "1967",
-      "gender": "female"
-    },
-    "Jessica Rakoczy": {
-      "wins": 33,
-      "kos": 12,
-      "losses": 3,
-      "draws": 0,
-      "noContests": 1,
-      "total": 37,
-      "nationality": "Canada",
-      "weightClass": "Lightweight",
-      "birthDate": "1977",
       "gender": "female"
     },
     "Duda Yankovich": {
@@ -3128,6 +3116,18 @@
       "birthDate": "1990",
       "gender": "female"
     },
+    "Jessica Rakoczy": {
+      "wins": 33,
+      "kos": 12,
+      "losses": 3,
+      "draws": 0,
+      "noContests": 1,
+      "total": 37,
+      "nationality": "Canada",
+      "weightClass": "Lightweight",
+      "birthDate": "1977",
+      "gender": "female"
+    },
     "Jujeath Nagaowa": {
       "wins": 13,
       "kos": 8,
@@ -3164,18 +3164,6 @@
       "birthDate": "1967",
       "gender": "female"
     },
-    "Emiko Raika": {
-      "wins": 25,
-      "kos": 10,
-      "losses": 8,
-      "draws": 1,
-      "noContests": 0,
-      "total": 34,
-      "nationality": "Japanese",
-      "weightClass": "Lightweight",
-      "birthDate": "1975",
-      "gender": "female"
-    },
     "Rena Kubota": {
       "wins": 35,
       "kos": 11,
@@ -3198,6 +3186,18 @@
       "nationality": "Japan",
       "weightClass": "Bantamweight",
       "birthDate": "1980",
+      "gender": "female"
+    },
+    "Emiko Raika": {
+      "wins": 25,
+      "kos": 10,
+      "losses": 8,
+      "draws": 1,
+      "noContests": 0,
+      "total": 34,
+      "nationality": "Japanese",
+      "weightClass": "Lightweight",
+      "birthDate": "1975",
       "gender": "female"
     },
     "Sexy Star": {
@@ -3260,6 +3260,30 @@
       "birthDate": "1988",
       "gender": "female"
     },
+    "Mariya Agapova": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 1,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Kazakhstan",
+      "weightClass": "Flyweight",
+      "birthDate": "1997",
+      "gender": "female"
+    },
+    "Julia Berezikova": {
+      "wins": 2,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Russian",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Julia_Berezikova.jpg",
+      "birthDate": "1983",
+      "gender": "female"
+    },
     "Gentiane Lupi": {
       "wins": 7,
       "kos": 4,
@@ -3284,16 +3308,16 @@
       "birthDate": "1989-09-05",
       "gender": "female"
     },
-    "Mariya Agapova": {
-      "wins": 0,
+    "Loma Lookboonmee": {
+      "wins": 6,
       "kos": 0,
       "losses": 1,
-      "draws": 1,
+      "draws": 0,
       "noContests": 0,
-      "total": 2,
-      "nationality": "Kazakhstan",
-      "weightClass": "Flyweight",
-      "birthDate": "1997",
+      "total": 7,
+      "nationality": "Thailand",
+      "weightClass": "Strawweight",
+      "birthDate": "1996-01-18",
       "gender": "female"
     },
     "Laura Grzyb": {
@@ -3306,30 +3330,6 @@
       "nationality": "Poland",
       "weightClass": "Flyweight",
       "birthDate": "1995-04-29",
-      "gender": "female"
-    },
-    "Julia Berezikova": {
-      "wins": 2,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Russian",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Julia_Berezikova.jpg",
-      "birthDate": "1983",
-      "gender": "female"
-    },
-    "Loma Lookboonmee": {
-      "wins": 6,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 7,
-      "nationality": "Thailand",
-      "weightClass": "Strawweight",
-      "birthDate": "1996-01-18",
       "gender": "female"
     },
     "Jasmine Parr": {
@@ -4704,7 +4704,7 @@
       "nationality": "United States",
       "weightClass": "Bantamweight",
       "birthDate": "1979",
-      "gender": "male"
+      "gender": "female"
     },
     "Lucia Rijker": {
       "wins": 17,
@@ -5954,7 +5954,7 @@
       "total": 51,
       "nationality": "Brazil",
       "birthDate": "1995",
-      "gender": "male"
+      "gender": "female"
     },
     "Yuttapong Tongdee": {
       "wins": 15,
