@@ -51,7 +51,7 @@ const MMA_MIN_SCORE = 6.7
 const MIN_SCORE: Partial<Record<SportKey, number>> = {
   kickboxing: 8.5,
   muayThai: 3,
-  freestyleWrestling: 2.81,
+  freestyleWrestling: 2.6,
   brazilianJiuJitsu: 1.26,
   ncaaWrestling: 1.14,
   bareKnuckle: 0.48,
