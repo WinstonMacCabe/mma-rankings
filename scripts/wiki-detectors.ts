@@ -160,6 +160,7 @@ async function fetchPageWikitext(title: string): Promise<string | null> {
     rvprop: 'content',
     rvslots: 'main',
     format: 'json',
+    redirects: '1',
     origin: '*',
     titles: key,
   })
@@ -554,7 +555,7 @@ function opponentLinkedAfterFighter(wikitext: string, fighter: WikiRosterFighter
   return null
 }
 
-function eventPageOpponent(wikitext: string, fighter: WikiRosterFighter): string | null {
+export function eventPageOpponent(wikitext: string, fighter: WikiRosterFighter): string | null {
   const clean = fighter.clean.toLowerCase()
   const surname = clean.split(/\s+/).pop() ?? clean
   // Wikipedia's MMA event-card templates keep both competitors in one bout
@@ -565,6 +566,30 @@ function eventPageOpponent(wikitext: string, fighter: WikiRosterFighter): string
   while ((bout = boutRe.exec(wikitext)) !== null) {
     const block = bout[1]!
     if (!block.toLowerCase().includes(clean) && !block.toLowerCase().includes(surname)) continue
+    // Some cards put the tracked fighter on the RIGHT of "vs." and leave the
+    // opponent as plain text instead of a wikilink (e.g. PFL Lyon 2026). Read
+    // the cell immediately across the vs marker before falling back to links.
+    const fields = block
+      .split(/\n/)
+      .map(line => line.trim())
+      .filter(line => /^\|/.test(line))
+    const vsIdx = fields.findIndex(line => /^\|\s*(?:vs\.?|versus)\s*$/i.test(line))
+    if (vsIdx >= 0) {
+      const fighterIdx = fields.findIndex(line => {
+        const plain = stripWikiMarkup(line).toLowerCase()
+        return plain.includes(clean) || plain.includes(surname)
+      })
+      if (fighterIdx >= 0 && fighterIdx !== vsIdx) {
+        const step = fighterIdx > vsIdx ? -1 : 1
+        for (let i = vsIdx + step; i >= 0 && i < fields.length; i += step) {
+          const value = stripWikiMarkup(fields[i]!.replace(/^\|\s*/, '')).trim()
+          if (!value || CELL_ATTRIBUTE_RE.test(value)) continue
+          if (/^(?:win|loss|draw|no contest|nc|def\.?|defeated|knockout|submission|decision)\b/i.test(value)) continue
+          if (looksLikeOpponent(value, fighter.clean)) return value
+          break
+        }
+      }
+    }
     const escaped = fighter.clean.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '[ _-]+')
     const cardMatch = new RegExp(`\\[\\[${escaped}(?:\\|[^\\]]+)?\\]\\][\\s\\S]{0,100}?\\|\\s*vs\\.?\\s*\\|[\\s\\S]{0,100}?\\[\\[([^\\]|]+)`, 'i').exec(block)
     if (cardMatch && looksLikeOpponent(cardMatch[1]!.trim(), fighter.clean)) return cardMatch[1]!.trim()
