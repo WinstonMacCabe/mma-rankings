@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:46:37.919Z",
+  "generatedAt": "2026-12-20T00:46:20.132Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 27,
+      "count": 28,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 38,
+      "count": 37,
       "ok": true
     },
     {
@@ -101,44 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-18-toronto-raptors-golden-state-warriors",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-19T00:00Z",
-      "home": "Toronto Raptors",
-      "away": "Golden State Warriors",
-      "homeShort": "Raptors",
-      "awayShort": "Warriors",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-18-ottawa-senators-chicago-blackhawks",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-18T18:00Z",
-      "home": "Ottawa Senators",
-      "away": "Chicago Blackhawks",
-      "homeShort": "Senators",
-      "awayShort": "Blackhawks",
-      "competition": "NHL",
-      "venue": "PSD Bank Dome",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-19-sv-elversberg-hamburg-sv",
       "date": "2026-12-19",
@@ -3482,6 +3444,44 @@
       ],
       "homeKeys": [
         "senators"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-19-toronto-blue-jays-atlanta-braves",
+      "date": "2027-03-19",
+      "kickoff": "2027-03-19T17:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "Atlanta Braves",
+      "homeShort": "Blue Jays",
+      "awayShort": "ATL",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-19-toronto-raptors-sacramento-kings",
+      "date": "2027-03-19",
+      "kickoff": "2027-03-19T23:30Z",
+      "home": "Toronto Raptors",
+      "away": "Sacramento Kings",
+      "homeShort": "Raptors",
+      "awayShort": "Kings",
+      "competition": "NBA",
+      "venue": "Scotiabank Arena",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [
+        "raptors"
       ],
       "awayKeys": [],
       "source": "ESPN"

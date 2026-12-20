@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T00:42:42.762Z",
+  "lastUpdated": "2026-12-20T00:42:24.369Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -54,10 +54,10 @@
     "Charles Bennett (fighter)": {
       "wins": 0,
       "kos": 0,
-      "losses": 3,
+      "losses": 4,
       "draws": 0,
       "noContests": 0,
-      "total": 3,
+      "total": 4,
       "nationality": "United States",
       "weightClass": "Featherweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Krazy_Horse_Bennett.jpg",
@@ -1023,6 +1023,19 @@
       "birthDate": "1974",
       "gender": "male"
     },
+    "Matt Riddle": {
+      "wins": 1,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "U.S.",
+      "weightClass": "Middleweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Riddle3_(cropped).jpg",
+      "birthDate": "1986",
+      "gender": "male"
+    },
     "Dan Quinn (fighter)": {
       "wins": 0,
       "kos": 0,
@@ -1430,11 +1443,11 @@
     },
     "Andrei Arlovski": {
       "wins": 1,
-      "kos": 1,
-      "losses": 0,
+      "kos": 0,
+      "losses": 1,
       "draws": 0,
       "noContests": 0,
-      "total": 1,
+      "total": 2,
       "nationality": "BelarusianAmerican",
       "weightClass": "Heavyweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Andrei_Arlovski_2018.jpg",
@@ -2444,6 +2457,7 @@
       "total": 1,
       "nationality": "Poland",
       "weightClass": "Middleweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Piotr_Kuberski.png",
       "birthDate": "1988-10-24",
       "gender": "male"
     },
@@ -4286,12 +4300,12 @@
       "gender": "male"
     },
     "Piotr Stępień (boxer)": {
-      "wins": 8,
-      "kos": 6,
+      "wins": 9,
+      "kos": 8,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
-      "total": 8,
+      "total": 9,
       "nationality": "Polish",
       "birthDate": "2001-03-06",
       "gender": "male"
