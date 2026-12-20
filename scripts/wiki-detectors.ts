@@ -372,6 +372,17 @@ function extractWikiDate(text: string, ref: Date, pastDays = 0): DateCandidate |
 // extractWikiDate is anchored (it expects a bare date). Callers scan sentences/rows,
 // so first pull a date-like token out, then pass it through extractWikiDate.
 function findDateToken(text: string, ref = new Date(), pastDays = 0): string | null {
+  // {{dts|YYYY|Month|DD}} is common in record tables; stripWikiMarkup removes
+  // templates, so detect it from the raw text before stripping.
+  const dts = /\{\{\s*dts\s*\|\s*(\d{4})\s*\|\s*([A-Za-z]{3,9}|\d{1,2})\s*(?:\|\s*(\d{1,2})\s*)?\}\}/i.exec(text)
+  if (dts) {
+    const y = dts[1]!
+    const monRaw = dts[2]!
+    const day = dts[3]
+    const monName = /^\d+$/.test(monRaw) ? ['January','February','March','April','May','June','July','August','September','October','November','December'][parseInt(monRaw, 10) - 1] ?? monRaw : monRaw
+    const token = day ? `${monName} ${parseInt(day, 10)}, ${y}` : `${monName} ${y}`
+    if (extractWikiDate(token, ref, pastDays)) return token
+  }
   const plain = stripWikiMarkup(text).replace(/\s+/g, ' ')
   for (const re of [
     /\b(20\d{2})-(\d{1,2})-(\d{1,2})\b/,
@@ -792,7 +803,7 @@ export function scheduledInRecordTable(
       if (!rowText || /\b(legend|record start)\b/i.test(rowText)) continue
 
       // Slack first line: "2026-10-03 || ..." or "| 2026-10-03 || ...".
-      const dateTok = findDateToken(rowText, ref, pastDays)
+      const dateTok = findDateToken(row, ref, pastDays)
       if (!dateTok) continue
       const dateCand = extractWikiDate(dateTok, ref, pastDays)
       if (!dateCand || dateCand.granularity !== 'day') continue
@@ -834,22 +845,36 @@ export function scheduledInRecordTable(
       // dropped so they cannot be read as an opponent. Blanks are deliberately
       // KEPT -- a blank result cell is precisely the signal that the row is a
       // booking rather than a fight already had.
+      const rawCells = row.split(/\|{1,2}/)
       const cells = row
-        .replace(/\{\{[^{}]*?\}\}/g, ' ')
         .replace(/\[\[[^\]]*\|([^\]]*)\]\]/g, '$1')
         .replace(/\[\[([^\]]*)\]\]/g, '$1')
+        .replace(/\{\{\s*dts\s*\|\s*(\d{4})\s*\|\s*([A-Za-z]{3,9}|\d{1,2})\s*(?:\|\s*(\d{1,2})\s*)?\}\}/gi, (_all, y: string, monRaw: string, d?: string) => {
+          const monNum = /^\d+$/.test(monRaw)
+            ? parseInt(monRaw, 10)
+            : (monthIndex(monRaw) ?? 0) + 1
+          return `${y}-${String(monNum).padStart(2, '0')}-${String(parseInt(d ?? '1', 10)).padStart(2, '0')}`
+        })
+        .replace(/\{\{[^{}]*?\}\}/g, ' ')
         .split(/\|{1,2}/)
         .map(c => stripWikiMarkup(c).trim())
         .filter(c => !CELL_ATTRIBUTE_RE.test(c))
-      const rawCells = row.split(/\|{1,2}/)
       const dateCellIdx = cells.findIndex(c => /\b\d{4}-\d{1,2}-\d{1,2}\b/.test(c))
       let opponent: string | null = null
       let positionKnown = false
-      if (dateCellIdx !== -1 && dateCellIdx + 2 < cells.length) {
-        const resultCell = cells[dateCellIdx + 1]
-        if (resultCell === '' || /^(win|loss|draw|no contest|nc|drawn|won|lost)$/i.test(resultCell)) {
+      if (dateCellIdx !== -1) {
+        // Most record tables put the date first: date | result | opponent.
+        // MMArecordbox layouts put it late: result | record | opponent | method
+        // | event | date | round | time | venue. In the latter case the cell
+        // three before the date is the opponent; the result is four before it.
+        const candidateIdx = dateCellIdx + 2 < cells.length && /^(win|loss|draw|no contest|nc|drawn|won|lost)$/i.test(cells[dateCellIdx + 1] ?? '')
+          ? dateCellIdx + 2
+          : Array.from({ length: 5 }, (_, k) => dateCellIdx - 5 + k).some(idx => idx >= 0 && /^(win|loss|draw|no contest|nc|drawn|won|lost)$/i.test(cells[idx] ?? ''))
+            ? dateCellIdx - 3
+            : -1
+        if (candidateIdx >= 0) {
           positionKnown = true
-          const cand = cleanName(cells[dateCellIdx + 2])
+          const cand = cleanName(cells[candidateIdx] ?? '')
           // Trust the position. NON_PERSON_OPPONENT stays as a cheap guard
           // against a table that puts an event or promotion in this slot; the
           // city list is not consulted, because we are no longer guessing.
