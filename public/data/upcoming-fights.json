@@ -752,20 +752,6 @@
       "opponent": "Justin Gaethje",
       "confidence": "high",
       "detectedAt": "2026-12-21T00:45:22.436Z"
-    },
-    {
-      "boxerName": "Joshua Van",
-      "sport": "mma",
-      "headline": "Joshua Van vs Dana White's Contender Series on 2027 in UFC (2027-03-28)",
-      "url": "https://en.wikipedia.org/wiki/2027_in_UFC",
-      "source": "Wikipedia (event page: 2027 in UFC)",
-      "publishedAt": "2026-12-21T00:45:17.809Z",
-      "date": "2027-03-28",
-      "granularity": "day",
-      "matchup": "Joshua Van vs Dana White's Contender Series",
-      "opponent": "Dana White's Contender Series",
-      "confidence": "high",
-      "detectedAt": "2026-12-21T00:45:17.809Z"
     }
   ]
 }
