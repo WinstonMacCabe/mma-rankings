@@ -518,7 +518,7 @@ function normalizeForCompare(s: string): string {
   return s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
 }
 
-const NON_PERSON_OPPONENT = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|\bcenter\b|tournament|prelim|main event|promotion|real american freestyle|\braf\b|world|cup|record|event|university|college|school|team)/i
+const NON_PERSON_OPPONENT = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|\bcenter\b|tournament|prelim|main event|promotion|real american freestyle|\braf\b|world|cup|record|event|university|college|school|team|contender series|road to ufc|ultimate fighter|season\b)/i
 
 // A cell that is only a presentation attribute ("align=left", "style=\"...\""),
 // not a value. Record tables carry these mid-row as `|| || align=left | Name`,
@@ -993,7 +993,12 @@ const SKIP_EVENT_TITLES = new Set(['ufc apex', 'sydney superdome'])
 
 /** Series/venue pages to reject, compared on a normalised form of the title. */
 function isSkippedEventPage(title: string): boolean {
-  return SKIP_EVENT_TITLES.has(stripWikiMarkup(title).replace(/_/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase())
+  const normalized = stripWikiMarkup(title).replace(/_/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase()
+  if (SKIP_EVENT_TITLES.has(normalized)) return true
+  // Year/season overview pages (e.g. "2027 in UFC") list many events/fighters
+  // and are not a single bout source.
+  if (/^\d{4} in\b/.test(normalized)) return true
+  return false
 }
 
 /**
