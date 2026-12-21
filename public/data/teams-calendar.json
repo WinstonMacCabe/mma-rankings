@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:46:20.132Z",
+  "generatedAt": "2026-12-21T00:48:24.283Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 28,
+      "count": 29,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 37,
+      "count": 38,
       "ok": true
     },
     {
@@ -71,7 +71,7 @@
       "name": "AS Monaco",
       "short": "Monaco",
       "label": "Soccer",
-      "count": 10,
+      "count": 11,
       "ok": true
     },
     {
@@ -101,44 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-19-sv-elversberg-hamburg-sv",
-      "date": "2026-12-19",
-      "kickoff": "2026-12-19T14:30Z",
-      "home": "SV Elversberg",
-      "away": "Hamburg SV",
-      "homeShort": "ELV",
-      "awayShort": "Hamburg",
-      "competition": "Bundesliga",
-      "venue": "URSAPHARM-Arena an der Kaiserlinde",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "hamburger-sv"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-19-manchester-city-hull-city",
-      "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00Z",
-      "home": "Manchester City",
-      "away": "Hull City",
-      "homeShort": "Man City",
-      "awayShort": "HUL",
-      "competition": "Premier League",
-      "venue": "Etihad Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [
-        "man-city"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-20-rayo-vallecano-m-laga",
       "date": "2026-12-20",
@@ -178,22 +140,22 @@
       "source": "ESPN"
     },
     {
-      "id": "2026-12-20-ottawa-senators-chicago-blackhawks",
+      "id": "2026-12-20-chicago-blackhawks-ottawa-senators",
       "date": "2026-12-20",
       "kickoff": "2026-12-20T13:00Z",
-      "home": "Ottawa Senators",
-      "away": "Chicago Blackhawks",
-      "homeShort": "Senators",
-      "awayShort": "Blackhawks",
+      "home": "Chicago Blackhawks",
+      "away": "Ottawa Senators",
+      "homeShort": "Blackhawks",
+      "awayShort": "Senators",
       "competition": "NHL",
       "venue": "PSD Bank Dome",
       "teamKeys": [
         "senators"
       ],
-      "homeKeys": [
+      "homeKeys": [],
+      "awayKeys": [
         "senators"
       ],
-      "awayKeys": [],
       "source": "ESPN"
     },
     {
@@ -3482,6 +3444,101 @@
       ],
       "homeKeys": [
         "raptors"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-20-hamburg-sv-werder-bremen",
+      "date": "2027-03-20",
+      "kickoff": "2027-03-20T18:00Z",
+      "home": "Hamburg SV",
+      "away": "Werder Bremen",
+      "homeShort": "Hamburg",
+      "awayShort": "SVW",
+      "competition": "Bundesliga",
+      "venue": "Volksparkstadion",
+      "teamKeys": [
+        "hamburger-sv"
+      ],
+      "homeKeys": [
+        "hamburger-sv"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-20-as-monaco-le-havre-ac",
+      "date": "2027-03-20",
+      "kickoff": "2027-03-20T18:00Z",
+      "home": "AS Monaco",
+      "away": "Le Havre AC",
+      "homeShort": "Monaco",
+      "awayShort": "HAC",
+      "competition": "Ligue 1",
+      "venue": "Stade Louis II",
+      "teamKeys": [
+        "as-monaco"
+      ],
+      "homeKeys": [
+        "as-monaco"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-20-tampa-bay-rays-toronto-blue-jays",
+      "date": "2027-03-20",
+      "kickoff": "2027-03-20T17:05:00Z",
+      "home": "Tampa Bay Rays",
+      "away": "Toronto Blue Jays",
+      "homeShort": "TB",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "Tropicana Field",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-20-ottawa-senators-tampa-bay-lightning",
+      "date": "2027-03-20",
+      "kickoff": "2027-03-20T23:00Z",
+      "home": "Ottawa Senators",
+      "away": "Tampa Bay Lightning",
+      "homeShort": "Senators",
+      "awayShort": "Lightning",
+      "competition": "NHL",
+      "venue": "Canadian Tire Centre",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [
+        "senators"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-20-manchester-city-manchester-united",
+      "date": "2027-03-20",
+      "kickoff": "2027-03-20T15:00Z",
+      "home": "Manchester City",
+      "away": "Manchester United",
+      "homeShort": "Man City",
+      "awayShort": "MAN",
+      "competition": "Premier League",
+      "venue": "Etihad Stadium",
+      "teamKeys": [
+        "man-city"
+      ],
+      "homeKeys": [
+        "man-city"
       ],
       "awayKeys": [],
       "source": "ESPN"
