@@ -993,11 +993,13 @@ const SKIP_EVENT_TITLES = new Set(['ufc apex', 'sydney superdome'])
 
 /** Series/venue pages to reject, compared on a normalised form of the title. */
 function isSkippedEventPage(title: string): boolean {
-  const normalized = stripWikiMarkup(title).replace(/_/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase()
+  const raw = stripWikiMarkup(title).replace(/_/g, ' ').replace(/\s+/g, ' ').trim()
+  const normalized = raw.toLowerCase()
   if (SKIP_EVENT_TITLES.has(normalized)) return true
   // Year/season overview pages (e.g. "2027 in UFC") list many events/fighters
-  // and are not a single bout source.
-  if (/^\d{4} in\b/.test(normalized)) return true
+  // and are not a single bout source. Allow anchored sections (e.g.
+  // "2026 in K-1#...Final") which point at a specific card within the page.
+  if (/^\d{4} in\b/.test(normalized) && !raw.includes('#')) return true
   return false
 }
 
