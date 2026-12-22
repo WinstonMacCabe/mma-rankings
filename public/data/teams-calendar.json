@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:48:24.283Z",
+  "generatedAt": "2026-12-22T00:46:32.135Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 29,
+      "count": 30,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 38,
+      "count": 37,
       "ok": true
     },
     {
@@ -63,7 +63,7 @@
       "name": "CF Montréal",
       "short": "Montreal",
       "label": "Soccer",
-      "count": 4,
+      "count": 5,
       "ok": true
     },
     {
@@ -101,82 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-20-rayo-vallecano-m-laga",
-      "date": "2026-12-20",
-      "kickoff": "2026-12-20T13:00Z",
-      "home": "Rayo Vallecano",
-      "away": "Málaga",
-      "homeShort": "RAY",
-      "awayShort": "Malaga",
-      "competition": "La Liga",
-      "venue": "Estadio de Vallecas",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "malaga"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-20-toronto-raptors-houston-rockets",
-      "date": "2026-12-20",
-      "kickoff": "2026-12-20T20:30Z",
-      "home": "Toronto Raptors",
-      "away": "Houston Rockets",
-      "homeShort": "Raptors",
-      "awayShort": "Rockets",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-20-chicago-blackhawks-ottawa-senators",
-      "date": "2026-12-20",
-      "kickoff": "2026-12-20T13:00Z",
-      "home": "Chicago Blackhawks",
-      "away": "Ottawa Senators",
-      "homeShort": "Blackhawks",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "PSD Bank Dome",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-20-torino-cagliari",
-      "date": "2026-12-20",
-      "kickoff": "2026-12-20T14:00Z",
-      "home": "Torino",
-      "away": "Cagliari",
-      "homeShort": "TOR",
-      "awayShort": "Cagliari",
-      "competition": "Serie A",
-      "venue": "Stadio Olimpico Grande Torino",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cagliari"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-21-kansas-city-chiefs-new-england-patriots",
       "date": "2026-12-21",
@@ -3541,6 +3465,101 @@
         "man-city"
       ],
       "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-21-villarreal-m-laga",
+      "date": "2027-03-21",
+      "kickoff": "2027-03-21T18:00Z",
+      "home": "Villarreal",
+      "away": "Málaga",
+      "homeShort": "VIL",
+      "awayShort": "Malaga",
+      "competition": "La Liga",
+      "venue": "Estadio de la Cerámica",
+      "teamKeys": [
+        "malaga"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "malaga"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-21-toronto-blue-jays-philadelphia-phillies",
+      "date": "2027-03-21",
+      "kickoff": "2027-03-21T17:07:00Z",
+      "home": "Toronto Blue Jays",
+      "away": "Philadelphia Phillies",
+      "homeShort": "Blue Jays",
+      "awayShort": "PHI",
+      "competition": "MLB",
+      "venue": "TD Ballpark",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [
+        "blue-jays"
+      ],
+      "awayKeys": [],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-21-new-england-revolution-cf-montr-al",
+      "date": "2027-03-21",
+      "kickoff": "2027-03-21T20:00Z",
+      "home": "New England Revolution",
+      "away": "CF Montréal",
+      "homeShort": "NE",
+      "awayShort": "Montreal",
+      "competition": "MLS",
+      "venue": null,
+      "teamKeys": [
+        "cf-montreal"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "cf-montreal"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-21-utah-jazz-toronto-raptors",
+      "date": "2027-03-21",
+      "kickoff": "2027-03-21T21:00Z",
+      "home": "Utah Jazz",
+      "away": "Toronto Raptors",
+      "homeShort": "Jazz",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Delta Center",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-21-sassuolo-cagliari",
+      "date": "2027-03-21",
+      "kickoff": "2027-03-21T18:00Z",
+      "home": "Sassuolo",
+      "away": "Cagliari",
+      "homeShort": "SAS",
+      "awayShort": "Cagliari",
+      "competition": "Serie A",
+      "venue": "Mapei Stadium",
+      "teamKeys": [
+        "cagliari"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "cagliari"
+      ],
       "source": "ESPN"
     }
   ]

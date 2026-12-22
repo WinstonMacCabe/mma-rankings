@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T00:44:25.666Z",
+  "lastUpdated": "2026-12-22T00:42:50.300Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -5261,18 +5261,6 @@
       "birthDate": "1989",
       "gender": "male"
     },
-    "Jongsanan Fairtex": {
-      "wins": 3,
-      "kos": 1,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 4,
-      "nationality": "Thailand",
-      "weightClass": "Super featherweight",
-      "birthDate": "1974",
-      "gender": "male"
-    },
     "Dokmaipa Por.Pongsawang": {
       "wins": 1,
       "kos": 0,
@@ -5405,6 +5393,18 @@
       "birthDate": "1972",
       "gender": "male"
     },
+    "Jongsanan Fairtex": {
+      "wins": 3,
+      "kos": 1,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 4,
+      "nationality": "Thailand",
+      "weightClass": "Super featherweight",
+      "birthDate": "1974",
+      "gender": "male"
+    },
     "Khunsueklek Boomdeksian": {
       "wins": 0,
       "kos": 0,
@@ -5438,17 +5438,6 @@
       "total": 80,
       "nationality": "Thailand",
       "birthDate": "1978",
-      "gender": "male"
-    },
-    "Paipharob Kokietgym": {
-      "wins": 38,
-      "kos": 24,
-      "losses": 9,
-      "draws": 0,
-      "noContests": 0,
-      "total": 47,
-      "nationality": "Thailand",
-      "birthDate": "1983-05-05",
       "gender": "male"
     },
     "Oley Kiatoneway": {
@@ -5524,16 +5513,15 @@
       "birthDate": "1984",
       "gender": "male"
     },
-    "Pichit Sitbangprachan": {
-      "wins": 24,
-      "kos": 18,
-      "losses": 0,
+    "Paipharob Kokietgym": {
+      "wins": 38,
+      "kos": 24,
+      "losses": 9,
       "draws": 0,
       "noContests": 0,
-      "total": 24,
-      "nationality": "Thai",
-      "weightClass": "Flyweight",
-      "birthDate": "1966",
+      "total": 47,
+      "nationality": "Thailand",
+      "birthDate": "1983-05-05",
       "gender": "male"
     },
     "Petchmorakot Petchyindee Academy": {
@@ -5621,6 +5609,18 @@
       "birthDate": "1950",
       "gender": "male"
     },
+    "Pichit Sitbangprachan": {
+      "wins": 24,
+      "kos": 18,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 24,
+      "nationality": "Thai",
+      "weightClass": "Flyweight",
+      "birthDate": "1966",
+      "gender": "male"
+    },
     "Saenchai": {
       "wins": 5,
       "kos": 2,
@@ -5632,19 +5632,6 @@
       "weightClass": "Super featherweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/SaenchaiSorKingstar.jpg",
       "birthDate": "1980",
-      "gender": "male"
-    },
-    "Saiyok Pumpanmuang": {
-      "wins": 2,
-      "kos": 2,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Thailand",
-      "weightClass": "Middleweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Saiyok-_Thai_Fight_Dec_2022.jpg",
-      "birthDate": "1983",
       "gender": "male"
     },
     "Sagat Petchyindee": {
@@ -5767,6 +5754,19 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Samson_Kevin.jpg",
       "birthDate": "1972",
+      "gender": "male"
+    },
+    "Saiyok Pumpanmuang": {
+      "wins": 2,
+      "kos": 2,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Thailand",
+      "weightClass": "Middleweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Saiyok-_Thai_Fight_Dec_2022.jpg",
+      "birthDate": "1983",
       "gender": "male"
     },
     "Sam-A Gaiyanghadao": {
@@ -5971,17 +5971,6 @@
       "birthDate": "2001",
       "gender": "female"
     },
-    "Bárbara Aguiar": {
-      "wins": 40,
-      "kos": 9,
-      "losses": 9,
-      "draws": 2,
-      "noContests": 0,
-      "total": 51,
-      "nationality": "Brazil",
-      "birthDate": "1995",
-      "gender": "female"
-    },
     "Yuttapong Tongdee": {
       "wins": 15,
       "kos": 9,
@@ -6018,6 +6007,17 @@
       "weightClass": "Flyweight",
       "birthDate": "1962",
       "gender": "male"
+    },
+    "Bárbara Aguiar": {
+      "wins": 40,
+      "kos": 9,
+      "losses": 9,
+      "draws": 2,
+      "noContests": 0,
+      "total": 51,
+      "nationality": "Brazil",
+      "birthDate": "1995",
+      "gender": "female"
     },
     "Plinio Cruz": {
       "wins": 1,
@@ -6301,6 +6301,18 @@
       "birthDate": "1917-09-06",
       "gender": "male"
     },
+    "Paulie Malignaggi": {
+      "wins": 36,
+      "kos": 5,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 44,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
+      "birthDate": "1980-11-23",
+      "gender": "male"
+    },
     "Yuriorkis Gamboa": {
       "wins": 30,
       "kos": 15,
@@ -6313,6 +6325,18 @@
       "birthDate": "1981",
       "gender": "male"
     },
+    "Jack McAuliffe (boxer)": {
+      "wins": 28,
+      "kos": 19,
+      "losses": 0,
+      "draws": 10,
+      "noContests": 0,
+      "total": 38,
+      "nationality": "Irish",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
+      "birthDate": "1866",
+      "gender": "male"
+    },
     "Professor Mike Donovan": {
       "wins": 25,
       "kos": 2,
@@ -6323,6 +6347,18 @@
       "nationality": "U.S.",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Professor_Mike_Donovan.jpg",
       "birthDate": "1847-09-27",
+      "gender": "male"
+    },
+    "Jamel Herring": {
+      "wins": 24,
+      "kos": 7,
+      "losses": 5,
+      "draws": 0,
+      "noContests": 0,
+      "total": 29,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jamel_Herring_MCRD_visit_(7)_(cropped).jpg",
+      "birthDate": "1985",
       "gender": "male"
     },
     "Lee Selby": {
@@ -6361,6 +6397,17 @@
       "birthDate": "1992-11-23",
       "gender": "male"
     },
+    "Nico Hernandez": {
+      "wins": 12,
+      "kos": 5,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 12,
+      "nationality": "American",
+      "birthDate": "1996-01-04",
+      "gender": "male"
+    },
     "Emil Novruzov": {
       "wins": 3,
       "kos": 0,
@@ -6371,6 +6418,18 @@
       "nationality": "Azerbaijani Russian",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Emil_Novruzov.jpg",
       "birthDate": "1995",
+      "gender": "male"
+    },
+    "Britain Hart": {
+      "wins": 4,
+      "kos": 3,
+      "losses": 4,
+      "draws": 3,
+      "noContests": 0,
+      "total": 11,
+      "nationality": "Utah",
+      "weightClass": "Featherweight",
+      "birthDate": "1990",
       "gender": "male"
     },
     "Ashley Brace": {
@@ -6396,30 +6455,6 @@
       "birthDate": "1858",
       "gender": "male"
     },
-    "Paulie Malignaggi": {
-      "wins": 36,
-      "kos": 5,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 44,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
-      "birthDate": "1980-11-23",
-      "gender": "male"
-    },
-    "Jack McAuliffe (boxer)": {
-      "wins": 28,
-      "kos": 19,
-      "losses": 0,
-      "draws": 10,
-      "noContests": 0,
-      "total": 38,
-      "nationality": "Irish",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
-      "birthDate": "1866",
-      "gender": "male"
-    },
     "Dat Nguyen (boxer)": {
       "wins": 20,
       "kos": 0,
@@ -6431,39 +6466,15 @@
       "birthDate": "1982-10-10",
       "gender": "male"
     },
-    "Jamel Herring": {
-      "wins": 24,
-      "kos": 7,
-      "losses": 5,
-      "draws": 0,
-      "noContests": 0,
-      "total": 29,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jamel_Herring_MCRD_visit_(7)_(cropped).jpg",
-      "birthDate": "1985",
-      "gender": "male"
-    },
-    "Nico Hernandez": {
-      "wins": 12,
-      "kos": 5,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 12,
-      "nationality": "American",
-      "birthDate": "1996-01-04",
-      "gender": "male"
-    },
-    "Britain Hart": {
-      "wins": 4,
-      "kos": 3,
+    "Matty Askin": {
+      "wins": 23,
+      "kos": 12,
       "losses": 4,
-      "draws": 3,
+      "draws": 1,
       "noContests": 0,
-      "total": 11,
-      "nationality": "Utah",
-      "weightClass": "Featherweight",
-      "birthDate": "1990",
+      "total": 28,
+      "nationality": "England",
+      "birthDate": "1988",
       "gender": "male"
     },
     "Jem Mace": {
@@ -6478,6 +6489,18 @@
       "birthDate": "1831-04-08",
       "gender": "male"
     },
+    "Tom Sayers": {
+      "wins": 12,
+      "kos": 0,
+      "losses": 1,
+      "draws": 3,
+      "noContests": 0,
+      "total": 16,
+      "nationality": "British",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tom_Sayers.gif",
+      "birthDate": "1826",
+      "gender": "male"
+    },
     "James DeGale": {
       "wins": 25,
       "kos": 12,
@@ -6490,15 +6513,15 @@
       "birthDate": "1986-02-03",
       "gender": "male"
     },
-    "Matty Askin": {
-      "wins": 23,
-      "kos": 12,
-      "losses": 4,
-      "draws": 1,
+    "Hannah Rankin": {
+      "wins": 13,
+      "kos": 3,
+      "losses": 8,
+      "draws": 0,
       "noContests": 0,
-      "total": 28,
-      "nationality": "England",
-      "birthDate": "1988",
+      "total": 21,
+      "nationality": "Scotland",
+      "birthDate": "1990",
       "gender": "male"
     },
     "Nonpareil Jack Dempsey": {
@@ -6523,18 +6546,6 @@
       "nationality": "Ireland",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/JohnMorrissey_(1).jpg",
       "birthDate": "1831-02-12",
-      "gender": "male"
-    },
-    "Tom Sayers": {
-      "wins": 12,
-      "kos": 0,
-      "losses": 1,
-      "draws": 3,
-      "noContests": 0,
-      "total": 16,
-      "nationality": "British",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tom_Sayers.gif",
-      "birthDate": "1826",
       "gender": "male"
     },
     "George Gardiner (boxer)": {
@@ -6569,17 +6580,6 @@
       "total": 36,
       "nationality": "Polish",
       "birthDate": "1989-05-02",
-      "gender": "male"
-    },
-    "Hannah Rankin": {
-      "wins": 13,
-      "kos": 3,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 21,
-      "nationality": "Scotland",
-      "birthDate": "1990",
       "gender": "male"
     },
     "Usanakorn Thawilsuhannawang": {
