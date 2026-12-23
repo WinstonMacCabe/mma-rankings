@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T00:42:50.300Z",
+  "lastUpdated": "2026-12-23T00:44:52.682Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -4540,10 +4540,10 @@
     "Yoann Kongolo": {
       "wins": 18,
       "kos": 7,
-      "losses": 3,
+      "losses": 4,
       "draws": 2,
       "noContests": 0,
-      "total": 23,
+      "total": 24,
       "nationality": "Swiss, French",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Yoann_Kongolo_-_Andrejs_Pokumeiko%2C_WBSS_2018_(32823309528).jpg",
       "birthDate": "1987",
@@ -5070,18 +5070,6 @@
       "birthDate": "1961",
       "gender": "male"
     },
-    "Abdel Qissi": {
-      "wins": 5,
-      "kos": 2,
-      "losses": 2,
-      "draws": 1,
-      "noContests": 0,
-      "total": 8,
-      "nationality": "Moroccan",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Abdel_Qissi.jpg",
-      "birthDate": "1960",
-      "gender": "male"
-    },
     "Jacob Ng": {
       "wins": 15,
       "kos": 8,
@@ -5125,6 +5113,18 @@
       "total": 40,
       "nationality": "British",
       "birthDate": "1988-10-09",
+      "gender": "male"
+    },
+    "Abdel Qissi": {
+      "wins": 5,
+      "kos": 2,
+      "losses": 2,
+      "draws": 1,
+      "noContests": 0,
+      "total": 8,
+      "nationality": "Moroccan",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Abdel_Qissi.jpg",
+      "birthDate": "1960",
       "gender": "male"
     },
     "Apidej Sit-Hirun": {
@@ -5440,6 +5440,17 @@
       "birthDate": "1978",
       "gender": "male"
     },
+    "Paipharob Kokietgym": {
+      "wins": 38,
+      "kos": 24,
+      "losses": 9,
+      "draws": 0,
+      "noContests": 0,
+      "total": 47,
+      "nationality": "Thailand",
+      "birthDate": "1983-05-05",
+      "gender": "male"
+    },
     "Oley Kiatoneway": {
       "wins": 2,
       "kos": 1,
@@ -5513,15 +5524,16 @@
       "birthDate": "1984",
       "gender": "male"
     },
-    "Paipharob Kokietgym": {
-      "wins": 38,
-      "kos": 24,
-      "losses": 9,
+    "Pichit Sitbangprachan": {
+      "wins": 24,
+      "kos": 18,
+      "losses": 0,
       "draws": 0,
       "noContests": 0,
-      "total": 47,
-      "nationality": "Thailand",
-      "birthDate": "1983-05-05",
+      "total": 24,
+      "nationality": "Thai",
+      "weightClass": "Flyweight",
+      "birthDate": "1966",
       "gender": "male"
     },
     "Petchmorakot Petchyindee Academy": {
@@ -5609,18 +5621,6 @@
       "birthDate": "1950",
       "gender": "male"
     },
-    "Pichit Sitbangprachan": {
-      "wins": 24,
-      "kos": 18,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 24,
-      "nationality": "Thai",
-      "weightClass": "Flyweight",
-      "birthDate": "1966",
-      "gender": "male"
-    },
     "Saenchai": {
       "wins": 5,
       "kos": 2,
@@ -5632,6 +5632,19 @@
       "weightClass": "Super featherweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/SaenchaiSorKingstar.jpg",
       "birthDate": "1980",
+      "gender": "male"
+    },
+    "Saiyok Pumpanmuang": {
+      "wins": 2,
+      "kos": 2,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Thailand",
+      "weightClass": "Middleweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Saiyok-_Thai_Fight_Dec_2022.jpg",
+      "birthDate": "1983",
       "gender": "male"
     },
     "Sagat Petchyindee": {
@@ -5754,19 +5767,6 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Samson_Kevin.jpg",
       "birthDate": "1972",
-      "gender": "male"
-    },
-    "Saiyok Pumpanmuang": {
-      "wins": 2,
-      "kos": 2,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Thailand",
-      "weightClass": "Middleweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Saiyok-_Thai_Fight_Dec_2022.jpg",
-      "birthDate": "1983",
       "gender": "male"
     },
     "Sam-A Gaiyanghadao": {
@@ -5971,6 +5971,17 @@
       "birthDate": "2001",
       "gender": "female"
     },
+    "Bárbara Aguiar": {
+      "wins": 40,
+      "kos": 9,
+      "losses": 9,
+      "draws": 2,
+      "noContests": 0,
+      "total": 51,
+      "nationality": "Brazil",
+      "birthDate": "1995",
+      "gender": "female"
+    },
     "Yuttapong Tongdee": {
       "wins": 15,
       "kos": 9,
@@ -6007,17 +6018,6 @@
       "weightClass": "Flyweight",
       "birthDate": "1962",
       "gender": "male"
-    },
-    "Bárbara Aguiar": {
-      "wins": 40,
-      "kos": 9,
-      "losses": 9,
-      "draws": 2,
-      "noContests": 0,
-      "total": 51,
-      "nationality": "Brazil",
-      "birthDate": "1995",
-      "gender": "female"
     },
     "Plinio Cruz": {
       "wins": 1,

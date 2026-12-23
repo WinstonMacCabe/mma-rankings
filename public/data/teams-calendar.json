@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:46:32.135Z",
+  "generatedAt": "2026-12-23T00:48:40.644Z",
   "windowDays": 90,
   "teams": [
     {
@@ -7,7 +7,7 @@
       "name": "New England Patriots",
       "short": "Patriots",
       "label": "NFL",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {
@@ -101,25 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-21-kansas-city-chiefs-new-england-patriots",
-      "date": "2026-12-21",
-      "kickoff": "2026-12-22T01:15Z",
-      "home": "Kansas City Chiefs",
-      "away": "New England Patriots",
-      "homeShort": "Chiefs",
-      "awayShort": "Patriots",
-      "competition": "NFL",
-      "venue": "Arrowhead Stadium",
-      "teamKeys": [
-        "patriots"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "patriots"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-22-washington-wizards-toronto-raptors",
       "date": "2026-12-22",
@@ -446,7 +427,7 @@
     {
       "id": "2027-01-03-new-england-patriots-denver-broncos",
       "date": "2027-01-03",
-      "kickoff": "2027-01-03T05:00Z",
+      "kickoff": "2027-01-04T01:20Z",
       "home": "New England Patriots",
       "away": "Denver Broncos",
       "homeShort": "Patriots",
@@ -634,25 +615,6 @@
       "source": "ESPN"
     },
     {
-      "id": "2027-01-09-valencia-m-laga",
-      "date": "2027-01-09",
-      "kickoff": "2027-01-09T17:30Z",
-      "home": "Valencia",
-      "away": "Málaga",
-      "homeShort": "VAL",
-      "awayShort": "Malaga",
-      "competition": "La Liga",
-      "venue": "Mestalla Stadium",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "malaga"
-      ],
-      "source": "ESPN"
-    },
-    {
       "id": "2027-01-10-hamburg-sv-bayer-leverkusen",
       "date": "2027-01-10",
       "kickoff": "2027-01-10T16:30Z",
@@ -669,6 +631,25 @@
         "hamburger-sv"
       ],
       "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-01-10-valencia-m-laga",
+      "date": "2027-01-10",
+      "kickoff": "2027-01-10T15:15Z",
+      "home": "Valencia",
+      "away": "Málaga",
+      "homeShort": "VAL",
+      "awayShort": "Malaga",
+      "competition": "La Liga",
+      "venue": "Mestalla Stadium",
+      "teamKeys": [
+        "malaga"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "malaga"
+      ],
       "source": "ESPN"
     },
     {
@@ -1508,25 +1489,6 @@
       "source": "ESPN"
     },
     {
-      "id": "2027-02-06-fulham-manchester-city",
-      "date": "2027-02-06",
-      "kickoff": "2027-02-06T15:00Z",
-      "home": "Fulham",
-      "away": "Manchester City",
-      "homeShort": "FUL",
-      "awayShort": "Man City",
-      "competition": "Premier League",
-      "venue": "Craven Cottage",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "man-city"
-      ],
-      "source": "ESPN"
-    },
-    {
       "id": "2027-02-07-deportivo-m-laga",
       "date": "2027-02-07",
       "kickoff": "2027-02-07T20:00Z",
@@ -1562,6 +1524,25 @@
         "raptors"
       ],
       "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-07-fulham-manchester-city",
+      "date": "2027-02-07",
+      "kickoff": "2027-02-07T14:00Z",
+      "home": "Fulham",
+      "away": "Manchester City",
+      "homeShort": "FUL",
+      "awayShort": "Man City",
+      "competition": "Premier League",
+      "venue": "Craven Cottage",
+      "teamKeys": [
+        "man-city"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "man-city"
+      ],
       "source": "ESPN"
     },
     {
@@ -1624,7 +1605,7 @@
     {
       "id": "2027-02-10-tottenham-hotspur-manchester-city",
       "date": "2027-02-10",
-      "kickoff": "2027-02-10T20:00Z",
+      "kickoff": "2027-02-10T20:15Z",
       "home": "Tottenham Hotspur",
       "away": "Manchester City",
       "homeShort": "TOT",
@@ -1966,7 +1947,7 @@
     {
       "id": "2027-02-20-manchester-city-newcastle-united",
       "date": "2027-02-20",
-      "kickoff": "2027-02-20T15:00Z",
+      "kickoff": "2027-02-20T17:30Z",
       "home": "Manchester City",
       "away": "Newcastle United",
       "homeShort": "Man City",
@@ -2327,7 +2308,7 @@
     {
       "id": "2027-02-27-hull-city-manchester-city",
       "date": "2027-02-27",
-      "kickoff": "2027-02-27T15:00Z",
+      "kickoff": "2027-02-27T12:30Z",
       "home": "Hull City",
       "away": "Manchester City",
       "homeShort": "HUL",
