@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:48:40.644Z",
+  "generatedAt": "2026-12-24T00:46:13.195Z",
   "windowDays": 90,
   "teams": [
     {
@@ -101,25 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-22-washington-wizards-toronto-raptors",
-      "date": "2026-12-22",
-      "kickoff": "2026-12-23T00:00Z",
-      "home": "Washington Wizards",
-      "away": "Toronto Raptors",
-      "homeShort": "Wizards",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Capital One Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-23-memphis-grizzlies-toronto-raptors",
       "date": "2026-12-23",
@@ -3540,6 +3521,25 @@
       "homeKeys": [],
       "awayKeys": [
         "cagliari"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-23-portland-trail-blazers-toronto-raptors",
+      "date": "2027-03-23",
+      "kickoff": "2027-03-24T02:00Z",
+      "home": "Portland Trail Blazers",
+      "away": "Toronto Raptors",
+      "homeShort": "Trail Blazers",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Moda Center",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
       ],
       "source": "ESPN"
     }
