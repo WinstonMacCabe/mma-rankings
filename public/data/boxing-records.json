@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T00:42:25.157Z",
+  "lastUpdated": "2026-12-25T00:43:29.401Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -1823,12 +1823,12 @@
       "gender": "male"
     },
     "Cédric Doumbé": {
-      "wins": 1,
+      "wins": 2,
       "kos": 0,
       "losses": 0,
       "draws": 0,
       "noContests": 0,
-      "total": 1,
+      "total": 2,
       "nationality": "FrenchCameroonian",
       "weightClass": "Welterweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Cedric-Doumbe-2017.jpg",
@@ -6301,18 +6301,6 @@
       "birthDate": "1917-09-06",
       "gender": "male"
     },
-    "Paulie Malignaggi": {
-      "wins": 36,
-      "kos": 5,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 44,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
-      "birthDate": "1980-11-23",
-      "gender": "male"
-    },
     "Yuriorkis Gamboa": {
       "wins": 30,
       "kos": 15,
@@ -6323,18 +6311,6 @@
       "nationality": "Cuba",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Yuriorkis_Gamboa.jpg",
       "birthDate": "1981",
-      "gender": "male"
-    },
-    "Jack McAuliffe (boxer)": {
-      "wins": 28,
-      "kos": 19,
-      "losses": 0,
-      "draws": 10,
-      "noContests": 0,
-      "total": 38,
-      "nationality": "Irish",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
-      "birthDate": "1866",
       "gender": "male"
     },
     "Professor Mike Donovan": {
@@ -6455,6 +6431,30 @@
       "birthDate": "1858",
       "gender": "male"
     },
+    "Paulie Malignaggi": {
+      "wins": 36,
+      "kos": 5,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 44,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
+      "birthDate": "1980-11-23",
+      "gender": "male"
+    },
+    "Jack McAuliffe (boxer)": {
+      "wins": 28,
+      "kos": 19,
+      "losses": 0,
+      "draws": 10,
+      "noContests": 0,
+      "total": 38,
+      "nationality": "Irish",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
+      "birthDate": "1866",
+      "gender": "male"
+    },
     "Dat Nguyen (boxer)": {
       "wins": 20,
       "kos": 0,
@@ -6464,17 +6464,6 @@
       "total": 23,
       "nationality": "American",
       "birthDate": "1982-10-10",
-      "gender": "male"
-    },
-    "Matty Askin": {
-      "wins": 23,
-      "kos": 12,
-      "losses": 4,
-      "draws": 1,
-      "noContests": 0,
-      "total": 28,
-      "nationality": "England",
-      "birthDate": "1988",
       "gender": "male"
     },
     "Jem Mace": {
@@ -6511,6 +6500,17 @@
       "nationality": "England",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jamesdegale.jpg",
       "birthDate": "1986-02-03",
+      "gender": "male"
+    },
+    "Matty Askin": {
+      "wins": 23,
+      "kos": 12,
+      "losses": 4,
+      "draws": 1,
+      "noContests": 0,
+      "total": 28,
+      "nationality": "England",
+      "birthDate": "1988",
       "gender": "male"
     },
     "Nonpareil Jack Dempsey": {

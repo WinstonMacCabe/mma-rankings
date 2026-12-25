@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:46:13.195Z",
+  "generatedAt": "2026-12-25T00:47:14.651Z",
   "windowDays": 90,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 43,
+      "count": 42,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 37,
+      "count": 38,
       "ok": true
     },
     {
@@ -101,25 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-23-memphis-grizzlies-toronto-raptors",
-      "date": "2026-12-23",
-      "kickoff": "2026-12-24T01:00Z",
-      "home": "Memphis Grizzlies",
-      "away": "Toronto Raptors",
-      "homeShort": "Grizzlies",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "FedExForum",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-26-orlando-magic-toronto-raptors",
       "date": "2026-12-26",
@@ -3540,6 +3521,28 @@
       "homeKeys": [],
       "awayKeys": [
         "raptors"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-24-montreal-canadiens-ottawa-senators",
+      "date": "2027-03-24",
+      "kickoff": "2027-03-24T23:30Z",
+      "home": "Montreal Canadiens",
+      "away": "Ottawa Senators",
+      "homeShort": "Montreal",
+      "awayShort": "Senators",
+      "competition": "NHL",
+      "venue": "Bell Centre",
+      "teamKeys": [
+        "cf-montreal",
+        "senators"
+      ],
+      "homeKeys": [
+        "cf-montreal"
+      ],
+      "awayKeys": [
+        "senators"
       ],
       "source": "ESPN"
     }
