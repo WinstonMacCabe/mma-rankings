@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:47:14.651Z",
+  "generatedAt": "2026-12-26T00:46:35.009Z",
   "windowDays": 90,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 42,
+      "count": 43,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 30,
+      "count": 31,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 38,
+      "count": 39,
       "ok": true
     },
     {
@@ -3541,6 +3541,63 @@
       "homeKeys": [
         "cf-montreal"
       ],
+      "awayKeys": [
+        "senators"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-25-new-york-yankees-toronto-blue-jays",
+      "date": "2027-03-25",
+      "kickoff": "2027-03-25T17:35:00Z",
+      "home": "New York Yankees",
+      "away": "Toronto Blue Jays",
+      "homeShort": "NYY",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "Yankee Stadium",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-25-golden-state-warriors-toronto-raptors",
+      "date": "2027-03-25",
+      "kickoff": "2027-03-26T02:00Z",
+      "home": "Golden State Warriors",
+      "away": "Toronto Raptors",
+      "homeShort": "Warriors",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Chase Center",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-25-boston-bruins-ottawa-senators",
+      "date": "2027-03-25",
+      "kickoff": "2027-03-25T23:00Z",
+      "home": "Boston Bruins",
+      "away": "Ottawa Senators",
+      "homeShort": "Bruins",
+      "awayShort": "Senators",
+      "competition": "NHL",
+      "venue": "TD Garden",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [],
       "awayKeys": [
         "senators"
       ],
