@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T00:42:47.329Z",
+  "lastUpdated": "2026-12-27T00:42:43.058Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -113,19 +113,6 @@
       "birthDate": "1993",
       "gender": "male"
     },
-    "Mikey Burnett": {
-      "wins": 1,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "United States",
-      "weightClass": "Welterweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Mikey_Burnett_Will_Fight_4_Food.jpg",
-      "birthDate": "1974",
-      "gender": "male"
-    },
     "Antwain Britt": {
       "wins": 1,
       "kos": 1,
@@ -160,6 +147,19 @@
       "nationality": "U.S.",
       "weightClass": "Featherweight",
       "birthDate": "1990-05-22",
+      "gender": "male"
+    },
+    "Mikey Burnett": {
+      "wins": 1,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "United States",
+      "weightClass": "Welterweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Mikey_Burnett_Will_Fight_4_Food.jpg",
+      "birthDate": "1974",
       "gender": "male"
     },
     "Donald Cerrone": {
@@ -387,18 +387,6 @@
       "birthDate": "1992",
       "gender": "male"
     },
-    "Cody Durden": {
-      "wins": 4,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 4,
-      "nationality": "U.S.",
-      "weightClass": "Bantamweight",
-      "birthDate": "1991-03-29",
-      "gender": "male"
-    },
     "Chris Curtis (fighter)": {
       "wins": 2,
       "kos": 1,
@@ -447,6 +435,18 @@
       "nationality": "United States",
       "weightClass": "Featherweight",
       "birthDate": "1988",
+      "gender": "male"
+    },
+    "Cody Durden": {
+      "wins": 4,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 4,
+      "nationality": "U.S.",
+      "weightClass": "Bantamweight",
+      "birthDate": "1991-03-29",
       "gender": "male"
     },
     "Don Frye": {
@@ -548,18 +548,6 @@
       "birthDate": "1984",
       "gender": "male"
     },
-    "Phil Hawes": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 2,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "U.S.",
-      "weightClass": "Middleweight",
-      "birthDate": "1989-01-08",
-      "gender": "male"
-    },
     "Marcus Hicks": {
       "wins": 5,
       "kos": 2,
@@ -595,6 +583,18 @@
       "nationality": "United States",
       "weightClass": "Light heavyweight",
       "birthDate": "1986",
+      "gender": "male"
+    },
+    "Phil Hawes": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 2,
+      "draws": 0,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "U.S.",
+      "weightClass": "Middleweight",
+      "birthDate": "1989-01-08",
       "gender": "male"
     },
     "Jeremy Horn": {
@@ -4889,7 +4889,7 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Anissa_Meksen.jpeg",
       "birthDate": "1988",
-      "gender": "male"
+      "gender": "female"
     },
     "Johanna Kruse": {
       "wins": 5,
@@ -6268,18 +6268,6 @@
       "birthDate": "1975",
       "gender": "male"
     },
-    "Maïva Hamadouche": {
-      "wins": 22,
-      "kos": 16,
-      "losses": 2,
-      "draws": 0,
-      "noContests": 0,
-      "total": 24,
-      "nationality": "France",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ma%C3%AFva_Hamadouche.jpg",
-      "birthDate": "1989",
-      "gender": "male"
-    },
     "Chris Bacon (boxer)": {
       "wins": 13,
       "kos": 6,
@@ -6303,6 +6291,18 @@
       "birthDate": "1979-10-03",
       "gender": "male"
     },
+    "James J. Corbett": {
+      "wins": 23,
+      "kos": 10,
+      "losses": 4,
+      "draws": 5,
+      "noContests": 2,
+      "total": 34,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Stage_actor_James_J_Corbett_(SAYRE_22828).jpg",
+      "birthDate": "1866",
+      "gender": "male"
+    },
     "Charley Burley": {
       "wins": 83,
       "kos": 48,
@@ -6315,6 +6315,18 @@
       "birthDate": "1917-09-06",
       "gender": "male"
     },
+    "Paulie Malignaggi": {
+      "wins": 36,
+      "kos": 5,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 44,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
+      "birthDate": "1980-11-23",
+      "gender": "male"
+    },
     "Yuriorkis Gamboa": {
       "wins": 30,
       "kos": 15,
@@ -6325,6 +6337,30 @@
       "nationality": "Cuba",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Yuriorkis_Gamboa.jpg",
       "birthDate": "1981",
+      "gender": "male"
+    },
+    "Professor Mike Donovan": {
+      "wins": 25,
+      "kos": 2,
+      "losses": 4,
+      "draws": 7,
+      "noContests": 0,
+      "total": 36,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Professor_Mike_Donovan.jpg",
+      "birthDate": "1847-09-27",
+      "gender": "male"
+    },
+    "Jamel Herring": {
+      "wins": 24,
+      "kos": 7,
+      "losses": 5,
+      "draws": 0,
+      "noContests": 0,
+      "total": 29,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jamel_Herring_MCRD_visit_(7)_(cropped).jpg",
+      "birthDate": "1985",
       "gender": "male"
     },
     "Lee Selby": {
@@ -6351,100 +6387,6 @@
       "birthDate": "1988",
       "gender": "male"
     },
-    "Emil Novruzov": {
-      "wins": 3,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "Azerbaijani Russian",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Emil_Novruzov.jpg",
-      "birthDate": "1995",
-      "gender": "male"
-    },
-    "Ashley Brace": {
-      "wins": 8,
-      "kos": 2,
-      "losses": 0,
-      "draws": 1,
-      "noContests": 0,
-      "total": 9,
-      "nationality": "Wales",
-      "birthDate": "1991",
-      "gender": "male"
-    },
-    "James J. Corbett": {
-      "wins": 23,
-      "kos": 10,
-      "losses": 4,
-      "draws": 5,
-      "noContests": 2,
-      "total": 34,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Stage_actor_James_J_Corbett_(SAYRE_22828).jpg",
-      "birthDate": "1866",
-      "gender": "male"
-    },
-    "Paulie Malignaggi": {
-      "wins": 36,
-      "kos": 5,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 44,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
-      "birthDate": "1980-11-23",
-      "gender": "male"
-    },
-    "Jack McAuliffe (boxer)": {
-      "wins": 28,
-      "kos": 19,
-      "losses": 0,
-      "draws": 10,
-      "noContests": 0,
-      "total": 38,
-      "nationality": "Irish",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
-      "birthDate": "1866",
-      "gender": "male"
-    },
-    "Professor Mike Donovan": {
-      "wins": 25,
-      "kos": 2,
-      "losses": 4,
-      "draws": 7,
-      "noContests": 0,
-      "total": 36,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Professor_Mike_Donovan.jpg",
-      "birthDate": "1847-09-27",
-      "gender": "male"
-    },
-    "Dat Nguyen (boxer)": {
-      "wins": 20,
-      "kos": 0,
-      "losses": 3,
-      "draws": 0,
-      "noContests": 0,
-      "total": 23,
-      "nationality": "American",
-      "birthDate": "1982-10-10",
-      "gender": "male"
-    },
-    "Jamel Herring": {
-      "wins": 24,
-      "kos": 7,
-      "losses": 5,
-      "draws": 0,
-      "noContests": 0,
-      "total": 29,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jamel_Herring_MCRD_visit_(7)_(cropped).jpg",
-      "birthDate": "1985",
-      "gender": "male"
-    },
     "Joseph Diaz": {
       "wins": 34,
       "kos": 11,
@@ -6468,6 +6410,18 @@
       "birthDate": "1996-01-04",
       "gender": "male"
     },
+    "Emil Novruzov": {
+      "wins": 3,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 3,
+      "nationality": "Azerbaijani Russian",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Emil_Novruzov.jpg",
+      "birthDate": "1995",
+      "gender": "male"
+    },
     "Britain Hart": {
       "wins": 4,
       "kos": 3,
@@ -6478,6 +6432,17 @@
       "nationality": "Utah",
       "weightClass": "Featherweight",
       "birthDate": "1990",
+      "gender": "male"
+    },
+    "Ashley Brace": {
+      "wins": 8,
+      "kos": 2,
+      "losses": 0,
+      "draws": 1,
+      "noContests": 0,
+      "total": 9,
+      "nationality": "Wales",
+      "birthDate": "1991",
       "gender": "male"
     },
     "John L. Sullivan": {
@@ -6492,16 +6457,27 @@
       "birthDate": "1858",
       "gender": "male"
     },
-    "James DeGale": {
-      "wins": 25,
-      "kos": 12,
-      "losses": 3,
-      "draws": 1,
+    "Jack McAuliffe (boxer)": {
+      "wins": 28,
+      "kos": 19,
+      "losses": 0,
+      "draws": 10,
       "noContests": 0,
-      "total": 29,
-      "nationality": "England",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jamesdegale.jpg",
-      "birthDate": "1986-02-03",
+      "total": 38,
+      "nationality": "Irish",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
+      "birthDate": "1866",
+      "gender": "male"
+    },
+    "Dat Nguyen (boxer)": {
+      "wins": 20,
+      "kos": 0,
+      "losses": 3,
+      "draws": 0,
+      "noContests": 0,
+      "total": 23,
+      "nationality": "American",
+      "birthDate": "1982-10-10",
       "gender": "male"
     },
     "Matty Askin": {
@@ -6513,18 +6489,6 @@
       "total": 28,
       "nationality": "England",
       "birthDate": "1988",
-      "gender": "male"
-    },
-    "Nonpareil Jack Dempsey": {
-      "wins": 52,
-      "kos": 24,
-      "losses": 3,
-      "draws": 11,
-      "noContests": 2,
-      "total": 68,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Nonpareil_Jack_Dempsey_portrait.jpg",
-      "birthDate": "1862-12-15",
       "gender": "male"
     },
     "Jem Mace": {
@@ -6539,18 +6503,6 @@
       "birthDate": "1831-04-08",
       "gender": "male"
     },
-    "John Morrissey": {
-      "wins": 3,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "Ireland",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/JohnMorrissey_(1).jpg",
-      "birthDate": "1831-02-12",
-      "gender": "male"
-    },
     "Tom Sayers": {
       "wins": 12,
       "kos": 0,
@@ -6561,6 +6513,42 @@
       "nationality": "British",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tom_Sayers.gif",
       "birthDate": "1826",
+      "gender": "male"
+    },
+    "James DeGale": {
+      "wins": 25,
+      "kos": 12,
+      "losses": 3,
+      "draws": 1,
+      "noContests": 0,
+      "total": 29,
+      "nationality": "England",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jamesdegale.jpg",
+      "birthDate": "1986-02-03",
+      "gender": "male"
+    },
+    "Nonpareil Jack Dempsey": {
+      "wins": 52,
+      "kos": 24,
+      "losses": 3,
+      "draws": 11,
+      "noContests": 2,
+      "total": 68,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Nonpareil_Jack_Dempsey_portrait.jpg",
+      "birthDate": "1862-12-15",
+      "gender": "male"
+    },
+    "John Morrissey": {
+      "wins": 3,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 3,
+      "nationality": "Ireland",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/JohnMorrissey_(1).jpg",
+      "birthDate": "1831-02-12",
       "gender": "male"
     },
     "George Gardiner (boxer)": {
@@ -6586,17 +6574,6 @@
       "birthDate": "1973-12-25",
       "gender": "male"
     },
-    "Hannah Rankin": {
-      "wins": 13,
-      "kos": 3,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 21,
-      "nationality": "Scotland",
-      "birthDate": "1990",
-      "gender": "male"
-    },
     "Maciej Sulęcki": {
       "wins": 33,
       "kos": 11,
@@ -6608,6 +6585,17 @@
       "birthDate": "1989-05-02",
       "gender": "male"
     },
+    "Hannah Rankin": {
+      "wins": 13,
+      "kos": 3,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 21,
+      "nationality": "Scotland",
+      "birthDate": "1990",
+      "gender": "male"
+    },
     "Usanakorn Thawilsuhannawang": {
       "wins": 21,
       "kos": 20,
@@ -6617,6 +6605,18 @@
       "total": 31,
       "nationality": "Thailand",
       "birthDate": "1987",
+      "gender": "male"
+    },
+    "Maïva Hamadouche": {
+      "wins": 22,
+      "kos": 16,
+      "losses": 2,
+      "draws": 0,
+      "noContests": 0,
+      "total": 24,
+      "nationality": "France",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ma%C3%AFva_Hamadouche.jpg",
+      "birthDate": "1989",
       "gender": "male"
     },
     "Prabtoranee Luklampakchee": {

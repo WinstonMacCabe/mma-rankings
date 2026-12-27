@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:46:35.009Z",
+  "generatedAt": "2026-12-27T00:46:28.512Z",
   "windowDays": 90,
   "teams": [
     {
@@ -2688,7 +2688,7 @@
     {
       "id": "2027-03-07-boston-red-sox-toronto-blue-jays",
       "date": "2027-03-07",
-      "kickoff": "2027-03-07T08:33:00Z",
+      "kickoff": "2027-03-07T18:05:00Z",
       "home": "Boston Red Sox",
       "away": "Toronto Blue Jays",
       "homeShort": "BOS",
