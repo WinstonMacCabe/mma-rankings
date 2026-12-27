@@ -1173,7 +1173,7 @@ async function main() {
   // Identify MMA event pages by promotion instead, so the guard stays scoped to
   // MMA and does not affect the boxing data.
   const isMmaEventPageSource = (source: string) =>
-    /^Wikipedia \(event page: (?:UFC|Bellator|PFL|RIZIN)\b/i.test(source)
+    /^Wikipedia \(event page: (?:(?:UFC|Bellator|PFL|RIZIN|ACA|Absolute Championship Akhmat)\b|\d{4} in (?:UFC|Bellator|PFL|RIZIN|Absolute Championship Akhmat)\b)/i.test(source)
 
   // Event pages are authoritative for the date. A fighter page can keep a stale
   // "was scheduled to face X on [old date]" sentence after the bout moves, and

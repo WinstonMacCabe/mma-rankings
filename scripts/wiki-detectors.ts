@@ -483,7 +483,7 @@ function opponentFromSentence(sentence: string, clean: string): string | null {
   // take the LAST link in the sentence (opponents come right before the date),
   // and reject obvious non-person tokens.
   const links = Array.from(sentence.matchAll(/\[{2}(?:[^\]|]+\|)?([^\]]+)\]{2}/g), m => cleanName(stripTags(m[1])).trim())
-  const nonPerson = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|tournament|prelim|main event|promotion)/i
+  const nonPerson = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|tournament|prelim|main event|promotion|\baca\b|absolute championship)/i
   for (let k = links.length - 1; k >= 0; k--) {
     const cand = links[k]
     if (!cand || !looksLikeOpponent(cand, clean)) continue
@@ -509,7 +509,7 @@ function opponentFromSentence(sentence: string, clean: string): string | null {
 }
 
 function eventFromSentence(sentence: string): string | null {
-  const re = /\bat\s+(?:the\s+)?((?:UFC|Bellator|ONE|PFL|RIZIN|K-1|GLORY|BKFC|MAX Muay Thai|Bare Knuckle|Fight Night)\s*[A-Za-z0-9 .-]{2,40}?)(?:\s+(?:on|in|and|,)|$)/i
+  const re = /\bat\s+(?:the\s+)?((?:UFC|Bellator|ONE|PFL|RIZIN|K-1|GLORY|BKFC|ACA|Absolute Championship Akhmat|MAX Muay Thai|Bare Knuckle|Fight Night)\s*[A-Za-z0-9 .-]{2,40}?)(?:\s+(?:on|in|and|,)|$)/i
   const m = sentence.match(re)
   return m ? stripTags(m[1]).trim() : null
 }
@@ -518,7 +518,7 @@ function normalizeForCompare(s: string): string {
   return s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
 }
 
-const NON_PERSON_OPPONENT = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|\bcenter\b|tournament|prelim|main event|promotion|real american freestyle|\braf\b|world|cup|record|event|university|college|school|team|contender series|road to ufc|ultimate fighter|season\b)/i
+const NON_PERSON_OPPONENT = /(championship|title|ufc|fight night|bellator|one|glory|pfl|rizin|k-1|arena|stadium|\bcenter\b|tournament|prelim|main event|promotion|real american freestyle|\braf\b|world|cup|record|event|university|college|school|team|contender series|road to ufc|ultimate fighter|season\b|\baca\b|absolute championship)/i
 
 // A cell that is only a presentation attribute ("align=left", "style=\"...\""),
 // not a value. Record tables carry these mid-row as `|| || align=left | Name`,
@@ -573,7 +573,7 @@ export function eventPageOpponent(wikitext: string, fighter: WikiRosterFighter):
       .split(/\n/)
       .map(line => line.trim())
       .filter(line => /^\|/.test(line))
-    const vsIdx = fields.findIndex(line => /^\|\s*(?:vs\.?|versus)\s*$/i.test(line))
+    const vsIdx = fields.findIndex(line => /^\|\s*(?:vs\.?|versus|def\.?|defeated)\s*$/i.test(line))
     if (vsIdx >= 0) {
       const fighterIdx = fields.findIndex(line => {
         const plain = stripWikiMarkup(line).toLowerCase()
@@ -954,7 +954,7 @@ export function scheduledInRecordTable(
 async function promotionOf(wikitext: string): Promise<string[]> {
   const out = new Set<string>()
   // Prose + category detection of promotion names.
-  const re = /(?:UFC|Bellator|ONE Championship|PFL|RIZIN|K-1|GLORY|BKFC|Bare Knuckle Fighting Championship|MAX Muay Thai|Real American Freestyle|Sumo)\b/gi
+  const re = /(?:UFC|Bellator|ONE Championship|PFL|RIZIN|ACA|Absolute Championship Akhmat|Absolute Championship Berkut|K-1|GLORY|BKFC|Bare Knuckle Fighting Championship|MAX Muay Thai|Real American Freestyle|Sumo)\b/gi
   let m: RegExpExecArray | null
   while ((m = re.exec(wikitext)) !== null) {
     if (/(?:Win|Won|Loss|Lose|Defeated|Beat|Knockout|results)\b/i.test(wikitext.slice(Math.max(0, m.index - 120), m.index))) continue
@@ -970,6 +970,9 @@ const PROMO_LIST_PAGES: Record<string, string> = {
   'ONE Championship': 'List of ONE Championship events',
   'PFL': 'List of PFL events',
   'RIZIN': 'List of RIZIN events',
+  'ACA': 'List of Absolute Championship Akhmat events',
+  'Absolute Championship Akhmat': 'List of Absolute Championship Akhmat events',
+  'Absolute Championship Berkut': 'List of Absolute Championship Akhmat events',
   'GLORY': 'List of GLORY events',
   'K-1': 'List of K-1 events',
   'BKFC': 'List of BKFC events',
@@ -1018,15 +1021,46 @@ export function isSkippedEventUrl(url: string | undefined): boolean {
   return isSkippedEventPage(decodeURIComponent(m[1]))
 }
 
+/**
+ * For anchored event titles (e.g. "2026 in Absolute Championship Akhmat#ACA 211: ..."),
+ * fetching the title returns the whole year page. Scope down to that event's
+ * section so opponent/date extraction cannot latch onto another card on the
+ * same page (e.g. a fighter's earlier bout in an earlier section).
+ */
+function scopedToAnchorSection(wikitext: string, titleWithAnchor: string): string {
+  const anchor = (() => {
+    try { return decodeURIComponent(titleWithAnchor.split('#')[1] ?? '') } catch { return titleWithAnchor.split('#')[1] ?? '' }
+  })().replace(/_/g, ' ').replace(/\s+/g, ' ').trim()
+  if (!anchor) return wikitext
+  const anchorPattern = anchor.split(' ').map(part => part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[ _]+')
+  const heading = new RegExp(`(^|\\n)(={2,})\\s*${anchorPattern}\\s*\\2[^=\\n]*\\n`).exec(wikitext)
+  if (!heading || heading.index === undefined) return wikitext
+  const start = heading.index + heading[1]!.length
+  const level = heading[2]!.length
+  const afterHeading = start + heading[0].length
+  let end = wikitext.length
+  for (const h of wikitext.slice(afterHeading).matchAll(/\n(={2,6})[^\n=]+?\1[^\n]*\n/g)) {
+    if (h[1]!.length <= level && h.index !== undefined) {
+      end = afterHeading + h.index + 1
+      break
+    }
+  }
+  return wikitext.slice(start, end)
+}
+
 function promoListsFor(tokens: string[], locales: Record<string, string>, mmaOnly: boolean): string[] {
   const out: string[] = []
+  const lowerMap = mmaOnly ? Object.fromEntries(Object.entries(PROMO_LIST_PAGES).map(([k, v]) => [k.toLowerCase(), v])) : {}
   for (const t of tokens) {
-    const map = mmaOnly ? { ...PROMO_LIST_PAGES } : {}
-    const title = map[t]
+    const title = lowerMap[t.toLowerCase()]
     if (title) out.push(title)
     if (/^sumo$/i.test(t)) {
       const year = new Date().getFullYear()
       out.push(`${year} in sumo`, `${year + 1} in sumo`)
+    }
+    if (/^(?:aca|absolute championship akhmat|absolute championship berkut)$/i.test(t)) {
+      const year = new Date().getFullYear()
+      out.push(`${year} in Absolute Championship Akhmat`, `${year + 1} in Absolute Championship Akhmat`)
     }
   }
   return Array.from(new Set(out))
@@ -1063,7 +1097,7 @@ export async function scheduledInPromotionEvents(
       : [`${searchBase} ${ref.getFullYear()}`, `${searchBase} ${ref.getFullYear() + 1}`, searchBase]
     const searchedEvents = listWiki ? [] : (await Promise.all(searchTerms.map(q => searchWikipediaTitles(q))))
       .flat().filter((t, i, all) => all.indexOf(t) === i)
-      .filter(t => /\b(?:RAF|UFC|Bellator|ONE|PFL|RIZIN|GLORY|K-1|BKFC)\b/i.test(t))
+      .filter(t => /\b(?:RAF|UFC|Bellator|ONE|PFL|RIZIN|ACA|GLORY|K-1|BKFC)\b/i.test(t))
     if (!listWiki && searchedEvents.length === 0) continue
     const clean = fighter.clean.toLowerCase()
     const candidateRows = listWiki
@@ -1075,8 +1109,10 @@ export async function scheduledInPromotionEvents(
       //   | {{dts|2026|Oct|24}} |  (after the event link)   OR
       //   | 2026-10-24 || [[Event Name]]  (before the event link)
       const link = /\[{2}([^\]|]+)(?:\|([^\]|]*?))?\]{2}/.exec(row)
-      const eventTitleRaw = candidate.eventTitle || (link ? stripWikiMarkup(link[1]).trim() : '')
+      let eventTitleRaw = candidate.eventTitle || (link ? stripWikiMarkup(link[1]).trim() : '')
       if (!eventTitleRaw) continue
+      // Same-page anchors (e.g. [[#ACA 211: ...]]) need the list page as base.
+      if (eventTitleRaw.startsWith('#')) eventTitleRaw = `${listTitle}${eventTitleRaw}`
       const display = candidate.eventTitle || ((link?.[2] ? stripWikiMarkup(link[2]).trim() : eventTitleRaw) || eventTitleRaw)
       // Reject series pages before spending a fetch on them.
       if (isSkippedEventPage(eventTitleRaw)) continue
@@ -1093,11 +1129,17 @@ export async function scheduledInPromotionEvents(
           })()
         : findDateToken(row) && extractWikiDate(findDateToken(row)!, ref)
       if (listWiki && (!dateCand || dateCand.granularity !== 'day')) continue
-      if (/win|lost|defeated|knockout|finished/i.test(row)) continue
+      // The last row of a table glues the following page sections onto its
+      // chunk (split on "|-"), so past-fight words ("winner", results, ...)
+      // from later content must not disqualify this row. Judge only the row's
+      // own cells: up to the table close or the next section heading.
+      const rowOnly = row.split(/\n\|}/)[0]!.split(/\n==/)[0]!
+      if (/\b(?:win|wins|won|lost|defeated|knockout|finished)\b/i.test(rowOnly)) continue
       // Always verify the linked event page. A venue/event-list row can contain a
       // fighter name without proving that the fighter has a scheduled bout.
-      const eventWiki = await fetchPageWikitext(eventTitleRaw)
-      if (!eventWiki) continue
+      const fetchedEventWiki = await fetchPageWikitext(eventTitleRaw)
+      if (!fetchedEventWiki) continue
+      const eventWiki = eventTitleRaw.includes('#') ? scopedToAnchorSection(fetchedEventWiki, eventTitleRaw) : fetchedEventWiki
       const effectiveDate = listWiki ? dateCand : eventDateFromWikitext(eventWiki, ref)
       if (!effectiveDate || effectiveDate.granularity !== 'day') continue
       const eventText = stripTags(eventWiki).toLowerCase()
@@ -1227,7 +1269,8 @@ export async function scanFighterFromWikipedia(
     // title the promotion scan used.
     const eventTitle = wikiTitleFromUrl(entry.url)
     if (!eventTitle) continue
-    const eventWiki = await fetchPageWikitext(eventTitle)
+    const fetchedEventWiki = await fetchPageWikitext(eventTitle)
+    const eventWiki = fetchedEventWiki && eventTitle.includes('#') ? scopedToAnchorSection(fetchedEventWiki, eventTitle) : fetchedEventWiki
     const opponent = eventWiki ? eventPageOpponent(eventWiki, fighter) : null
     if (opponent) {
       entry.opponent = opponent
