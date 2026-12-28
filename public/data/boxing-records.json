@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T00:42:43.058Z",
+  "lastUpdated": "2026-12-28T00:43:39.602Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -4889,7 +4889,7 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Anissa_Meksen.jpeg",
       "birthDate": "1988",
-      "gender": "female"
+      "gender": "male"
     },
     "Johanna Kruse": {
       "wins": 5,
@@ -6268,6 +6268,18 @@
       "birthDate": "1975",
       "gender": "male"
     },
+    "Maïva Hamadouche": {
+      "wins": 22,
+      "kos": 16,
+      "losses": 2,
+      "draws": 0,
+      "noContests": 0,
+      "total": 24,
+      "nationality": "France",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ma%C3%AFva_Hamadouche.jpg",
+      "birthDate": "1989",
+      "gender": "male"
+    },
     "Chris Bacon (boxer)": {
       "wins": 13,
       "kos": 6,
@@ -6313,18 +6325,6 @@
       "nationality": "American",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/CharleyBurley.jpeg",
       "birthDate": "1917-09-06",
-      "gender": "male"
-    },
-    "Paulie Malignaggi": {
-      "wins": 36,
-      "kos": 5,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 44,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
-      "birthDate": "1980-11-23",
       "gender": "male"
     },
     "Yuriorkis Gamboa": {
@@ -6455,6 +6455,18 @@
       "nationality": "U.S.",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/John_L_Sullivan.png",
       "birthDate": "1858",
+      "gender": "male"
+    },
+    "Paulie Malignaggi": {
+      "wins": 36,
+      "kos": 5,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 44,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
+      "birthDate": "1980-11-23",
       "gender": "male"
     },
     "Jack McAuliffe (boxer)": {
@@ -6605,18 +6617,6 @@
       "total": 31,
       "nationality": "Thailand",
       "birthDate": "1987",
-      "gender": "male"
-    },
-    "Maïva Hamadouche": {
-      "wins": 22,
-      "kos": 16,
-      "losses": 2,
-      "draws": 0,
-      "noContests": 0,
-      "total": 24,
-      "nationality": "France",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ma%C3%AFva_Hamadouche.jpg",
-      "birthDate": "1989",
       "gender": "male"
     },
     "Prabtoranee Luklampakchee": {

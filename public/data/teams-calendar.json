@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:46:28.512Z",
+  "generatedAt": "2026-12-28T00:47:39.653Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 31,
+      "count": 32,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "name": "Manchester City",
       "short": "Man City",
       "label": "Soccer",
-      "count": 14,
+      "count": 13,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 39,
+      "count": 40,
       "ok": true
     },
     {
@@ -63,7 +63,7 @@
       "name": "CF Montréal",
       "short": "Montreal",
       "label": "Soccer",
-      "count": 5,
+      "count": 6,
       "ok": true
     },
     {
@@ -101,44 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-26-orlando-magic-toronto-raptors",
-      "date": "2026-12-26",
-      "kickoff": "2026-12-27T00:00Z",
-      "home": "Orlando Magic",
-      "away": "Toronto Raptors",
-      "homeShort": "Magic",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Kia Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-26-newcastle-united-manchester-city",
-      "date": "2026-12-26",
-      "kickoff": "2026-12-26T20:00Z",
-      "home": "Newcastle United",
-      "away": "Manchester City",
-      "homeShort": "NEW",
-      "awayShort": "Man City",
-      "competition": "Premier League",
-      "venue": "St. James' Park",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "man-city"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-27-new-york-jets-new-england-patriots",
       "date": "2026-12-27",
@@ -3594,6 +3556,82 @@
       "awayShort": "Senators",
       "competition": "NHL",
       "venue": "TD Garden",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "senators"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-27-new-york-yankees-toronto-blue-jays",
+      "date": "2027-03-27",
+      "kickoff": "2027-03-27T17:35:00Z",
+      "home": "New York Yankees",
+      "away": "Toronto Blue Jays",
+      "homeShort": "NYY",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "Yankee Stadium",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-27-columbus-crew-cf-montr-al",
+      "date": "2027-03-27",
+      "kickoff": "2027-03-27T23:00Z",
+      "home": "Columbus Crew",
+      "away": "CF Montréal",
+      "homeShort": "CLB",
+      "awayShort": "Montreal",
+      "competition": "MLS",
+      "venue": null,
+      "teamKeys": [
+        "cf-montreal"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "cf-montreal"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-27-sacramento-kings-toronto-raptors",
+      "date": "2027-03-27",
+      "kickoff": "2027-03-28T02:00Z",
+      "home": "Sacramento Kings",
+      "away": "Toronto Raptors",
+      "homeShort": "Kings",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Golden 1 Center",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-27-toronto-maple-leafs-ottawa-senators",
+      "date": "2027-03-27",
+      "kickoff": "2027-03-27T23:00Z",
+      "home": "Toronto Maple Leafs",
+      "away": "Ottawa Senators",
+      "homeShort": "Maple Leafs",
+      "awayShort": "Senators",
+      "competition": "NHL",
+      "venue": "Scotiabank Arena",
       "teamKeys": [
         "senators"
       ],
