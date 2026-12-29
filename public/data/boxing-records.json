@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T00:43:39.602Z",
+  "lastUpdated": "2026-12-29T00:43:16.125Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -6327,6 +6327,18 @@
       "birthDate": "1917-09-06",
       "gender": "male"
     },
+    "Paulie Malignaggi": {
+      "wins": 36,
+      "kos": 5,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 44,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
+      "birthDate": "1980-11-23",
+      "gender": "male"
+    },
     "Yuriorkis Gamboa": {
       "wins": 30,
       "kos": 15,
@@ -6455,18 +6467,6 @@
       "nationality": "U.S.",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/John_L_Sullivan.png",
       "birthDate": "1858",
-      "gender": "male"
-    },
-    "Paulie Malignaggi": {
-      "wins": 36,
-      "kos": 5,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 44,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
-      "birthDate": "1980-11-23",
       "gender": "male"
     },
     "Jack McAuliffe (boxer)": {

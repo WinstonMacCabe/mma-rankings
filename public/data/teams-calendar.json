@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:47:39.653Z",
+  "generatedAt": "2026-12-29T00:47:14.715Z",
   "windowDays": 90,
   "teams": [
     {
@@ -7,7 +7,7 @@
       "name": "New England Patriots",
       "short": "Patriots",
       "label": "NFL",
-      "count": 3,
+      "count": 2,
       "ok": true
     },
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 43,
+      "count": 44,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 32,
+      "count": 33,
       "ok": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Ottawa Senators",
       "short": "Senators",
       "label": "NHL",
-      "count": 40,
+      "count": 39,
       "ok": true
     },
     {
@@ -101,44 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-27-new-york-jets-new-england-patriots",
-      "date": "2026-12-27",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "New York Jets",
-      "away": "New England Patriots",
-      "homeShort": "Jets",
-      "awayShort": "Patriots",
-      "competition": "NFL",
-      "venue": "MetLife Stadium",
-      "teamKeys": [
-        "patriots"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "patriots"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-27-new-york-islanders-ottawa-senators",
-      "date": "2026-12-27",
-      "kickoff": "2026-12-28T00:00Z",
-      "home": "New York Islanders",
-      "away": "Ottawa Senators",
-      "homeShort": "Islanders",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "UBS Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-28-toronto-raptors-new-orleans-pelicans",
       "date": "2026-12-28",
@@ -3638,6 +3600,44 @@
       "homeKeys": [],
       "awayKeys": [
         "senators"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-28-new-york-yankees-toronto-blue-jays",
+      "date": "2027-03-28",
+      "kickoff": "2027-03-28T17:35:00Z",
+      "home": "New York Yankees",
+      "away": "Toronto Blue Jays",
+      "homeShort": "NYY",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "Yankee Stadium",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-28-phoenix-suns-toronto-raptors",
+      "date": "2027-03-28",
+      "kickoff": "2027-03-29T01:00Z",
+      "home": "Phoenix Suns",
+      "away": "Toronto Raptors",
+      "homeShort": "Suns",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Mortgage Matchup Center",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
       ],
       "source": "ESPN"
     }
