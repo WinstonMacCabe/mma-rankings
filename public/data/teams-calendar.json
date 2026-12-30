@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:47:14.715Z",
+  "generatedAt": "2026-12-30T00:47:52.852Z",
   "windowDays": 90,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "label": "NBA",
-      "count": 44,
+      "count": 43,
       "ok": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 33,
+      "count": 34,
       "ok": true
     },
     {
@@ -101,25 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-28-toronto-raptors-new-orleans-pelicans",
-      "date": "2026-12-28",
-      "kickoff": "2026-12-29T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "New Orleans Pelicans",
-      "homeShort": "Raptors",
-      "awayShort": "Pelicans",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-29-ottawa-senators-dallas-stars",
       "date": "2026-12-29",
@@ -729,6 +710,25 @@
       "source": "ESPN"
     },
     {
+      "id": "2027-01-16-m-laga-real-madrid",
+      "date": "2027-01-16",
+      "kickoff": "2027-01-16T20:00Z",
+      "home": "Málaga",
+      "away": "Real Madrid",
+      "homeShort": "Malaga",
+      "awayShort": "RMA",
+      "competition": "La Liga",
+      "venue": "La Rosaleda",
+      "teamKeys": [
+        "malaga"
+      ],
+      "homeKeys": [
+        "malaga"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
       "id": "2027-01-16-tampa-bay-lightning-ottawa-senators",
       "date": "2027-01-16",
       "kickoff": "2027-01-16T20:30Z",
@@ -781,25 +781,6 @@
       ],
       "homeKeys": [
         "cagliari"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-17-m-laga-real-madrid",
-      "date": "2027-01-17",
-      "kickoff": "2027-01-17T20:00Z",
-      "home": "Málaga",
-      "away": "Real Madrid",
-      "homeShort": "Malaga",
-      "awayShort": "RMA",
-      "competition": "La Liga",
-      "venue": "La Rosaleda",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [
-        "malaga"
       ],
       "awayKeys": [],
       "source": "ESPN"
@@ -3640,6 +3621,25 @@
         "raptors"
       ],
       "source": "ESPN"
+    },
+    {
+      "id": "2027-03-29-baltimore-orioles-toronto-blue-jays",
+      "date": "2027-03-29",
+      "kickoff": "2027-03-29T19:05:00Z",
+      "home": "Baltimore Orioles",
+      "away": "Toronto Blue Jays",
+      "homeShort": "BAL",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "Oriole Park at Camden Yards",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
     }
   ]
 }

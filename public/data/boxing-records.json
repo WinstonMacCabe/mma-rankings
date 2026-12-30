@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T00:43:16.125Z",
+  "lastUpdated": "2026-12-30T00:43:54.382Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -2750,6 +2750,28 @@
       "birthDate": "1991-10-22",
       "gender": "female"
     },
+    "Lisa Ellis (martial artist)": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "birthDate": "1982-11-15",
+      "gender": "female"
+    },
+    "Jodie Esquibel": {
+      "wins": 7,
+      "kos": 2,
+      "losses": 7,
+      "draws": 1,
+      "noContests": 0,
+      "total": 15,
+      "nationality": "U.S.",
+      "weightClass": "Strawweight",
+      "birthDate": "1986-05-07",
+      "gender": "female"
+    },
     "Nursulton Ruziboev": {
       "wins": 2,
       "kos": 0,
@@ -2776,6 +2798,18 @@
       "birthDate": "1981",
       "gender": "female"
     },
+    "Kathy Long": {
+      "wins": 2,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 3,
+      "nationality": "U.S.",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kathy_Long.jpg",
+      "birthDate": "1964",
+      "gender": "female"
+    },
     "Felice Herrig": {
       "wins": 1,
       "kos": 1,
@@ -2789,16 +2823,6 @@
       "birthDate": "1984-09-18",
       "gender": "female"
     },
-    "Lisa Ellis (martial artist)": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "birthDate": "1982-11-15",
-      "gender": "female"
-    },
     "Ana Julaton": {
       "wins": 14,
       "kos": 2,
@@ -2810,18 +2834,6 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ana_Julaton_(cropped).jpg",
       "birthDate": "1983-11-28",
-      "gender": "female"
-    },
-    "Jodie Esquibel": {
-      "wins": 7,
-      "kos": 2,
-      "losses": 7,
-      "draws": 1,
-      "noContests": 0,
-      "total": 15,
-      "nationality": "U.S.",
-      "weightClass": "Strawweight",
-      "birthDate": "1986-05-07",
       "gender": "female"
     },
     "Justine Kish": {
@@ -2897,16 +2909,17 @@
       "birthDate": "1981",
       "gender": "female"
     },
-    "Kathy Long": {
-      "wins": 2,
-      "kos": 0,
-      "losses": 1,
+    "Claressa Shields": {
+      "wins": 19,
+      "kos": 3,
+      "losses": 0,
       "draws": 0,
       "noContests": 0,
-      "total": 3,
+      "total": 19,
       "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kathy_Long.jpg",
-      "birthDate": "1964",
+      "weightClass": "Light middleweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Claressa_GWOAT_Shields.jpg",
+      "birthDate": "1995",
       "gender": "female"
     },
     "Jessica Penne": {
@@ -2969,17 +2982,17 @@
       "birthDate": "1988-10-09",
       "gender": "female"
     },
-    "Claressa Shields": {
-      "wins": 19,
-      "kos": 3,
-      "losses": 0,
+    "Bec Rawlings": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
       "draws": 0,
       "noContests": 0,
-      "total": 19,
-      "nationality": "U.S.",
-      "weightClass": "Light middleweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Claressa_GWOAT_Shields.jpg",
-      "birthDate": "1995",
+      "total": 1,
+      "nationality": "Australia",
+      "weightClass": "Strawweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Meet_Bareknuckle_Fighter_Bec_Rawlings_on_OnlyFans_Fighter_MMA_-_YouTube_-_0_35_(cropped).jpg",
+      "birthDate": "2012",
       "gender": "female"
     },
     "Arlene Blencowe": {
@@ -3080,19 +3093,6 @@
       "birthDate": "1985",
       "gender": "female"
     },
-    "Bec Rawlings": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "Australia",
-      "weightClass": "Strawweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Meet_Bareknuckle_Fighter_Bec_Rawlings_on_OnlyFans_Fighter_MMA_-_YouTube_-_0_35_(cropped).jpg",
-      "birthDate": "2012",
-      "gender": "female"
-    },
     "Jennifer Maia": {
       "wins": 3,
       "kos": 1,
@@ -3116,6 +3116,18 @@
       "nationality": "England",
       "weightClass": "Bantamweight",
       "birthDate": "1967",
+      "gender": "female"
+    },
+    "Jessica Rakoczy": {
+      "wins": 33,
+      "kos": 12,
+      "losses": 3,
+      "draws": 0,
+      "noContests": 1,
+      "total": 37,
+      "nationality": "Canada",
+      "weightClass": "Lightweight",
+      "birthDate": "1977",
       "gender": "female"
     },
     "Duda Yankovich": {
@@ -3156,18 +3168,6 @@
       "birthDate": "1990",
       "gender": "female"
     },
-    "Jessica Rakoczy": {
-      "wins": 33,
-      "kos": 12,
-      "losses": 3,
-      "draws": 0,
-      "noContests": 1,
-      "total": 37,
-      "nationality": "Canada",
-      "weightClass": "Lightweight",
-      "birthDate": "1977",
-      "gender": "female"
-    },
     "Jujeath Nagaowa": {
       "wins": 13,
       "kos": 8,
@@ -3204,6 +3204,18 @@
       "birthDate": "1967",
       "gender": "female"
     },
+    "Emiko Raika": {
+      "wins": 25,
+      "kos": 10,
+      "losses": 8,
+      "draws": 1,
+      "noContests": 0,
+      "total": 34,
+      "nationality": "Japanese",
+      "weightClass": "Lightweight",
+      "birthDate": "1975",
+      "gender": "female"
+    },
     "Rena Kubota": {
       "wins": 35,
       "kos": 11,
@@ -3226,18 +3238,6 @@
       "nationality": "Japan",
       "weightClass": "Bantamweight",
       "birthDate": "1980",
-      "gender": "female"
-    },
-    "Emiko Raika": {
-      "wins": 25,
-      "kos": 10,
-      "losses": 8,
-      "draws": 1,
-      "noContests": 0,
-      "total": 34,
-      "nationality": "Japanese",
-      "weightClass": "Lightweight",
-      "birthDate": "1975",
       "gender": "female"
     },
     "Sexy Star": {
@@ -3300,30 +3300,6 @@
       "birthDate": "1988",
       "gender": "female"
     },
-    "Mariya Agapova": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
-      "draws": 1,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Kazakhstan",
-      "weightClass": "Flyweight",
-      "birthDate": "1997",
-      "gender": "female"
-    },
-    "Julia Berezikova": {
-      "wins": 2,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Russian",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Julia_Berezikova.jpg",
-      "birthDate": "1983",
-      "gender": "female"
-    },
     "Gentiane Lupi": {
       "wins": 7,
       "kos": 4,
@@ -3346,6 +3322,30 @@
       "nationality": "New Zealand",
       "weightClass": "Featherweight",
       "birthDate": "1989-09-05",
+      "gender": "female"
+    },
+    "Mariya Agapova": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 1,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Kazakhstan",
+      "weightClass": "Flyweight",
+      "birthDate": "1997",
+      "gender": "female"
+    },
+    "Julia Berezikova": {
+      "wins": 2,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Russian",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Julia_Berezikova.jpg",
+      "birthDate": "1983",
       "gender": "female"
     },
     "Loma Lookboonmee": {
@@ -4698,18 +4698,6 @@
       "birthDate": "1967",
       "gender": "female"
     },
-    "Daisy Lang": {
-      "wins": 19,
-      "kos": 7,
-      "losses": 3,
-      "draws": 1,
-      "noContests": 0,
-      "total": 23,
-      "nationality": "Bulgaria",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Daisy_Lang.jpg",
-      "birthDate": "1972",
-      "gender": "female"
-    },
     "Layla McCarter": {
       "wins": 47,
       "kos": 10,
@@ -4780,6 +4768,18 @@
       "nationality": "English",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Michelle-Sutcliffe.png",
       "birthDate": "1967",
+      "gender": "female"
+    },
+    "Daisy Lang": {
+      "wins": 19,
+      "kos": 7,
+      "losses": 3,
+      "draws": 1,
+      "noContests": 0,
+      "total": 23,
+      "nationality": "Bulgaria",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Daisy_Lang.jpg",
+      "birthDate": "1972",
       "gender": "female"
     },
     "Cathy Brown (boxer)": {
@@ -5275,18 +5275,6 @@
       "birthDate": "1970",
       "gender": "male"
     },
-    "Jomthong Chuwattana": {
-      "wins": 9,
-      "kos": 4,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 10,
-      "nationality": "Yasothon Province",
-      "weightClass": "Super featherweight",
-      "birthDate": "1989",
-      "gender": "male"
-    },
     "Dokmaipa Por.Pongsawang": {
       "wins": 1,
       "kos": 0,
@@ -5360,6 +5348,18 @@
       "birthDate": "1983",
       "gender": "male"
     },
+    "Jomthong Chuwattana": {
+      "wins": 9,
+      "kos": 4,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 10,
+      "nationality": "Yasothon Province",
+      "weightClass": "Super featherweight",
+      "birthDate": "1989",
+      "gender": "male"
+    },
     "Knockout CP Freshmart": {
       "wins": 30,
       "kos": 9,
@@ -5405,18 +5405,6 @@
       "nationality": "Thailand",
       "weightClass": "Featherweight",
       "birthDate": "1970",
-      "gender": "male"
-    },
-    "Lakhin Wassantasit": {
-      "wins": 27,
-      "kos": 18,
-      "losses": 0,
-      "draws": 2,
-      "noContests": 0,
-      "total": 29,
-      "nationality": "Thailand",
-      "weightClass": "Light welterweight",
-      "birthDate": "1972",
       "gender": "male"
     },
     "Jongsanan Fairtex": {
@@ -5466,6 +5454,18 @@
       "birthDate": "1978",
       "gender": "male"
     },
+    "Lakhin Wassantasit": {
+      "wins": 27,
+      "kos": 18,
+      "losses": 0,
+      "draws": 2,
+      "noContests": 0,
+      "total": 29,
+      "nationality": "Thailand",
+      "weightClass": "Light welterweight",
+      "birthDate": "1972",
+      "gender": "male"
+    },
     "Oley Kiatoneway": {
       "wins": 2,
       "kos": 1,
@@ -5489,18 +5489,6 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Nungubon_Kevin.jpg",
       "birthDate": "1971",
-      "gender": "male"
-    },
-    "Padejsuk Pitsanurachan": {
-      "wins": 1,
-      "kos": 0,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "Thailand",
-      "weightClass": "Lightweight",
-      "birthDate": "1957-10-12",
       "gender": "male"
     },
     "Nongbee Kiatyongyut": {
@@ -5563,18 +5551,6 @@
       "birthDate": "1994-02-14",
       "gender": "male"
     },
-    "Pichit Chor Siriwat": {
-      "wins": 34,
-      "kos": 14,
-      "losses": 3,
-      "draws": 0,
-      "noContests": 0,
-      "total": 37,
-      "nationality": "Thailand",
-      "weightClass": "Flyweight",
-      "birthDate": "1975",
-      "gender": "male"
-    },
     "Palangpol CP Freshmart": {
       "wins": 16,
       "kos": 7,
@@ -5595,6 +5571,18 @@
       "total": 47,
       "nationality": "Thailand",
       "birthDate": "1991",
+      "gender": "male"
+    },
+    "Padejsuk Pitsanurachan": {
+      "wins": 1,
+      "kos": 0,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Thailand",
+      "weightClass": "Lightweight",
+      "birthDate": "1957-10-12",
       "gender": "male"
     },
     "Petchdam Lukborai": {
@@ -5681,6 +5669,18 @@
       "total": 47,
       "nationality": "Thai",
       "birthDate": "1971",
+      "gender": "male"
+    },
+    "Pichit Chor Siriwat": {
+      "wins": 34,
+      "kos": 14,
+      "losses": 3,
+      "draws": 0,
+      "noContests": 0,
+      "total": 37,
+      "nationality": "Thailand",
+      "weightClass": "Flyweight",
+      "birthDate": "1975",
       "gender": "male"
     },
     "Ratchasiesan Laochokcharoen": {
@@ -6327,18 +6327,6 @@
       "birthDate": "1917-09-06",
       "gender": "male"
     },
-    "Paulie Malignaggi": {
-      "wins": 36,
-      "kos": 5,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 44,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
-      "birthDate": "1980-11-23",
-      "gender": "male"
-    },
     "Yuriorkis Gamboa": {
       "wins": 30,
       "kos": 15,
@@ -6467,6 +6455,18 @@
       "nationality": "U.S.",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/John_L_Sullivan.png",
       "birthDate": "1858",
+      "gender": "male"
+    },
+    "Paulie Malignaggi": {
+      "wins": 36,
+      "kos": 5,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 44,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
+      "birthDate": "1980-11-23",
       "gender": "male"
     },
     "Jack McAuliffe (boxer)": {
