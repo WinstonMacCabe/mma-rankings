@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:47:52.852Z",
+  "generatedAt": "2026-12-31T00:48:13.678Z",
   "windowDays": 90,
   "teams": [
     {
@@ -31,7 +31,7 @@
       "name": "Manchester City",
       "short": "Man City",
       "label": "Soccer",
-      "count": 13,
+      "count": 12,
       "ok": true
     },
     {
@@ -101,44 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-29-ottawa-senators-dallas-stars",
-      "date": "2026-12-29",
-      "kickoff": "2026-12-30T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Dallas Stars",
-      "homeShort": "Senators",
-      "awayShort": "Stars",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2026-12-29-everton-manchester-city",
-      "date": "2026-12-29",
-      "kickoff": "2026-12-29T20:15Z",
-      "home": "Everton",
-      "away": "Manchester City",
-      "homeShort": "EVE",
-      "awayShort": "Man City",
-      "competition": "Premier League",
-      "venue": "Hill Dickinson Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "man-city"
-      ],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-30-toronto-raptors-washington-wizards",
       "date": "2026-12-30",
@@ -3640,6 +3602,25 @@
         "blue-jays"
       ],
       "source": "MLB"
+    },
+    {
+      "id": "2027-03-30-detroit-red-wings-ottawa-senators",
+      "date": "2027-03-30",
+      "kickoff": "2027-03-30T23:00Z",
+      "home": "Detroit Red Wings",
+      "away": "Ottawa Senators",
+      "homeShort": "Red Wings",
+      "awayShort": "Senators",
+      "competition": "NHL",
+      "venue": "Little Caesars Arena",
+      "teamKeys": [
+        "senators"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "senators"
+      ],
+      "source": "ESPN"
     }
   ]
 }

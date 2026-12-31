@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T00:43:54.382Z",
+  "lastUpdated": "2026-12-31T00:44:15.123Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -1278,7 +1278,7 @@
       "draws": 0,
       "noContests": 0,
       "total": 15,
-      "nationality": "United States",
+      "nationality": "U.S.",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Anthony_PrettyBoy_Taylor.jpg",
       "birthDate": "1989-06-23",
       "gender": "male"
@@ -2750,28 +2750,6 @@
       "birthDate": "1991-10-22",
       "gender": "female"
     },
-    "Lisa Ellis (martial artist)": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "birthDate": "1982-11-15",
-      "gender": "female"
-    },
-    "Jodie Esquibel": {
-      "wins": 7,
-      "kos": 2,
-      "losses": 7,
-      "draws": 1,
-      "noContests": 0,
-      "total": 15,
-      "nationality": "U.S.",
-      "weightClass": "Strawweight",
-      "birthDate": "1986-05-07",
-      "gender": "female"
-    },
     "Nursulton Ruziboev": {
       "wins": 2,
       "kos": 0,
@@ -2798,18 +2776,6 @@
       "birthDate": "1981",
       "gender": "female"
     },
-    "Kathy Long": {
-      "wins": 2,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 3,
-      "nationality": "U.S.",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kathy_Long.jpg",
-      "birthDate": "1964",
-      "gender": "female"
-    },
     "Felice Herrig": {
       "wins": 1,
       "kos": 1,
@@ -2823,6 +2789,16 @@
       "birthDate": "1984-09-18",
       "gender": "female"
     },
+    "Lisa Ellis (martial artist)": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "birthDate": "1982-11-15",
+      "gender": "female"
+    },
     "Ana Julaton": {
       "wins": 14,
       "kos": 2,
@@ -2834,6 +2810,18 @@
       "weightClass": "Bantamweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ana_Julaton_(cropped).jpg",
       "birthDate": "1983-11-28",
+      "gender": "female"
+    },
+    "Jodie Esquibel": {
+      "wins": 7,
+      "kos": 2,
+      "losses": 7,
+      "draws": 1,
+      "noContests": 0,
+      "total": 15,
+      "nationality": "U.S.",
+      "weightClass": "Strawweight",
+      "birthDate": "1986-05-07",
       "gender": "female"
     },
     "Justine Kish": {
@@ -2909,17 +2897,16 @@
       "birthDate": "1981",
       "gender": "female"
     },
-    "Claressa Shields": {
-      "wins": 19,
-      "kos": 3,
-      "losses": 0,
+    "Kathy Long": {
+      "wins": 2,
+      "kos": 0,
+      "losses": 1,
       "draws": 0,
       "noContests": 0,
-      "total": 19,
+      "total": 3,
       "nationality": "U.S.",
-      "weightClass": "Light middleweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Claressa_GWOAT_Shields.jpg",
-      "birthDate": "1995",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kathy_Long.jpg",
+      "birthDate": "1964",
       "gender": "female"
     },
     "Jessica Penne": {
@@ -2982,17 +2969,17 @@
       "birthDate": "1988-10-09",
       "gender": "female"
     },
-    "Bec Rawlings": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
+    "Claressa Shields": {
+      "wins": 19,
+      "kos": 3,
+      "losses": 0,
       "draws": 0,
       "noContests": 0,
-      "total": 1,
-      "nationality": "Australia",
-      "weightClass": "Strawweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Meet_Bareknuckle_Fighter_Bec_Rawlings_on_OnlyFans_Fighter_MMA_-_YouTube_-_0_35_(cropped).jpg",
-      "birthDate": "2012",
+      "total": 19,
+      "nationality": "U.S.",
+      "weightClass": "Light middleweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Claressa_GWOAT_Shields.jpg",
+      "birthDate": "1995",
       "gender": "female"
     },
     "Arlene Blencowe": {
@@ -3093,6 +3080,19 @@
       "birthDate": "1985",
       "gender": "female"
     },
+    "Bec Rawlings": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Australia",
+      "weightClass": "Strawweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Meet_Bareknuckle_Fighter_Bec_Rawlings_on_OnlyFans_Fighter_MMA_-_YouTube_-_0_35_(cropped).jpg",
+      "birthDate": "2012",
+      "gender": "female"
+    },
     "Jennifer Maia": {
       "wins": 3,
       "kos": 1,
@@ -3116,18 +3116,6 @@
       "nationality": "England",
       "weightClass": "Bantamweight",
       "birthDate": "1967",
-      "gender": "female"
-    },
-    "Jessica Rakoczy": {
-      "wins": 33,
-      "kos": 12,
-      "losses": 3,
-      "draws": 0,
-      "noContests": 1,
-      "total": 37,
-      "nationality": "Canada",
-      "weightClass": "Lightweight",
-      "birthDate": "1977",
       "gender": "female"
     },
     "Duda Yankovich": {
@@ -3168,6 +3156,18 @@
       "birthDate": "1990",
       "gender": "female"
     },
+    "Jessica Rakoczy": {
+      "wins": 33,
+      "kos": 12,
+      "losses": 3,
+      "draws": 0,
+      "noContests": 1,
+      "total": 37,
+      "nationality": "Canada",
+      "weightClass": "Lightweight",
+      "birthDate": "1977",
+      "gender": "female"
+    },
     "Jujeath Nagaowa": {
       "wins": 13,
       "kos": 8,
@@ -3204,18 +3204,6 @@
       "birthDate": "1967",
       "gender": "female"
     },
-    "Emiko Raika": {
-      "wins": 25,
-      "kos": 10,
-      "losses": 8,
-      "draws": 1,
-      "noContests": 0,
-      "total": 34,
-      "nationality": "Japanese",
-      "weightClass": "Lightweight",
-      "birthDate": "1975",
-      "gender": "female"
-    },
     "Rena Kubota": {
       "wins": 35,
       "kos": 11,
@@ -3238,6 +3226,18 @@
       "nationality": "Japan",
       "weightClass": "Bantamweight",
       "birthDate": "1980",
+      "gender": "female"
+    },
+    "Emiko Raika": {
+      "wins": 25,
+      "kos": 10,
+      "losses": 8,
+      "draws": 1,
+      "noContests": 0,
+      "total": 34,
+      "nationality": "Japanese",
+      "weightClass": "Lightweight",
+      "birthDate": "1975",
       "gender": "female"
     },
     "Sexy Star": {
@@ -3300,30 +3300,6 @@
       "birthDate": "1988",
       "gender": "female"
     },
-    "Gentiane Lupi": {
-      "wins": 7,
-      "kos": 4,
-      "losses": 3,
-      "draws": 1,
-      "noContests": 0,
-      "total": 11,
-      "nationality": "New Zealand",
-      "weightClass": "Bantamweight",
-      "birthDate": "1975",
-      "gender": "female"
-    },
-    "Genah Fabian": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 0,
-      "draws": 1,
-      "noContests": 1,
-      "total": 2,
-      "nationality": "New Zealand",
-      "weightClass": "Featherweight",
-      "birthDate": "1989-09-05",
-      "gender": "female"
-    },
     "Mariya Agapova": {
       "wins": 0,
       "kos": 0,
@@ -3346,6 +3322,30 @@
       "nationality": "Russian",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Julia_Berezikova.jpg",
       "birthDate": "1983",
+      "gender": "female"
+    },
+    "Gentiane Lupi": {
+      "wins": 7,
+      "kos": 4,
+      "losses": 3,
+      "draws": 1,
+      "noContests": 0,
+      "total": 11,
+      "nationality": "New Zealand",
+      "weightClass": "Bantamweight",
+      "birthDate": "1975",
+      "gender": "female"
+    },
+    "Genah Fabian": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 0,
+      "draws": 1,
+      "noContests": 1,
+      "total": 2,
+      "nationality": "New Zealand",
+      "weightClass": "Featherweight",
+      "birthDate": "1989-09-05",
       "gender": "female"
     },
     "Loma Lookboonmee": {
@@ -6327,6 +6327,18 @@
       "birthDate": "1917-09-06",
       "gender": "male"
     },
+    "Paulie Malignaggi": {
+      "wins": 36,
+      "kos": 5,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 44,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
+      "birthDate": "1980-11-23",
+      "gender": "male"
+    },
     "Yuriorkis Gamboa": {
       "wins": 30,
       "kos": 15,
@@ -6337,6 +6349,18 @@
       "nationality": "Cuba",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Yuriorkis_Gamboa.jpg",
       "birthDate": "1981",
+      "gender": "male"
+    },
+    "Jack McAuliffe (boxer)": {
+      "wins": 28,
+      "kos": 19,
+      "losses": 0,
+      "draws": 10,
+      "noContests": 0,
+      "total": 38,
+      "nationality": "Irish",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
+      "birthDate": "1866",
       "gender": "male"
     },
     "Professor Mike Donovan": {
@@ -6457,30 +6481,6 @@
       "birthDate": "1858",
       "gender": "male"
     },
-    "Paulie Malignaggi": {
-      "wins": 36,
-      "kos": 5,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 44,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
-      "birthDate": "1980-11-23",
-      "gender": "male"
-    },
-    "Jack McAuliffe (boxer)": {
-      "wins": 28,
-      "kos": 19,
-      "losses": 0,
-      "draws": 10,
-      "noContests": 0,
-      "total": 38,
-      "nationality": "Irish",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
-      "birthDate": "1866",
-      "gender": "male"
-    },
     "Dat Nguyen (boxer)": {
       "wins": 20,
       "kos": 0,
@@ -6539,6 +6539,17 @@
       "birthDate": "1986-02-03",
       "gender": "male"
     },
+    "Hannah Rankin": {
+      "wins": 13,
+      "kos": 3,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 21,
+      "nationality": "Scotland",
+      "birthDate": "1990",
+      "gender": "male"
+    },
     "Nonpareil Jack Dempsey": {
       "wins": 52,
       "kos": 24,
@@ -6595,17 +6606,6 @@
       "total": 36,
       "nationality": "Polish",
       "birthDate": "1989-05-02",
-      "gender": "male"
-    },
-    "Hannah Rankin": {
-      "wins": 13,
-      "kos": 3,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 21,
-      "nationality": "Scotland",
-      "birthDate": "1990",
       "gender": "male"
     },
     "Usanakorn Thawilsuhannawang": {
