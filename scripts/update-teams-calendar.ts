@@ -497,6 +497,31 @@ async function fromIpl() {
   }
 }
 
+async function fromBbl(team: FollowedTeam) {
+  // ESPN's site API serves franchise cricket as numeric series scoreboards
+  // (Big Bash League = series 8044). Discover the live series id from the
+  // personalized header, falling back to 8044, then pull each nearby season.
+  let seriesId = '8044'
+  const header = await getJson<any>('https://site.web.api.espn.com/apis/personalized/v2/scoreboard/header?sport=cricket')
+  const leagues: any[] = header?.sports?.[0]?.leagues ?? []
+  const bbl = leagues.find((lg: any) => /big bash|\bBBL\b/i.test(`${lg.name ?? ''} ${lg.abbreviation ?? ''}`))
+  if (bbl?.id) seriesId = String(bbl.id)
+
+  const year = new Date().getUTCFullYear()
+  const fixtures: TeamFixture[] = []
+  let listed = false
+  for (const season of [year - 1, year, year + 1]) {
+    const json = await getJson<any>(`${ESPN_SITE}/sports/cricket/${seriesId}/scoreboard?season=${season}&limit=1000`)
+    if (!json) continue
+    listed = true
+    for (const event of json.events ?? []) {
+      const fixture = fixtureFromEspn(event, 'Big Bash League', 'ESPN')
+      if (fixture && fixture.teamKeys.includes(team.key)) fixtures.push(fixture)
+    }
+  }
+  return { fixtures, ok: listed }
+}
+
 // ---------------------------------------------------------------- assembly
 
 async function collect(team: FollowedTeam) {
@@ -524,6 +549,9 @@ async function collect(team: FollowedTeam) {
         break
       case 'ipl':
         result = await fromIpl()
+        break
+      case 'bbl':
+        result = await fromBbl(team)
         break
     }
     fixtures.push(...result.fixtures)

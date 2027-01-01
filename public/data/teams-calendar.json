@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:47:06.004Z",
+  "generatedAt": "2026-12-31T15:19:04.549Z",
   "windowDays": 90,
   "teams": [
     {
@@ -11,227 +11,103 @@
       "ok": true
     },
     {
-      "key": "raptors",
-      "name": "Toronto Raptors",
-      "short": "Raptors",
-      "label": "NBA",
-      "count": 43,
+      "key": "rcb",
+      "name": "Royal Challengers Bengaluru",
+      "short": "RCB",
+      "label": "IPL",
+      "count": 0,
+      "ok": false,
+      "note": "No free IPL fixture feed"
+    },
+    {
+      "key": "exeter-chiefs",
+      "name": "Exeter Chiefs",
+      "short": "Exeter",
+      "label": "Premiership Rugby",
+      "count": 4,
       "ok": true
     },
     {
-      "key": "blue-jays",
-      "name": "Toronto Blue Jays",
-      "short": "Blue Jays",
-      "label": "MLB",
-      "count": 35,
-      "ok": true
-    },
-    {
-      "key": "man-city",
-      "name": "Manchester City",
-      "short": "Man City",
-      "label": "Soccer",
-      "count": 12,
-      "ok": true
-    },
-    {
-      "key": "senators",
-      "name": "Ottawa Senators",
-      "short": "Senators",
-      "label": "NHL",
-      "count": 39,
-      "ok": true
-    },
-    {
-      "key": "hamburger-sv",
-      "name": "Hamburger SV",
-      "short": "Hamburg",
-      "label": "Soccer",
-      "count": 13,
-      "ok": true
-    },
-    {
-      "key": "cagliari",
-      "name": "Cagliari",
-      "short": "Cagliari",
-      "label": "Soccer",
-      "count": 13,
-      "ok": true
-    },
-    {
-      "key": "cf-montreal",
-      "name": "CF Montréal",
-      "short": "Montreal",
-      "label": "Soccer",
+      "key": "ulster",
+      "name": "Ulster Rugby",
+      "short": "Ulster",
+      "label": "United Rugby Championship",
       "count": 6,
       "ok": true
     },
     {
-      "key": "as-monaco",
-      "name": "AS Monaco",
-      "short": "Monaco",
-      "label": "Soccer",
-      "count": 11,
+      "key": "hobart-hurricanes",
+      "name": "Hobart Hurricanes",
+      "short": "Hurricanes",
+      "label": "Big Bash League",
+      "count": 6,
       "ok": true
     },
     {
-      "key": "malaga",
-      "name": "Málaga CF",
-      "short": "Malaga",
-      "label": "Soccer",
-      "count": 12,
+      "key": "melbourne-fc",
+      "name": "Melbourne Football Club",
+      "short": "Melbourne",
+      "label": "AFL",
+      "count": 2,
       "ok": true
-    },
-    {
-      "key": "remo",
-      "name": "Clube do Remo",
-      "short": "Remo",
-      "label": "Soccer",
-      "count": 0,
-      "ok": true
-    },
-    {
-      "key": "rcb",
-      "name": "Royal Challengers Bengaluru",
-      "short": "RCB",
-      "label": "Cricket",
-      "count": 0,
-      "ok": false,
-      "note": "No free IPL fixture feed"
     }
   ],
   "fixtures": [
     {
-      "id": "2026-12-31-ottawa-senators-pittsburgh-penguins",
-      "date": "2026-12-31",
-      "kickoff": "2026-12-31T19:00Z",
-      "home": "Ottawa Senators",
-      "away": "Pittsburgh Penguins",
-      "homeShort": "Senators",
-      "awayShort": "Penguins",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-01-toronto-raptors-la-clippers",
+      "id": "2027-01-01-brisbane-heat-hobart-hurricanes",
       "date": "2027-01-01",
-      "kickoff": "2027-01-02T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "LA Clippers",
-      "homeShort": "Raptors",
-      "awayShort": "Clippers",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
+      "kickoff": "2027-01-01T08:15Z",
+      "home": "Brisbane Heat",
+      "away": "Hobart Hurricanes",
+      "homeShort": "BH",
+      "awayShort": "Hurricanes",
+      "competition": "Big Bash League",
+      "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
       "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-02-as-monaco-nice",
-      "date": "2027-01-02",
-      "kickoff": "2027-01-02T20:00Z",
-      "home": "AS Monaco",
-      "away": "Nice",
-      "homeShort": "Monaco",
-      "awayShort": "NICE",
-      "competition": "Ligue 1",
-      "venue": "Stade Louis II",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [
-        "as-monaco"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-02-washington-capitals-ottawa-senators",
-      "date": "2027-01-02",
-      "kickoff": "2027-01-03T00:00Z",
-      "home": "Washington Capitals",
-      "away": "Ottawa Senators",
-      "homeShort": "Capitals",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Capital One Arena",
-      "teamKeys": [
-        "senators"
+        "hobart-hurricanes"
       ],
       "homeKeys": [],
       "awayKeys": [
-        "senators"
+        "hobart-hurricanes"
       ],
       "source": "ESPN"
     },
     {
-      "id": "2027-01-02-cagliari-genoa",
+      "id": "2027-01-02-leicester-tigers-exeter-chiefs",
       "date": "2027-01-02",
-      "kickoff": "2027-01-02T11:30Z",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "homeShort": "Cagliari",
-      "awayShort": "GEN",
-      "competition": "Serie A",
-      "venue": "Unipol Domus",
+      "kickoff": "2027-01-02T17:30Z",
+      "home": "Leicester Tigers",
+      "away": "Exeter Chiefs",
+      "homeShort": "LEI",
+      "awayShort": "Exeter",
+      "competition": "Premiership Rugby",
+      "venue": "Mattioli Woods Welford Road Stadium",
       "teamKeys": [
-        "cagliari"
+        "exeter-chiefs"
       ],
-      "homeKeys": [
-        "cagliari"
+      "homeKeys": [],
+      "awayKeys": [
+        "exeter-chiefs"
       ],
-      "awayKeys": [],
       "source": "ESPN"
     },
     {
-      "id": "2027-01-03-m-laga-elche",
-      "date": "2027-01-03",
-      "kickoff": "2027-01-03T17:30Z",
-      "home": "Málaga",
-      "away": "Elche",
-      "homeShort": "Malaga",
-      "awayShort": "ELC",
-      "competition": "La Liga",
-      "venue": "La Rosaleda",
+      "id": "2027-01-02-leinster-ulster",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T19:45Z",
+      "home": "Leinster",
+      "away": "Ulster",
+      "homeShort": "LEI",
+      "awayShort": "Ulster",
+      "competition": "United Rugby Championship",
+      "venue": "Laya Arena",
       "teamKeys": [
-        "malaga"
+        "ulster"
       ],
-      "homeKeys": [
-        "malaga"
+      "homeKeys": [],
+      "awayKeys": [
+        "ulster"
       ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-03-toronto-raptors-los-angeles-lakers",
-      "date": "2027-01-03",
-      "kickoff": "2027-01-04T00:00Z",
-      "home": "Toronto Raptors",
-      "away": "Los Angeles Lakers",
-      "homeShort": "Raptors",
-      "awayShort": "Lakers",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
       "source": "ESPN"
     },
     {
@@ -254,229 +130,39 @@
       "source": "ESPN"
     },
     {
-      "id": "2027-01-03-manchester-city-tottenham-hotspur",
-      "date": "2027-01-03",
-      "kickoff": "2027-01-03T16:30Z",
-      "home": "Manchester City",
-      "away": "Tottenham Hotspur",
-      "homeShort": "Man City",
-      "awayShort": "TOT",
-      "competition": "Premier League",
-      "venue": "Etihad Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [
-        "man-city"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-05-cleveland-cavaliers-toronto-raptors",
+      "id": "2027-01-05-hobart-hurricanes-sydney-thunder",
       "date": "2027-01-05",
-      "kickoff": "2027-01-06T00:00Z",
-      "home": "Cleveland Cavaliers",
-      "away": "Toronto Raptors",
-      "homeShort": "Cavaliers",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Rocket Arena",
+      "kickoff": "2027-01-05T08:15Z",
+      "home": "Hobart Hurricanes",
+      "away": "Sydney Thunder",
+      "homeShort": "Hurricanes",
+      "awayShort": "ST",
+      "competition": "Big Bash League",
+      "venue": "Bellerive Oval, Hobart",
       "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-05-utah-mammoth-ottawa-senators",
-      "date": "2027-01-05",
-      "kickoff": "2027-01-06T02:00Z",
-      "home": "Utah Mammoth",
-      "away": "Ottawa Senators",
-      "homeShort": "Mammoth",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Delta Center",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-06-colorado-avalanche-ottawa-senators",
-      "date": "2027-01-06",
-      "kickoff": "2027-01-07T02:30Z",
-      "home": "Colorado Avalanche",
-      "away": "Ottawa Senators",
-      "homeShort": "Avalanche",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Ball Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-06-leeds-united-manchester-city",
-      "date": "2027-01-06",
-      "kickoff": "2027-01-06T20:15Z",
-      "home": "Leeds United",
-      "away": "Manchester City",
-      "homeShort": "LEE",
-      "awayShort": "Man City",
-      "competition": "Premier League",
-      "venue": "Elland Road",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "man-city"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-07-toronto-raptors-minnesota-timberwolves",
-      "date": "2027-01-07",
-      "kickoff": "2027-01-08T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Minnesota Timberwolves",
-      "homeShort": "Raptors",
-      "awayShort": "Timberwolves",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
+        "hobart-hurricanes"
       ],
       "homeKeys": [
-        "raptors"
+        "hobart-hurricanes"
       ],
       "awayKeys": [],
       "source": "ESPN"
     },
     {
-      "id": "2027-01-07-napoli-cagliari",
-      "date": "2027-01-07",
-      "kickoff": "2027-01-07T19:45Z",
-      "home": "Napoli",
-      "away": "Cagliari",
-      "homeShort": "NAP",
-      "awayShort": "Cagliari",
-      "competition": "Serie A",
-      "venue": "Stadio Diego Armando Maradona",
+      "id": "2027-01-09-hobart-hurricanes-adelaide-strikers",
+      "date": "2027-01-09",
+      "kickoff": "2027-01-09T08:15Z",
+      "home": "Hobart Hurricanes",
+      "away": "Adelaide Strikers",
+      "homeShort": "Hurricanes",
+      "awayShort": "AS",
+      "competition": "Big Bash League",
+      "venue": "University of Tasmania Stadium, Launceston",
       "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cagliari"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-08-toronto-raptors-utah-jazz",
-      "date": "2027-01-08",
-      "kickoff": "2027-01-09T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Utah Jazz",
-      "homeShort": "Raptors",
-      "awayShort": "Jazz",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
+        "hobart-hurricanes"
       ],
       "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-08-st-louis-blues-ottawa-senators",
-      "date": "2027-01-08",
-      "kickoff": "2027-01-09T01:00Z",
-      "home": "St. Louis Blues",
-      "away": "Ottawa Senators",
-      "homeShort": "Blues",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Enterprise Center",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-10-hamburg-sv-bayer-leverkusen",
-      "date": "2027-01-10",
-      "kickoff": "2027-01-10T16:30Z",
-      "home": "Hamburg SV",
-      "away": "Bayer Leverkusen",
-      "homeShort": "Hamburg",
-      "awayShort": "B04",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [
-        "hamburger-sv"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-10-valencia-m-laga",
-      "date": "2027-01-10",
-      "kickoff": "2027-01-10T15:15Z",
-      "home": "Valencia",
-      "away": "Málaga",
-      "homeShort": "VAL",
-      "awayShort": "Malaga",
-      "competition": "La Liga",
-      "venue": "Mestalla Stadium",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "malaga"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-10-toronto-raptors-philadelphia-76ers",
-      "date": "2027-01-10",
-      "kickoff": "2027-01-10T23:00Z",
-      "home": "Toronto Raptors",
-      "away": "Philadelphia 76ers",
-      "homeShort": "Raptors",
-      "awayShort": "76ers",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
+        "hobart-hurricanes"
       ],
       "awayKeys": [],
       "source": "ESPN"
@@ -501,3143 +187,252 @@
       "source": "ESPN"
     },
     {
-      "id": "2027-01-11-cagliari-sassuolo",
-      "date": "2027-01-11",
-      "kickoff": "2027-01-11T17:30Z",
-      "home": "Cagliari",
-      "away": "Sassuolo",
-      "homeShort": "Cagliari",
-      "awayShort": "SAS",
-      "competition": "Serie A",
-      "venue": "Unipol Domus",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [
-        "cagliari"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-12-toronto-raptors-detroit-pistons",
+      "id": "2027-01-12-adelaide-strikers-hobart-hurricanes",
       "date": "2027-01-12",
-      "kickoff": "2027-01-13T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Detroit Pistons",
-      "homeShort": "Raptors",
-      "awayShort": "Pistons",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
+      "kickoff": "2027-01-12T08:15Z",
+      "home": "Adelaide Strikers",
+      "away": "Hobart Hurricanes",
+      "homeShort": "AS",
+      "awayShort": "Hurricanes",
+      "competition": "Big Bash League",
+      "venue": "Adelaide Oval",
       "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-12-dallas-stars-ottawa-senators",
-      "date": "2027-01-12",
-      "kickoff": "2027-01-13T01:00Z",
-      "home": "Dallas Stars",
-      "away": "Ottawa Senators",
-      "homeShort": "Stars",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "American Airlines Center",
-      "teamKeys": [
-        "senators"
+        "hobart-hurricanes"
       ],
       "homeKeys": [],
       "awayKeys": [
-        "senators"
+        "hobart-hurricanes"
       ],
       "source": "ESPN"
     },
     {
-      "id": "2027-01-13-sc-freiburg-hamburg-sv",
-      "date": "2027-01-13",
-      "kickoff": "2027-01-13T19:30Z",
-      "home": "SC Freiburg",
-      "away": "Hamburg SV",
-      "homeShort": "SCF",
-      "awayShort": "Hamburg",
-      "competition": "Bundesliga",
-      "venue": "Europa-Park Stadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "hamburger-sv"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-13-toronto-raptors-phoenix-suns",
-      "date": "2027-01-13",
-      "kickoff": "2027-01-14T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Phoenix Suns",
-      "homeShort": "Raptors",
-      "awayShort": "Suns",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-14-ottawa-senators-winnipeg-jets",
+      "id": "2027-01-14-melbourne-stars-hobart-hurricanes",
       "date": "2027-01-14",
-      "kickoff": "2027-01-15T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Winnipeg Jets",
-      "homeShort": "Senators",
-      "awayShort": "Jets",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
+      "kickoff": "2027-01-14T08:15Z",
+      "home": "Melbourne Stars",
+      "away": "Hobart Hurricanes",
+      "homeShort": "Melbourne",
+      "awayShort": "Hurricanes",
+      "competition": "Big Bash League",
+      "venue": "Melbourne Cricket Ground",
       "teamKeys": [
-        "senators"
+        "melbourne-fc",
+        "hobart-hurricanes"
       ],
       "homeKeys": [
-        "senators"
+        "melbourne-fc"
       ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-15-toronto-raptors-miami-heat",
-      "date": "2027-01-15",
-      "kickoff": "2027-01-16T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Miami Heat",
-      "homeShort": "Raptors",
-      "awayShort": "Heat",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-16-hamburg-sv-fc-augsburg",
-      "date": "2027-01-16",
-      "kickoff": "2027-01-16T14:30Z",
-      "home": "Hamburg SV",
-      "away": "FC Augsburg",
-      "homeShort": "Hamburg",
-      "awayShort": "FCA",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [
-        "hamburger-sv"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-16-m-laga-real-madrid",
-      "date": "2027-01-16",
-      "kickoff": "2027-01-16T20:00Z",
-      "home": "Málaga",
-      "away": "Real Madrid",
-      "homeShort": "Malaga",
-      "awayShort": "RMA",
-      "competition": "La Liga",
-      "venue": "La Rosaleda",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [
-        "malaga"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-16-tampa-bay-lightning-ottawa-senators",
-      "date": "2027-01-16",
-      "kickoff": "2027-01-16T20:30Z",
-      "home": "Tampa Bay Lightning",
-      "away": "Ottawa Senators",
-      "homeShort": "Lightning",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Benchmark International Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
       "awayKeys": [
-        "senators"
+        "hobart-hurricanes"
       ],
       "source": "ESPN"
     },
     {
-      "id": "2027-01-16-manchester-city-nottingham-forest",
+      "id": "2027-01-16-hobart-hurricanes-sydney-sixers",
       "date": "2027-01-16",
-      "kickoff": "2027-01-16T15:00Z",
-      "home": "Manchester City",
-      "away": "Nottingham Forest",
-      "homeShort": "Man City",
-      "awayShort": "NFO",
-      "competition": "Premier League",
-      "venue": "Etihad Stadium",
+      "kickoff": "2027-01-17T02:40Z",
+      "home": "Hobart Hurricanes",
+      "away": "Sydney Sixers",
+      "homeShort": "Hurricanes",
+      "awayShort": "SS",
+      "competition": "Big Bash League",
+      "venue": "Bellerive Oval, Hobart",
       "teamKeys": [
-        "man-city"
+        "hobart-hurricanes"
       ],
       "homeKeys": [
-        "man-city"
+        "hobart-hurricanes"
       ],
       "awayKeys": [],
       "source": "ESPN"
     },
     {
-      "id": "2027-01-16-cagliari-como",
-      "date": "2027-01-16",
-      "kickoff": "2027-01-16T14:00Z",
-      "home": "Cagliari",
-      "away": "Como",
-      "homeShort": "Cagliari",
-      "awayShort": "COMO",
-      "competition": "Serie A",
-      "venue": "Unipol Domus",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [
-        "cagliari"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-17-as-monaco-brest",
-      "date": "2027-01-17",
-      "kickoff": "2027-01-17T16:15Z",
-      "home": "AS Monaco",
-      "away": "Brest",
-      "homeShort": "Monaco",
-      "awayShort": "BRE",
-      "competition": "Ligue 1",
-      "venue": "Stade Louis II",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [
-        "as-monaco"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-17-chicago-bulls-toronto-raptors",
-      "date": "2027-01-17",
-      "kickoff": "2027-01-17T20:30Z",
-      "home": "Chicago Bulls",
-      "away": "Toronto Raptors",
-      "homeShort": "Bulls",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "United Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-18-florida-panthers-ottawa-senators",
-      "date": "2027-01-18",
-      "kickoff": "2027-01-19T00:30Z",
-      "home": "Florida Panthers",
-      "away": "Ottawa Senators",
-      "homeShort": "Panthers",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Amerant Bank Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-19-toronto-raptors-chicago-bulls",
-      "date": "2027-01-19",
-      "kickoff": "2027-01-20T00:00Z",
-      "home": "Toronto Raptors",
-      "away": "Chicago Bulls",
-      "homeShort": "Raptors",
-      "awayShort": "Bulls",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-20-new-york-knicks-toronto-raptors",
-      "date": "2027-01-20",
-      "kickoff": "2027-01-21T00:30Z",
-      "home": "New York Knicks",
-      "away": "Toronto Raptors",
-      "homeShort": "Knicks",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Madison Square Garden",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-20-ottawa-senators-toronto-maple-leafs",
-      "date": "2027-01-20",
-      "kickoff": "2027-01-21T00:30Z",
-      "home": "Ottawa Senators",
-      "away": "Toronto Maple Leafs",
-      "homeShort": "Senators",
-      "awayShort": "Maple Leafs",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-22-troyes-as-monaco",
+      "id": "2027-01-22-ulster-sharks",
       "date": "2027-01-22",
       "kickoff": "2027-01-22T19:45Z",
-      "home": "Troyes",
-      "away": "AS Monaco",
-      "homeShort": "TRY",
-      "awayShort": "Monaco",
-      "competition": "Ligue 1",
-      "venue": "Stade de l'Aube",
+      "home": "Ulster",
+      "away": "Sharks",
+      "homeShort": "Ulster",
+      "awayShort": "SHA",
+      "competition": "United Rugby Championship",
+      "venue": "Affidea Stadium",
       "teamKeys": [
-        "as-monaco"
+        "ulster"
       ],
-      "homeKeys": [],
-      "awayKeys": [
-        "as-monaco"
+      "homeKeys": [
+        "ulster"
       ],
+      "awayKeys": [],
       "source": "ESPN"
     },
     {
-      "id": "2027-01-23-hamburg-sv-borussia-dortmund",
+      "id": "2027-01-23-exeter-chiefs-bristol-rugby",
       "date": "2027-01-23",
-      "kickoff": "2027-01-23T17:30Z",
-      "home": "Hamburg SV",
-      "away": "Borussia Dortmund",
-      "homeShort": "Hamburg",
-      "awayShort": "DOR",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
+      "kickoff": "2027-01-23T15:00Z",
+      "home": "Exeter Chiefs",
+      "away": "Bristol Rugby",
+      "homeShort": "Exeter",
+      "awayShort": "BRI",
+      "competition": "Premiership Rugby",
+      "venue": "Sandy Park",
       "teamKeys": [
-        "hamburger-sv"
+        "exeter-chiefs"
       ],
       "homeKeys": [
-        "hamburger-sv"
+        "exeter-chiefs"
       ],
       "awayKeys": [],
       "source": "ESPN"
     },
     {
-      "id": "2027-01-23-brooklyn-nets-toronto-raptors",
-      "date": "2027-01-23",
-      "kickoff": "2027-01-23T23:00Z",
-      "home": "Brooklyn Nets",
-      "away": "Toronto Raptors",
-      "homeShort": "Nets",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Barclays Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-23-ottawa-senators-columbus-blue-jackets",
-      "date": "2027-01-23",
-      "kickoff": "2027-01-23T20:30Z",
-      "home": "Ottawa Senators",
-      "away": "Columbus Blue Jackets",
-      "homeShort": "Senators",
-      "awayShort": "Blue Jackets",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-23-brighton-hove-albion-manchester-city",
-      "date": "2027-01-23",
-      "kickoff": "2027-01-23T20:00Z",
-      "home": "Brighton & Hove Albion",
-      "away": "Manchester City",
-      "homeShort": "BHA",
-      "awayShort": "Man City",
-      "competition": "Premier League",
-      "venue": "American Express Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "man-city"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-24-real-sociedad-m-laga",
-      "date": "2027-01-24",
-      "kickoff": "2027-01-24T20:00Z",
-      "home": "Real Sociedad",
-      "away": "Málaga",
-      "homeShort": "RSO",
-      "awayShort": "Malaga",
-      "competition": "La Liga",
-      "venue": "Reale Arena",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "malaga"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-24-juventus-cagliari",
-      "date": "2027-01-24",
-      "kickoff": "2027-01-24T19:45Z",
-      "home": "Juventus",
-      "away": "Cagliari",
-      "homeShort": "JUV",
-      "awayShort": "Cagliari",
-      "competition": "Serie A",
-      "venue": "Allianz Stadium",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cagliari"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-25-boston-celtics-toronto-raptors",
-      "date": "2027-01-25",
-      "kickoff": "2027-01-26T00:00Z",
-      "home": "Boston Celtics",
-      "away": "Toronto Raptors",
-      "homeShort": "Celtics",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "TD Garden",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-25-ottawa-senators-carolina-hurricanes",
-      "date": "2027-01-25",
-      "kickoff": "2027-01-26T00:30Z",
-      "home": "Ottawa Senators",
-      "away": "Carolina Hurricanes",
-      "homeShort": "Senators",
-      "awayShort": "Hurricanes",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-27-toronto-raptors-dallas-mavericks",
-      "date": "2027-01-27",
-      "kickoff": "2027-01-28T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Dallas Mavericks",
-      "homeShort": "Raptors",
-      "awayShort": "Mavericks",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-28-ottawa-senators-boston-bruins",
-      "date": "2027-01-28",
-      "kickoff": "2027-01-29T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Boston Bruins",
-      "homeShort": "Senators",
-      "awayShort": "Bruins",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-29-toronto-raptors-cleveland-cavaliers",
-      "date": "2027-01-29",
-      "kickoff": "2027-01-30T00:00Z",
-      "home": "Toronto Raptors",
-      "away": "Cleveland Cavaliers",
-      "homeShort": "Raptors",
-      "awayShort": "Cavaliers",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-30-mainz-hamburg-sv",
+      "id": "2027-01-30-connacht-ulster",
       "date": "2027-01-30",
-      "kickoff": "2027-01-30T14:30Z",
-      "home": "Mainz",
-      "away": "Hamburg SV",
-      "homeShort": "M05",
-      "awayShort": "Hamburg",
-      "competition": "Bundesliga",
-      "venue": "MEWA ARENA",
+      "kickoff": "2027-01-30T19:45Z",
+      "home": "Connacht",
+      "away": "Ulster",
+      "homeShort": "CON",
+      "awayShort": "Ulster",
+      "competition": "United Rugby Championship",
+      "venue": "Dexcom Stadium",
       "teamKeys": [
-        "hamburger-sv"
+        "ulster"
       ],
       "homeKeys": [],
       "awayKeys": [
-        "hamburger-sv"
+        "ulster"
       ],
       "source": "ESPN"
     },
     {
-      "id": "2027-01-30-as-monaco-paris-saint-germain",
-      "date": "2027-01-30",
-      "kickoff": "2027-01-30T16:15Z",
-      "home": "AS Monaco",
-      "away": "Paris Saint-Germain",
-      "homeShort": "Monaco",
-      "awayShort": "PSG",
-      "competition": "Ligue 1",
-      "venue": "Stade Louis II",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [
-        "as-monaco"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-30-ottawa-senators-new-york-rangers",
-      "date": "2027-01-30",
-      "kickoff": "2027-01-31T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "New York Rangers",
-      "homeShort": "Senators",
-      "awayShort": "Rangers",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-31-m-laga-alav-s",
-      "date": "2027-01-31",
-      "kickoff": "2027-01-31T20:00Z",
-      "home": "Málaga",
-      "away": "Alavés",
-      "homeShort": "Malaga",
-      "awayShort": "ALA",
-      "competition": "La Liga",
-      "venue": "La Rosaleda",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [
-        "malaga"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-31-toronto-raptors-boston-celtics",
-      "date": "2027-01-31",
-      "kickoff": "2027-01-31T23:00Z",
-      "home": "Toronto Raptors",
-      "away": "Boston Celtics",
-      "homeShort": "Raptors",
-      "awayShort": "Celtics",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-31-manchester-city-arsenal",
-      "date": "2027-01-31",
-      "kickoff": "2027-01-31T16:30Z",
-      "home": "Manchester City",
-      "away": "Arsenal",
-      "homeShort": "Man City",
-      "awayShort": "ARS",
-      "competition": "Premier League",
-      "venue": "Etihad Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [
-        "man-city"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-01-31-cagliari-parma",
-      "date": "2027-01-31",
-      "kickoff": "2027-01-31T20:00Z",
-      "home": "Cagliari",
-      "away": "Parma",
-      "homeShort": "Cagliari",
-      "awayShort": "PAR",
-      "competition": "Serie A",
-      "venue": "Unipol Domus",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [
-        "cagliari"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-02-dallas-mavericks-toronto-raptors",
-      "date": "2027-02-02",
-      "kickoff": "2027-02-03T01:00Z",
-      "home": "Dallas Mavericks",
-      "away": "Toronto Raptors",
-      "homeShort": "Mavericks",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "American Airlines Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-04-new-york-knicks-toronto-raptors",
-      "date": "2027-02-04",
-      "kickoff": "2027-02-05T00:30Z",
-      "home": "New York Knicks",
-      "away": "Toronto Raptors",
-      "homeShort": "Knicks",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Madison Square Garden",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-06-hamburg-sv-rb-leipzig",
-      "date": "2027-02-06",
-      "kickoff": "2027-02-06T17:30Z",
-      "home": "Hamburg SV",
-      "away": "RB Leipzig",
-      "homeShort": "Hamburg",
-      "awayShort": "RBL",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [
-        "hamburger-sv"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-06-aj-auxerre-as-monaco",
-      "date": "2027-02-06",
-      "kickoff": "2027-02-06T20:00Z",
-      "home": "AJ Auxerre",
-      "away": "AS Monaco",
-      "homeShort": "AUX",
-      "awayShort": "Monaco",
-      "competition": "Ligue 1",
-      "venue": "Stade de l'Abbé-Deschamps",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "as-monaco"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-06-toronto-raptors-milwaukee-bucks",
-      "date": "2027-02-06",
-      "kickoff": "2027-02-07T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Milwaukee Bucks",
-      "homeShort": "Raptors",
-      "awayShort": "Bucks",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-07-deportivo-m-laga",
-      "date": "2027-02-07",
-      "kickoff": "2027-02-07T20:00Z",
-      "home": "Deportivo",
-      "away": "Málaga",
-      "homeShort": "DEP",
-      "awayShort": "Malaga",
-      "competition": "La Liga",
-      "venue": "Riazor",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "malaga"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-07-toronto-raptors-charlotte-hornets",
-      "date": "2027-02-07",
-      "kickoff": "2027-02-07T23:00Z",
-      "home": "Toronto Raptors",
-      "away": "Charlotte Hornets",
-      "homeShort": "Raptors",
-      "awayShort": "Hornets",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-07-fulham-manchester-city",
-      "date": "2027-02-07",
-      "kickoff": "2027-02-07T14:00Z",
-      "home": "Fulham",
-      "away": "Manchester City",
-      "homeShort": "FUL",
-      "awayShort": "Man City",
-      "competition": "Premier League",
-      "venue": "Craven Cottage",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "man-city"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-07-internazionale-cagliari",
-      "date": "2027-02-07",
-      "kickoff": "2027-02-07T20:00Z",
-      "home": "Internazionale",
-      "away": "Cagliari",
-      "homeShort": "INT",
-      "awayShort": "Cagliari",
-      "competition": "Serie A",
-      "venue": "San Siro",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cagliari"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-09-cleveland-cavaliers-toronto-raptors",
-      "date": "2027-02-09",
-      "kickoff": "2027-02-10T00:00Z",
-      "home": "Cleveland Cavaliers",
-      "away": "Toronto Raptors",
-      "homeShort": "Cavaliers",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Rocket Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-09-ottawa-senators-columbus-blue-jackets",
-      "date": "2027-02-09",
-      "kickoff": "2027-02-10T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Columbus Blue Jackets",
-      "homeShort": "Senators",
-      "awayShort": "Blue Jackets",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-10-tottenham-hotspur-manchester-city",
-      "date": "2027-02-10",
-      "kickoff": "2027-02-10T20:15Z",
-      "home": "Tottenham Hotspur",
-      "away": "Manchester City",
-      "homeShort": "TOT",
-      "awayShort": "Man City",
-      "competition": "Premier League",
-      "venue": "Tottenham Hotspur Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "man-city"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-11-columbus-blue-jackets-ottawa-senators",
-      "date": "2027-02-11",
-      "kickoff": "2027-02-12T00:00Z",
-      "home": "Columbus Blue Jackets",
-      "away": "Ottawa Senators",
-      "homeShort": "Blue Jackets",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Nationwide Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-12-toronto-raptors-cleveland-cavaliers",
-      "date": "2027-02-12",
-      "kickoff": "2027-02-13T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Cleveland Cavaliers",
-      "homeShort": "Raptors",
-      "awayShort": "Cavaliers",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-13-fc-cologne-hamburg-sv",
-      "date": "2027-02-13",
-      "kickoff": "2027-02-13T17:30Z",
-      "home": "FC Cologne",
-      "away": "Hamburg SV",
-      "homeShort": "KOE",
-      "awayShort": "Hamburg",
-      "competition": "Bundesliga",
-      "venue": "RheinEnergieStadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "hamburger-sv"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-13-ottawa-senators-toronto-maple-leafs",
-      "date": "2027-02-13",
-      "kickoff": "2027-02-14T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Toronto Maple Leafs",
-      "homeShort": "Senators",
-      "awayShort": "Maple Leafs",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-14-levante-m-laga",
-      "date": "2027-02-14",
-      "kickoff": "2027-02-14T20:00Z",
-      "home": "Levante",
-      "away": "Málaga",
-      "homeShort": "LEV",
-      "awayShort": "Malaga",
-      "competition": "La Liga",
-      "venue": "Estadi Ciutat de València",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "malaga"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-14-toulouse-as-monaco",
-      "date": "2027-02-14",
-      "kickoff": "2027-02-14T14:00Z",
-      "home": "Toulouse",
-      "away": "AS Monaco",
-      "homeShort": "TOU",
-      "awayShort": "Monaco",
-      "competition": "Ligue 1",
-      "venue": "Stadium Municipal de Toulouse",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "as-monaco"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-14-boston-celtics-toronto-raptors",
-      "date": "2027-02-14",
-      "kickoff": "2027-02-14T18:00Z",
-      "home": "Boston Celtics",
-      "away": "Toronto Raptors",
-      "homeShort": "Celtics",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "TD Garden",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-14-cagliari-lazio",
-      "date": "2027-02-14",
-      "kickoff": "2027-02-14T20:00Z",
-      "home": "Cagliari",
-      "away": "Lazio",
-      "homeShort": "Cagliari",
-      "awayShort": "LAZ",
-      "competition": "Serie A",
-      "venue": "Unipol Domus",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [
-        "cagliari"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-15-minnesota-wild-ottawa-senators",
-      "date": "2027-02-15",
-      "kickoff": "2027-02-16T00:30Z",
-      "home": "Minnesota Wild",
-      "away": "Ottawa Senators",
-      "homeShort": "Wild",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Grand Casino Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-16-atlanta-hawks-toronto-raptors",
-      "date": "2027-02-16",
-      "kickoff": "2027-02-17T01:00Z",
-      "home": "Atlanta Hawks",
-      "away": "Toronto Raptors",
-      "homeShort": "Hawks",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "State Farm Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-17-charlotte-hornets-toronto-raptors",
-      "date": "2027-02-17",
-      "kickoff": "2027-02-18T00:00Z",
-      "home": "Charlotte Hornets",
-      "away": "Toronto Raptors",
-      "homeShort": "Hornets",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Spectrum Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-17-seattle-kraken-ottawa-senators",
-      "date": "2027-02-17",
-      "kickoff": "2027-02-18T02:40Z",
-      "home": "Seattle Kraken",
-      "away": "Ottawa Senators",
-      "homeShort": "Kraken",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Climate Pledge Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-18-vancouver-canucks-ottawa-senators",
-      "date": "2027-02-18",
-      "kickoff": "2027-02-19T02:00Z",
-      "home": "Vancouver Canucks",
-      "away": "Ottawa Senators",
-      "homeShort": "Canucks",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Rogers Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-19-pittsburgh-pirates-toronto-blue-jays",
-      "date": "2027-02-19",
-      "kickoff": "2027-02-19T18:05:00Z",
-      "home": "Pittsburgh Pirates",
-      "away": "Toronto Blue Jays",
-      "homeShort": "PIT",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "LECOM Park",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-02-19-toronto-blue-jays-new-york-yankees",
-      "date": "2027-02-19",
-      "kickoff": "2027-02-19T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "New York Yankees",
-      "homeShort": "Blue Jays",
-      "awayShort": "NYY",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-02-20-as-monaco-le-mans",
-      "date": "2027-02-20",
-      "kickoff": "2027-02-20T20:00Z",
-      "home": "AS Monaco",
-      "away": "Le Mans",
-      "homeShort": "Monaco",
-      "awayShort": "MNS",
-      "competition": "Ligue 1",
-      "venue": "Stade Louis II",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [
-        "as-monaco"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-20-philadelphia-phillies-toronto-blue-jays",
-      "date": "2027-02-20",
-      "kickoff": "2027-02-20T18:05:00Z",
-      "home": "Philadelphia Phillies",
-      "away": "Toronto Blue Jays",
-      "homeShort": "PHI",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "BayCare Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-02-20-manchester-city-newcastle-united",
-      "date": "2027-02-20",
-      "kickoff": "2027-02-20T17:30Z",
-      "home": "Manchester City",
-      "away": "Newcastle United",
-      "homeShort": "Man City",
-      "awayShort": "NEW",
-      "competition": "Premier League",
-      "venue": "Etihad Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [
-        "man-city"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-21-hamburg-sv-tsg-hoffenheim",
-      "date": "2027-02-21",
-      "kickoff": "2027-02-21T16:30Z",
-      "home": "Hamburg SV",
-      "away": "TSG Hoffenheim",
-      "homeShort": "Hamburg",
-      "awayShort": "TSG",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [
-        "hamburger-sv"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-21-m-laga-real-betis",
-      "date": "2027-02-21",
-      "kickoff": "2027-02-21T20:00Z",
-      "home": "Málaga",
-      "away": "Real Betis",
-      "homeShort": "Malaga",
-      "awayShort": "BET",
-      "competition": "La Liga",
-      "venue": "La Rosaleda",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [
-        "malaga"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-21-detroit-tigers-toronto-blue-jays",
-      "date": "2027-02-21",
-      "kickoff": "2027-02-21T18:05:00Z",
-      "home": "Detroit Tigers",
-      "away": "Toronto Blue Jays",
-      "homeShort": "DET",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Publix Field at Joker Marchant Stadium",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-02-21-charlotte-fc-cf-montr-al",
-      "date": "2027-02-21",
-      "kickoff": "2027-02-21T20:00Z",
-      "home": "Charlotte FC",
-      "away": "CF Montréal",
-      "homeShort": "CLT",
-      "awayShort": "Montreal",
-      "competition": "MLS",
-      "venue": null,
-      "teamKeys": [
-        "cf-montreal"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cf-montreal"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-21-calgary-flames-ottawa-senators",
-      "date": "2027-02-21",
-      "kickoff": "2027-02-22T00:00Z",
-      "home": "Calgary Flames",
-      "away": "Ottawa Senators",
-      "homeShort": "Flames",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Scotiabank Saddledome",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-21-venezia-cagliari",
-      "date": "2027-02-21",
-      "kickoff": "2027-02-21T20:00Z",
-      "home": "Venezia",
-      "away": "Cagliari",
-      "homeShort": "VEN",
-      "awayShort": "Cagliari",
-      "competition": "Serie A",
-      "venue": "Stadio Pier Luigi Penzo",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cagliari"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-22-toronto-blue-jays-pittsburgh-pirates",
-      "date": "2027-02-22",
-      "kickoff": "2027-02-22T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Pittsburgh Pirates",
-      "homeShort": "Blue Jays",
-      "awayShort": "PIT",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-02-22-edmonton-oilers-ottawa-senators",
-      "date": "2027-02-22",
-      "kickoff": "2027-02-23T00:30Z",
-      "home": "Edmonton Oilers",
-      "away": "Ottawa Senators",
-      "homeShort": "Oilers",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Rogers Place",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-23-toronto-blue-jays-baltimore-orioles",
-      "date": "2027-02-23",
-      "kickoff": "2027-02-23T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Baltimore Orioles",
-      "homeShort": "Blue Jays",
-      "awayShort": "BAL",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-02-24-minnesota-twins-toronto-blue-jays",
-      "date": "2027-02-24",
-      "kickoff": "2027-02-24T18:05:00Z",
-      "home": "Minnesota Twins",
-      "away": "Toronto Blue Jays",
-      "homeShort": "MIN",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Lee Health Sports Complex",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-02-25-ottawa-senators-detroit-red-wings",
-      "date": "2027-02-25",
-      "kickoff": "2027-02-26T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Detroit Red Wings",
-      "homeShort": "Senators",
-      "awayShort": "Red Wings",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-26-toronto-blue-jays-detroit-tigers",
+      "id": "2027-02-26-dragons-ulster",
       "date": "2027-02-26",
-      "kickoff": "2027-02-26T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Detroit Tigers",
-      "homeShort": "Blue Jays",
-      "awayShort": "DET",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
+      "kickoff": "2027-02-26T19:45Z",
+      "home": "Dragons",
+      "away": "Ulster",
+      "homeShort": "DRA",
+      "awayShort": "Ulster",
+      "competition": "United Rugby Championship",
+      "venue": "Rodney Parade",
       "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-02-26-toronto-raptors-atlanta-hawks",
-      "date": "2027-02-26",
-      "kickoff": "2027-02-27T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Atlanta Hawks",
-      "homeShort": "Raptors",
-      "awayShort": "Hawks",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-26-buffalo-sabres-ottawa-senators",
-      "date": "2027-02-26",
-      "kickoff": "2027-02-27T00:30Z",
-      "home": "Buffalo Sabres",
-      "away": "Ottawa Senators",
-      "homeShort": "Sabres",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "KeyBank Center",
-      "teamKeys": [
-        "senators"
+        "ulster"
       ],
       "homeKeys": [],
       "awayKeys": [
-        "senators"
+        "ulster"
       ],
       "source": "ESPN"
     },
     {
-      "id": "2027-02-27-vfb-stuttgart-hamburg-sv",
-      "date": "2027-02-27",
-      "kickoff": "2027-02-27T20:00Z",
-      "home": "VfB Stuttgart",
-      "away": "Hamburg SV",
-      "homeShort": "VFB",
-      "awayShort": "Hamburg",
-      "competition": "Bundesliga",
-      "venue": "MHPArena",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "hamburger-sv"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-27-brest-as-monaco",
-      "date": "2027-02-27",
-      "kickoff": "2027-02-27T20:00Z",
-      "home": "Brest",
-      "away": "AS Monaco",
-      "homeShort": "BRE",
-      "awayShort": "Monaco",
-      "competition": "Ligue 1",
-      "venue": "Stade Francis-Le Blé",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "as-monaco"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-27-toronto-blue-jays-new-york-yankees",
-      "date": "2027-02-27",
-      "kickoff": "2027-02-27T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "New York Yankees",
-      "homeShort": "Blue Jays",
-      "awayShort": "NYY",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-02-27-toronto-fc-cf-montr-al",
-      "date": "2027-02-27",
-      "kickoff": "2027-02-27T20:00Z",
-      "home": "Toronto FC",
-      "away": "CF Montréal",
-      "homeShort": "TOR",
-      "awayShort": "Montreal",
-      "competition": "MLS",
-      "venue": null,
-      "teamKeys": [
-        "cf-montreal"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cf-montreal"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-27-hull-city-manchester-city",
-      "date": "2027-02-27",
-      "kickoff": "2027-02-27T12:30Z",
-      "home": "Hull City",
-      "away": "Manchester City",
-      "homeShort": "HUL",
-      "awayShort": "Man City",
-      "competition": "Premier League",
-      "venue": "The MKM Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "man-city"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-28-m-laga-atl-tico-madrid",
-      "date": "2027-02-28",
-      "kickoff": "2027-02-28T20:00Z",
-      "home": "Málaga",
-      "away": "Atlético Madrid",
-      "homeShort": "Malaga",
-      "awayShort": "ATM",
-      "competition": "La Liga",
-      "venue": "La Rosaleda",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [
-        "malaga"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-28-atlanta-braves-toronto-blue-jays",
-      "date": "2027-02-28",
-      "kickoff": "2027-02-28T18:05:00Z",
-      "home": "Atlanta Braves",
-      "away": "Toronto Blue Jays",
-      "homeShort": "ATL",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "CoolToday Park",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-02-28-indiana-pacers-toronto-raptors",
-      "date": "2027-02-28",
-      "kickoff": "2027-02-28T21:00Z",
-      "home": "Indiana Pacers",
-      "away": "Toronto Raptors",
-      "homeShort": "Pacers",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Gainbridge Fieldhouse",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-02-28-cagliari-udinese",
-      "date": "2027-02-28",
-      "kickoff": "2027-02-28T20:00Z",
-      "home": "Cagliari",
-      "away": "Udinese",
-      "homeShort": "Cagliari",
-      "awayShort": "UDI",
-      "competition": "Serie A",
-      "venue": "Unipol Domus",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [
-        "cagliari"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-01-toronto-blue-jays-pittsburgh-pirates",
-      "date": "2027-03-01",
-      "kickoff": "2027-03-01T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Pittsburgh Pirates",
-      "homeShort": "Blue Jays",
-      "awayShort": "PIT",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-02-new-york-yankees-toronto-blue-jays",
-      "date": "2027-03-02",
-      "kickoff": "2027-03-02T23:35:00Z",
-      "home": "New York Yankees",
-      "away": "Toronto Blue Jays",
-      "homeShort": "NYY",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "George M. Steinbrenner Field",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-02-miami-heat-toronto-raptors",
-      "date": "2027-03-02",
-      "kickoff": "2027-03-03T00:30Z",
-      "home": "Miami Heat",
-      "away": "Toronto Raptors",
-      "homeShort": "Heat",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Kaseya Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-02-new-jersey-devils-ottawa-senators",
-      "date": "2027-03-02",
-      "kickoff": "2027-03-03T00:00Z",
-      "home": "New Jersey Devils",
-      "away": "Ottawa Senators",
-      "homeShort": "Devils",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Prudential Center",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-03-hamburg-sv-sc-paderborn-07",
-      "date": "2027-03-03",
-      "kickoff": "2027-03-03T20:00Z",
-      "home": "Hamburg SV",
-      "away": "SC Paderborn 07",
-      "homeShort": "Hamburg",
-      "awayShort": "SCP",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [
-        "hamburger-sv"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-03-toronto-blue-jays-tampa-bay-rays",
-      "date": "2027-03-03",
-      "kickoff": "2027-03-03T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Tampa Bay Rays",
-      "homeShort": "Blue Jays",
-      "awayShort": "TB",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-03-miami-heat-toronto-raptors",
-      "date": "2027-03-03",
-      "kickoff": "2027-03-04T00:30Z",
-      "home": "Miami Heat",
-      "away": "Toronto Raptors",
-      "homeShort": "Heat",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Kaseya Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-03-manchester-city-everton",
-      "date": "2027-03-03",
-      "kickoff": "2027-03-03T20:00Z",
-      "home": "Manchester City",
-      "away": "Everton",
-      "homeShort": "Man City",
-      "awayShort": "EVE",
-      "competition": "Premier League",
-      "venue": "Etihad Stadium",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [
-        "man-city"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-04-pittsburgh-pirates-toronto-blue-jays",
-      "date": "2027-03-04",
-      "kickoff": "2027-03-04T23:05:00Z",
-      "home": "Pittsburgh Pirates",
-      "away": "Toronto Blue Jays",
-      "homeShort": "PIT",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "LECOM Park",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-04-ottawa-senators-boston-bruins",
-      "date": "2027-03-04",
-      "kickoff": "2027-03-05T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Boston Bruins",
-      "homeShort": "Senators",
-      "awayShort": "Bruins",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-05-toronto-blue-jays-detroit-tigers",
-      "date": "2027-03-05",
-      "kickoff": "2027-03-05T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Detroit Tigers",
-      "homeShort": "Blue Jays",
-      "awayShort": "DET",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-05-toronto-raptors-portland-trail-blazers",
-      "date": "2027-03-05",
-      "kickoff": "2027-03-06T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Portland Trail Blazers",
-      "homeShort": "Raptors",
-      "awayShort": "Trail Blazers",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-06-hamburg-sv-eintracht-frankfurt",
-      "date": "2027-03-06",
-      "kickoff": "2027-03-06T20:00Z",
-      "home": "Hamburg SV",
-      "away": "Eintracht Frankfurt",
-      "homeShort": "Hamburg",
-      "awayShort": "SGE",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [
-        "hamburger-sv"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-06-as-monaco-lyon",
-      "date": "2027-03-06",
-      "kickoff": "2027-03-06T20:00Z",
-      "home": "AS Monaco",
-      "away": "Lyon",
-      "homeShort": "Monaco",
-      "awayShort": "LYON",
-      "competition": "Ligue 1",
-      "venue": "Stade Louis II",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [
-        "as-monaco"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-06-philadelphia-phillies-toronto-blue-jays",
-      "date": "2027-03-06",
-      "kickoff": "2027-03-06T18:05:00Z",
-      "home": "Philadelphia Phillies",
-      "away": "Toronto Blue Jays",
-      "homeShort": "PHI",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "BayCare Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-06-ottawa-senators-seattle-kraken",
-      "date": "2027-03-06",
-      "kickoff": "2027-03-06T20:00Z",
-      "home": "Ottawa Senators",
-      "away": "Seattle Kraken",
-      "homeShort": "Senators",
-      "awayShort": "Kraken",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-07-elche-m-laga",
-      "date": "2027-03-07",
-      "kickoff": "2027-03-07T20:00Z",
-      "home": "Elche",
-      "away": "Málaga",
-      "homeShort": "ELC",
-      "awayShort": "Malaga",
-      "competition": "La Liga",
-      "venue": "Estadio Martínez Valero",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "malaga"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-07-boston-red-sox-toronto-blue-jays",
-      "date": "2027-03-07",
-      "kickoff": "2027-03-07T18:05:00Z",
-      "home": "Boston Red Sox",
-      "away": "Toronto Blue Jays",
-      "homeShort": "BOS",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "JetBlue Park",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-07-cf-montr-al-d-c-united",
-      "date": "2027-03-07",
-      "kickoff": "2027-03-07T20:00Z",
-      "home": "CF Montréal",
-      "away": "D.C. United",
-      "homeShort": "Montreal",
-      "awayShort": "DC",
-      "competition": "MLS",
-      "venue": null,
-      "teamKeys": [
-        "cf-montreal"
-      ],
-      "homeKeys": [
-        "cf-montreal"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-07-ottawa-senators-buffalo-sabres",
-      "date": "2027-03-07",
-      "kickoff": "2027-03-07T20:00Z",
-      "home": "Ottawa Senators",
-      "away": "Buffalo Sabres",
-      "homeShort": "Senators",
-      "awayShort": "Sabres",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-07-ac-milan-cagliari",
-      "date": "2027-03-07",
-      "kickoff": "2027-03-07T20:00Z",
-      "home": "AC Milan",
-      "away": "Cagliari",
-      "homeShort": "MIL",
-      "awayShort": "Cagliari",
-      "competition": "Serie A",
-      "venue": "San Siro",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cagliari"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-09-toronto-blue-jays-minnesota-twins",
-      "date": "2027-03-09",
-      "kickoff": "2027-03-09T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Minnesota Twins",
-      "homeShort": "Blue Jays",
-      "awayShort": "MIN",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-09-pittsburgh-penguins-ottawa-senators",
-      "date": "2027-03-09",
-      "kickoff": "2027-03-10T00:00Z",
-      "home": "Pittsburgh Penguins",
-      "away": "Ottawa Senators",
-      "homeShort": "Penguins",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "PPG Paints Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-10-baltimore-orioles-toronto-blue-jays",
-      "date": "2027-03-10",
-      "kickoff": "2027-03-10T18:05:00Z",
-      "home": "Baltimore Orioles",
-      "away": "Toronto Blue Jays",
-      "homeShort": "BAL",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Ed Smith Stadium",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-10-toronto-raptors-oklahoma-city-thunder",
-      "date": "2027-03-10",
-      "kickoff": "2027-03-11T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Oklahoma City Thunder",
-      "homeShort": "Raptors",
-      "awayShort": "Thunder",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-11-toronto-blue-jays-pittsburgh-pirates",
-      "date": "2027-03-11",
-      "kickoff": "2027-03-11T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Pittsburgh Pirates",
-      "homeShort": "Blue Jays",
-      "awayShort": "PIT",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-11-ottawa-senators-minnesota-wild",
-      "date": "2027-03-11",
-      "kickoff": "2027-03-12T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Minnesota Wild",
-      "homeShort": "Senators",
-      "awayShort": "Wild",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-12-new-york-yankees-toronto-blue-jays",
-      "date": "2027-03-12",
-      "kickoff": "2027-03-12T23:35:00Z",
-      "home": "New York Yankees",
-      "away": "Toronto Blue Jays",
-      "homeShort": "NYY",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "George M. Steinbrenner Field",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-12-new-orleans-pelicans-toronto-raptors",
-      "date": "2027-03-12",
-      "kickoff": "2027-03-13T01:00Z",
-      "home": "New Orleans Pelicans",
-      "away": "Toronto Raptors",
-      "homeShort": "Pelicans",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Smoothie King Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-13-borussia-m-nchengladbach-hamburg-sv",
-      "date": "2027-03-13",
-      "kickoff": "2027-03-13T20:00Z",
-      "home": "Borussia Mönchengladbach",
-      "away": "Hamburg SV",
-      "homeShort": "BMG",
-      "awayShort": "Hamburg",
-      "competition": "Bundesliga",
-      "venue": "BORUSSIA-PARK",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "hamburger-sv"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-13-marseille-as-monaco",
-      "date": "2027-03-13",
-      "kickoff": "2027-03-13T20:00Z",
-      "home": "Marseille",
-      "away": "AS Monaco",
-      "homeShort": "OLM",
-      "awayShort": "Monaco",
-      "competition": "Ligue 1",
-      "venue": "Stade Vélodrome",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "as-monaco"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-13-detroit-tigers-toronto-blue-jays",
-      "date": "2027-03-13",
-      "kickoff": "2027-03-13T18:05:00Z",
-      "home": "Detroit Tigers",
-      "away": "Toronto Blue Jays",
-      "homeShort": "DET",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Publix Field at Joker Marchant Stadium",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-13-toronto-blue-jays-philadelphia-phillies",
-      "date": "2027-03-13",
-      "kickoff": "2027-03-13T18:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Philadelphia Phillies",
-      "homeShort": "Blue Jays",
-      "awayShort": "PHI",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-13-ottawa-senators-montreal-canadiens",
-      "date": "2027-03-13",
-      "kickoff": "2027-03-14T00:00Z",
-      "home": "Ottawa Senators",
-      "away": "Montreal Canadiens",
-      "homeShort": "Senators",
-      "awayShort": "Montreal",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators",
-        "cf-montreal"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [
-        "cf-montreal"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-13-coventry-city-manchester-city",
-      "date": "2027-03-13",
-      "kickoff": "2027-03-13T15:00Z",
-      "home": "Coventry City",
-      "away": "Manchester City",
-      "homeShort": "COV",
-      "awayShort": "Man City",
-      "competition": "Premier League",
-      "venue": "Coventry Building Society Arena",
-      "teamKeys": [
-        "man-city"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "man-city"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-14-m-laga-rayo-vallecano",
-      "date": "2027-03-14",
-      "kickoff": "2027-03-14T18:00Z",
-      "home": "Málaga",
-      "away": "Rayo Vallecano",
-      "homeShort": "Malaga",
-      "awayShort": "RAY",
-      "competition": "La Liga",
-      "venue": "La Rosaleda",
-      "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [
-        "malaga"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-14-toronto-blue-jays-boston-red-sox",
-      "date": "2027-03-14",
-      "kickoff": "2027-03-14T17:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Boston Red Sox",
-      "homeShort": "Blue Jays",
-      "awayShort": "BOS",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-14-toronto-raptors-detroit-pistons",
-      "date": "2027-03-14",
-      "kickoff": "2027-03-14T21:00Z",
-      "home": "Toronto Raptors",
-      "away": "Detroit Pistons",
-      "homeShort": "Raptors",
-      "awayShort": "Pistons",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-14-ottawa-senators-vancouver-canucks",
-      "date": "2027-03-14",
-      "kickoff": "2027-03-14T21:00Z",
-      "home": "Ottawa Senators",
-      "away": "Vancouver Canucks",
-      "homeShort": "Senators",
-      "awayShort": "Canucks",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-14-cagliari-fiorentina",
-      "date": "2027-03-14",
-      "kickoff": "2027-03-14T18:00Z",
-      "home": "Cagliari",
-      "away": "Fiorentina",
-      "homeShort": "Cagliari",
-      "awayShort": "FIO",
-      "competition": "Serie A",
-      "venue": "Unipol Domus",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [
-        "cagliari"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-15-philadelphia-76ers-toronto-raptors",
-      "date": "2027-03-15",
-      "kickoff": "2027-03-15T23:00Z",
-      "home": "Philadelphia 76ers",
-      "away": "Toronto Raptors",
-      "homeShort": "76ers",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Xfinity Mobile Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-16-philadelphia-phillies-toronto-blue-jays",
-      "date": "2027-03-16",
-      "kickoff": "2027-03-16T17:05:00Z",
-      "home": "Philadelphia Phillies",
-      "away": "Toronto Blue Jays",
-      "homeShort": "PHI",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "BayCare Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-16-new-york-rangers-ottawa-senators",
-      "date": "2027-03-16",
-      "kickoff": "2027-03-16T23:00Z",
-      "home": "New York Rangers",
-      "away": "Ottawa Senators",
-      "homeShort": "Rangers",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Madison Square Garden",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-17-toronto-blue-jays-detroit-tigers",
-      "date": "2027-03-17",
-      "kickoff": "2027-03-17T17:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Detroit Tigers",
-      "homeShort": "Blue Jays",
-      "awayShort": "DET",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-17-philadelphia-union-cf-montr-al",
-      "date": "2027-03-17",
-      "kickoff": "2027-03-17T23:00Z",
-      "home": "Philadelphia Union",
-      "away": "CF Montréal",
-      "homeShort": "PHI",
-      "awayShort": "Montreal",
-      "competition": "MLS",
-      "venue": null,
-      "teamKeys": [
-        "cf-montreal"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cf-montreal"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-18-baltimore-orioles-toronto-blue-jays",
-      "date": "2027-03-18",
-      "kickoff": "2027-03-18T22:05:00Z",
-      "home": "Baltimore Orioles",
-      "away": "Toronto Blue Jays",
-      "homeShort": "BAL",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Ed Smith Stadium",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-18-indiana-pacers-toronto-raptors",
-      "date": "2027-03-18",
-      "kickoff": "2027-03-18T23:00Z",
-      "home": "Indiana Pacers",
-      "away": "Toronto Raptors",
-      "homeShort": "Pacers",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Gainbridge Fieldhouse",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-18-ottawa-senators-florida-panthers",
-      "date": "2027-03-18",
-      "kickoff": "2027-03-18T23:00Z",
-      "home": "Ottawa Senators",
-      "away": "Florida Panthers",
-      "homeShort": "Senators",
-      "awayShort": "Panthers",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-19-toronto-blue-jays-atlanta-braves",
+      "id": "2027-03-19-exeter-chiefs-northampton-saints",
       "date": "2027-03-19",
-      "kickoff": "2027-03-19T17:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Atlanta Braves",
-      "homeShort": "Blue Jays",
-      "awayShort": "ATL",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
+      "kickoff": "2027-03-20T00:00Z",
+      "home": "Exeter Chiefs",
+      "away": "Northampton Saints",
+      "homeShort": "Exeter",
+      "awayShort": "NOR",
+      "competition": "Premiership Rugby",
+      "venue": "Sandy Park",
       "teamKeys": [
-        "blue-jays"
+        "exeter-chiefs"
       ],
       "homeKeys": [
-        "blue-jays"
-      ],
-      "awayKeys": [],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-19-toronto-raptors-sacramento-kings",
-      "date": "2027-03-19",
-      "kickoff": "2027-03-19T23:30Z",
-      "home": "Toronto Raptors",
-      "away": "Sacramento Kings",
-      "homeShort": "Raptors",
-      "awayShort": "Kings",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
+        "exeter-chiefs"
       ],
       "awayKeys": [],
       "source": "ESPN"
     },
     {
-      "id": "2027-03-20-hamburg-sv-werder-bremen",
-      "date": "2027-03-20",
-      "kickoff": "2027-03-20T18:00Z",
-      "home": "Hamburg SV",
-      "away": "Werder Bremen",
-      "homeShort": "Hamburg",
-      "awayShort": "SVW",
-      "competition": "Bundesliga",
-      "venue": "Volksparkstadion",
-      "teamKeys": [
-        "hamburger-sv"
-      ],
-      "homeKeys": [
-        "hamburger-sv"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-20-as-monaco-le-havre-ac",
-      "date": "2027-03-20",
-      "kickoff": "2027-03-20T18:00Z",
-      "home": "AS Monaco",
-      "away": "Le Havre AC",
-      "homeShort": "Monaco",
-      "awayShort": "HAC",
-      "competition": "Ligue 1",
-      "venue": "Stade Louis II",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [
-        "as-monaco"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-20-tampa-bay-rays-toronto-blue-jays",
-      "date": "2027-03-20",
-      "kickoff": "2027-03-20T17:05:00Z",
-      "home": "Tampa Bay Rays",
-      "away": "Toronto Blue Jays",
-      "homeShort": "TB",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Tropicana Field",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-20-ottawa-senators-tampa-bay-lightning",
-      "date": "2027-03-20",
-      "kickoff": "2027-03-20T23:00Z",
-      "home": "Ottawa Senators",
-      "away": "Tampa Bay Lightning",
-      "homeShort": "Senators",
-      "awayShort": "Lightning",
-      "competition": "NHL",
-      "venue": "Canadian Tire Centre",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [
-        "senators"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-20-manchester-city-manchester-united",
+      "id": "2027-03-20-ulster-zebre",
       "date": "2027-03-20",
       "kickoff": "2027-03-20T15:00Z",
-      "home": "Manchester City",
-      "away": "Manchester United",
-      "homeShort": "Man City",
-      "awayShort": "MAN",
-      "competition": "Premier League",
-      "venue": "Etihad Stadium",
+      "home": "Ulster",
+      "away": "Zebre",
+      "homeShort": "Ulster",
+      "awayShort": "ZEB",
+      "competition": "United Rugby Championship",
+      "venue": "Affidea Stadium",
       "teamKeys": [
-        "man-city"
+        "ulster"
       ],
       "homeKeys": [
-        "man-city"
+        "ulster"
       ],
       "awayKeys": [],
       "source": "ESPN"
     },
     {
-      "id": "2027-03-21-villarreal-m-laga",
+      "id": "2027-03-21-melbourne-essendon",
       "date": "2027-03-21",
-      "kickoff": "2027-03-21T18:00Z",
-      "home": "Villarreal",
-      "away": "Málaga",
-      "homeShort": "VIL",
-      "awayShort": "Malaga",
-      "competition": "La Liga",
-      "venue": "Estadio de la Cerámica",
+      "kickoff": "2027-03-21T04:15Z",
+      "home": "Melbourne",
+      "away": "Essendon",
+      "homeShort": "Melbourne",
+      "awayShort": "ESS",
+      "competition": "AFL",
+      "venue": "MCG",
       "teamKeys": [
-        "malaga"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "malaga"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-21-toronto-blue-jays-philadelphia-phillies",
-      "date": "2027-03-21",
-      "kickoff": "2027-03-21T17:07:00Z",
-      "home": "Toronto Blue Jays",
-      "away": "Philadelphia Phillies",
-      "homeShort": "Blue Jays",
-      "awayShort": "PHI",
-      "competition": "MLB",
-      "venue": "TD Ballpark",
-      "teamKeys": [
-        "blue-jays"
+        "melbourne-fc"
       ],
       "homeKeys": [
-        "blue-jays"
+        "melbourne-fc"
       ],
       "awayKeys": [],
-      "source": "MLB"
+      "source": "ESPN"
     },
     {
-      "id": "2027-03-21-new-england-revolution-cf-montr-al",
-      "date": "2027-03-21",
-      "kickoff": "2027-03-21T20:00Z",
-      "home": "New England Revolution",
-      "away": "CF Montréal",
-      "homeShort": "NE",
-      "awayShort": "Montreal",
-      "competition": "MLS",
-      "venue": null,
+      "id": "2027-03-26-harlequins-exeter-chiefs",
+      "date": "2027-03-26",
+      "kickoff": "2027-03-27T00:00Z",
+      "home": "Harlequins",
+      "away": "Exeter Chiefs",
+      "homeShort": "HAR",
+      "awayShort": "Exeter",
+      "competition": "Premiership Rugby",
+      "venue": "Twickenham Stoop",
       "teamKeys": [
-        "cf-montreal"
+        "exeter-chiefs"
       ],
       "homeKeys": [],
       "awayKeys": [
-        "cf-montreal"
+        "exeter-chiefs"
       ],
       "source": "ESPN"
     },
     {
-      "id": "2027-03-21-utah-jazz-toronto-raptors",
-      "date": "2027-03-21",
-      "kickoff": "2027-03-21T21:00Z",
-      "home": "Utah Jazz",
-      "away": "Toronto Raptors",
-      "homeShort": "Jazz",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Delta Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-21-sassuolo-cagliari",
-      "date": "2027-03-21",
-      "kickoff": "2027-03-21T18:00Z",
-      "home": "Sassuolo",
-      "away": "Cagliari",
-      "homeShort": "SAS",
-      "awayShort": "Cagliari",
-      "competition": "Serie A",
-      "venue": "Mapei Stadium",
-      "teamKeys": [
-        "cagliari"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "cagliari"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-23-portland-trail-blazers-toronto-raptors",
-      "date": "2027-03-23",
-      "kickoff": "2027-03-24T02:00Z",
-      "home": "Portland Trail Blazers",
-      "away": "Toronto Raptors",
-      "homeShort": "Trail Blazers",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Moda Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-24-montreal-canadiens-ottawa-senators",
-      "date": "2027-03-24",
-      "kickoff": "2027-03-24T23:30Z",
-      "home": "Montreal Canadiens",
-      "away": "Ottawa Senators",
-      "homeShort": "Montreal",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Bell Centre",
-      "teamKeys": [
-        "cf-montreal",
-        "senators"
-      ],
-      "homeKeys": [
-        "cf-montreal"
-      ],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-25-new-york-yankees-toronto-blue-jays",
-      "date": "2027-03-25",
-      "kickoff": "2027-03-25T17:35:00Z",
-      "home": "New York Yankees",
-      "away": "Toronto Blue Jays",
-      "homeShort": "NYY",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Yankee Stadium",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-25-golden-state-warriors-toronto-raptors",
-      "date": "2027-03-25",
-      "kickoff": "2027-03-26T02:00Z",
-      "home": "Golden State Warriors",
-      "away": "Toronto Raptors",
-      "homeShort": "Warriors",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Chase Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-25-boston-bruins-ottawa-senators",
-      "date": "2027-03-25",
-      "kickoff": "2027-03-25T23:00Z",
-      "home": "Boston Bruins",
-      "away": "Ottawa Senators",
-      "homeShort": "Bruins",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "TD Garden",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-27-new-york-yankees-toronto-blue-jays",
+      "id": "2027-03-27-port-adelaide-melbourne",
       "date": "2027-03-27",
-      "kickoff": "2027-03-27T17:35:00Z",
-      "home": "New York Yankees",
-      "away": "Toronto Blue Jays",
-      "homeShort": "NYY",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Yankee Stadium",
+      "kickoff": "2027-03-27T09:10Z",
+      "home": "Port Adelaide",
+      "away": "Melbourne",
+      "homeShort": "PORT",
+      "awayShort": "Melbourne",
+      "competition": "AFL",
+      "venue": "Adelaide Oval",
       "teamKeys": [
-        "blue-jays"
+        "melbourne-fc"
       ],
       "homeKeys": [],
       "awayKeys": [
-        "blue-jays"
+        "melbourne-fc"
       ],
-      "source": "MLB"
+      "source": "ESPN"
     },
     {
-      "id": "2027-03-27-columbus-crew-cf-montr-al",
+      "id": "2027-03-27-benetton-treviso-ulster",
       "date": "2027-03-27",
-      "kickoff": "2027-03-27T23:00Z",
-      "home": "Columbus Crew",
-      "away": "CF Montréal",
-      "homeShort": "CLB",
-      "awayShort": "Montreal",
-      "competition": "MLS",
-      "venue": null,
+      "kickoff": "2027-03-27T19:45Z",
+      "home": "Benetton Treviso",
+      "away": "Ulster",
+      "homeShort": "BEN",
+      "awayShort": "Ulster",
+      "competition": "United Rugby Championship",
+      "venue": "Stadio Comunale di Monigo",
       "teamKeys": [
-        "cf-montreal"
+        "ulster"
       ],
       "homeKeys": [],
       "awayKeys": [
-        "cf-montreal"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-27-sacramento-kings-toronto-raptors",
-      "date": "2027-03-27",
-      "kickoff": "2027-03-28T02:00Z",
-      "home": "Sacramento Kings",
-      "away": "Toronto Raptors",
-      "homeShort": "Kings",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Golden 1 Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-27-toronto-maple-leafs-ottawa-senators",
-      "date": "2027-03-27",
-      "kickoff": "2027-03-27T23:00Z",
-      "home": "Toronto Maple Leafs",
-      "away": "Ottawa Senators",
-      "homeShort": "Maple Leafs",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-28-new-york-yankees-toronto-blue-jays",
-      "date": "2027-03-28",
-      "kickoff": "2027-03-28T17:35:00Z",
-      "home": "New York Yankees",
-      "away": "Toronto Blue Jays",
-      "homeShort": "NYY",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Yankee Stadium",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-28-phoenix-suns-toronto-raptors",
-      "date": "2027-03-28",
-      "kickoff": "2027-03-29T01:00Z",
-      "home": "Phoenix Suns",
-      "away": "Toronto Raptors",
-      "homeShort": "Suns",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Mortgage Matchup Center",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-29-baltimore-orioles-toronto-blue-jays",
-      "date": "2027-03-29",
-      "kickoff": "2027-03-29T19:05:00Z",
-      "home": "Baltimore Orioles",
-      "away": "Toronto Blue Jays",
-      "homeShort": "BAL",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Oriole Park at Camden Yards",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-30-detroit-red-wings-ottawa-senators",
-      "date": "2027-03-30",
-      "kickoff": "2027-03-30T23:00Z",
-      "home": "Detroit Red Wings",
-      "away": "Ottawa Senators",
-      "homeShort": "Red Wings",
-      "awayShort": "Senators",
-      "competition": "NHL",
-      "venue": "Little Caesars Arena",
-      "teamKeys": [
-        "senators"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "senators"
-      ],
-      "source": "ESPN"
-    },
-    {
-      "id": "2027-03-31-baltimore-orioles-toronto-blue-jays",
-      "date": "2027-03-31",
-      "kickoff": "2027-03-31T22:35:00Z",
-      "home": "Baltimore Orioles",
-      "away": "Toronto Blue Jays",
-      "homeShort": "BAL",
-      "awayShort": "Blue Jays",
-      "competition": "MLB",
-      "venue": "Oriole Park at Camden Yards",
-      "teamKeys": [
-        "blue-jays"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "blue-jays"
-      ],
-      "source": "MLB"
-    },
-    {
-      "id": "2027-03-31-detroit-pistons-toronto-raptors",
-      "date": "2027-03-31",
-      "kickoff": "2027-03-31T23:00Z",
-      "home": "Detroit Pistons",
-      "away": "Toronto Raptors",
-      "homeShort": "Pistons",
-      "awayShort": "Raptors",
-      "competition": "NBA",
-      "venue": "Little Caesars Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "raptors"
+        "ulster"
       ],
       "source": "ESPN"
     }
