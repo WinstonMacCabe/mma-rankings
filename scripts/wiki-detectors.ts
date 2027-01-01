@@ -129,6 +129,14 @@ function wikiTitleFromUrl(url: string): string | null {
   }
 }
 
+// Canonical fighter-page URL. `clean` strips disambiguators ("Chihiro Suzuki
+// (fighter)" -> "Chihiro Suzuki", a different person), so row URLs must use
+// the roster wikipediaUrl title (or the full name), never `clean`.
+function fighterPageUrl(fighter: WikiRosterFighter): string {
+  const title = wikiTitleFromUrl(fighter.wikipediaUrl ?? '') ?? fighter.name ?? fighter.clean
+  return `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`
+}
+
 export function getWikiPageCacheStats(): {
   hits: number
   misses: number
@@ -760,7 +768,7 @@ export function scheduledInProse(
         boxerName: fighter.name,
         sport: fighter.keyword,
         headline,
-      url: `https://en.wikipedia.org/wiki/${encodeURIComponent(fighter.clean.replace(/ /g, '_'))}`,
+      url: fighterPageUrl(fighter),
       source: 'Wikipedia (fighter page prose)',
       publishedAt: new Date().toISOString(),
       date: dateStr,
@@ -932,7 +940,7 @@ export function scheduledInRecordTable(
         boxerName: fighter.name,
         sport: fighter.keyword,
         headline: `${fighter.name} — scheduled vs ${opponent ?? 'TBD'}`,
-        url: `https://en.wikipedia.org/wiki/${encodeURIComponent(fighter.clean.replace(/ /g, '_'))}`,
+        url: fighterPageUrl(fighter),
         source: 'Wikipedia (record table)',
         publishedAt: new Date().toISOString(),
         date: dateStr,
