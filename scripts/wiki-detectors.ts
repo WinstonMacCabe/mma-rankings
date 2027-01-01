@@ -422,11 +422,14 @@ function findMostSpecificDateToken(text: string, ref = new Date(), pastDays = 0)
   // current year. Accept it only when this bounded announcement context also
   // states the current year explicitly ("On 24 September 2026 ... on 11 December").
   const explicitYear = plain.match(/\b20\d{2}\b/)?.[0]
-  const currentYearIsExplicit = explicitYear !== undefined
   const expandedYearlessTokens = explicitYear
     ? yearlessTokens.map(token => `${token} ${explicitYear}`)
     : []
-  const valid = [...tokens, ...(currentYearIsExplicit ? expandedYearlessTokens : yearlessTokens)]
+  // No explicit year in context: never reinterpret a bare yearless date as
+  // the reference year. Historical recaps ("was scheduled ... on April 5")
+  // otherwise resurrect as future fights every January when the assumed
+  // year rolls forward.
+  const valid = [...tokens, ...expandedYearlessTokens]
     .filter(token => extractWikiDate(token, ref, pastDays))
   if (explicitYear) {
     const dayMonth = /\b(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\b/gi
