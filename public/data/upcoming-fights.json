@@ -366,20 +366,6 @@
       "detectedAt": "2027-01-01T00:45:05.335Z"
     },
     {
-      "boxerName": "Magomed Ankalaev",
-      "sport": "mma",
-      "headline": "Magomed Ankalaev vs Paulo Costa on UFC 336: Van vs. Kape (2027-01-30)",
-      "url": "https://en.wikipedia.org/wiki/UFC_336",
-      "source": "Wikipedia (event page: UFC 336)",
-      "publishedAt": "2026-12-28T00:44:23.563Z",
-      "date": "2027-01-30",
-      "granularity": "day",
-      "matchup": "Magomed Ankalaev vs Paulo Costa",
-      "opponent": "Paulo Costa",
-      "confidence": "high",
-      "detectedAt": "2026-12-28T00:44:23.563Z"
-    },
-    {
       "boxerName": "Quillan Salkilld",
       "sport": "mma",
       "headline": "Quillan Salkilld vs Benoît Saint Denis on UFC Fight Night: Salkilld vs. Saint Denis (2027-02-07)",
