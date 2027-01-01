@@ -118,6 +118,7 @@ export default function CalendarView2() {
             <a href="https://boxingpugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[13px] uppercase tracking-[0.05em] text-black/40 transition-colors hover:text-[#1d1d1f] sm:text-[17px]">Boxing</a>
             <a href="https://mmapugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[13px] uppercase tracking-[0.05em] text-black/40 transition-colors hover:text-[#1d1d1f] sm:text-[17px]">MMA</a>
             <a href="https://generalspugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[13px] uppercase tracking-[0.05em] text-black/40 transition-colors hover:text-[#1d1d1f] sm:text-[17px]">Generals</a>
+            <a href="https://novelspugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[13px] uppercase tracking-[0.05em] text-black/40 transition-colors hover:text-[#1d1d1f] sm:text-[17px]">Novels</a>
           </nav>
           <div className="pointer-events-none absolute left-1/2 hidden -translate-x-1/2 text-[30px] font-bold uppercase tracking-[0.08em] text-[#1d1d1f] sm:block">
             Winston&apos;s Rankings

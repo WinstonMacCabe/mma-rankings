@@ -365,6 +365,7 @@ export default function Home() {
                 <a href="https://boxingpugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="block w-full px-5 py-[7px] text-left text-[17px] font-semibold uppercase tracking-[0.04em] text-[#1d1d1f] transition-colors hover:bg-black hover:text-white">Boxing</a>
                 <a href="https://mmapugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="block w-full px-5 py-[7px] text-left text-[17px] font-semibold uppercase tracking-[0.04em] text-[#1d1d1f] underline decoration-2 underline-offset-4 transition-colors hover:bg-black hover:text-white">MMA</a>
                 <a href="https://generalspugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="block w-full px-5 py-[7px] text-left text-[17px] font-semibold uppercase tracking-[0.04em] text-[#1d1d1f] transition-colors hover:bg-black hover:text-white">Generals</a>
+                <a href="https://novelspugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="block w-full px-5 py-[7px] text-left text-[17px] font-semibold uppercase tracking-[0.04em] text-[#1d1d1f] transition-colors hover:bg-black hover:text-white">Novels</a>
                 <a href="https://gamespugilism.vercel.app" target="_blank" rel="noopener noreferrer" className="block w-full px-5 py-[7px] text-left text-[17px] font-semibold uppercase tracking-[0.04em] text-[#1d1d1f] transition-colors hover:bg-black hover:text-white">Games</a>
               </div>
             )}
