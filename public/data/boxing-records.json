@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T00:44:15.123Z",
+  "lastUpdated": "2027-01-01T00:42:48.485Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -1929,7 +1929,7 @@
       "draws": 1,
       "noContests": 0,
       "total": 2,
-      "nationality": "Croatian (since 2019) Japanese (until 2019)",
+      "nationality": "Japan",
       "weightClass": "100 kg,",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Ishii_Satoshi_2008.jpg",
       "birthDate": "1986",
@@ -2011,19 +2011,6 @@
       "birthDate": "1985",
       "gender": "male"
     },
-    "Errol Zimmerman": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "Netherlands",
-      "weightClass": "Cruiserweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Errol-Zimmerman.jpg",
-      "birthDate": "1986",
-      "gender": "male"
-    },
     "Rodney Glunder": {
       "wins": 1,
       "kos": 1,
@@ -2047,6 +2034,19 @@
       "weightClass": "Super middleweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Perry_ubeda_-1465726816.jpg",
       "birthDate": "1971",
+      "gender": "male"
+    },
+    "Errol Zimmerman": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Netherlands",
+      "weightClass": "Cruiserweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Errol-Zimmerman.jpg",
+      "birthDate": "1986",
       "gender": "male"
     },
     "Mahmoud Fawzy": {
@@ -2299,18 +2299,6 @@
       "birthDate": "1996-09-04",
       "gender": "male"
     },
-    "Brad Riddell": {
-      "wins": 0,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "New Zealand",
-      "weightClass": "Lightweight",
-      "birthDate": "1991-09-30",
-      "gender": "male"
-    },
     "Miloš Janičić": {
       "wins": 3,
       "kos": 2,
@@ -2397,6 +2385,18 @@
       "nationality": "Polish",
       "weightClass": "Cruiserweight",
       "birthDate": "1986",
+      "gender": "male"
+    },
+    "Brad Riddell": {
+      "wins": 0,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "New Zealand",
+      "weightClass": "Lightweight",
+      "birthDate": "1991-09-30",
       "gender": "male"
     },
     "Carlos Ulberg": {
@@ -2525,18 +2525,6 @@
       "birthDate": "1980",
       "gender": "male"
     },
-    "Denis Grachev (fighter)": {
-      "wins": 20,
-      "kos": 11,
-      "losses": 17,
-      "draws": 1,
-      "noContests": 0,
-      "total": 38,
-      "nationality": "Russian",
-      "weightClass": "Light heavyweight",
-      "birthDate": "1982",
-      "gender": "male"
-    },
     "Bogdan Stoica": {
       "wins": 1,
       "kos": 1,
@@ -2573,6 +2561,18 @@
       "weightClass": "Heavyweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Sergeikharitonov.JPG",
       "birthDate": "1980-08-18",
+      "gender": "male"
+    },
+    "Denis Grachev (fighter)": {
+      "wins": 20,
+      "kos": 11,
+      "losses": 17,
+      "draws": 1,
+      "noContests": 0,
+      "total": 38,
+      "nationality": "Russian",
+      "weightClass": "Light heavyweight",
+      "birthDate": "1982",
       "gender": "male"
     },
     "Vladimir Mineev": {
@@ -6327,18 +6327,6 @@
       "birthDate": "1917-09-06",
       "gender": "male"
     },
-    "Paulie Malignaggi": {
-      "wins": 36,
-      "kos": 5,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 44,
-      "nationality": "American",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
-      "birthDate": "1980-11-23",
-      "gender": "male"
-    },
     "Yuriorkis Gamboa": {
       "wins": 30,
       "kos": 15,
@@ -6349,18 +6337,6 @@
       "nationality": "Cuba",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Yuriorkis_Gamboa.jpg",
       "birthDate": "1981",
-      "gender": "male"
-    },
-    "Jack McAuliffe (boxer)": {
-      "wins": 28,
-      "kos": 19,
-      "losses": 0,
-      "draws": 10,
-      "noContests": 0,
-      "total": 38,
-      "nationality": "Irish",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
-      "birthDate": "1866",
       "gender": "male"
     },
     "Professor Mike Donovan": {
@@ -6481,6 +6457,30 @@
       "birthDate": "1858",
       "gender": "male"
     },
+    "Paulie Malignaggi": {
+      "wins": 36,
+      "kos": 5,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 44,
+      "nationality": "American",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paul_Malignaggi.jpg",
+      "birthDate": "1980-11-23",
+      "gender": "male"
+    },
+    "Jack McAuliffe (boxer)": {
+      "wins": 28,
+      "kos": 19,
+      "losses": 0,
+      "draws": 10,
+      "noContests": 0,
+      "total": 38,
+      "nationality": "Irish",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/McAuliffe.Jack.jpg",
+      "birthDate": "1866",
+      "gender": "male"
+    },
     "Dat Nguyen (boxer)": {
       "wins": 20,
       "kos": 0,
@@ -6539,17 +6539,6 @@
       "birthDate": "1986-02-03",
       "gender": "male"
     },
-    "Hannah Rankin": {
-      "wins": 13,
-      "kos": 3,
-      "losses": 8,
-      "draws": 0,
-      "noContests": 0,
-      "total": 21,
-      "nationality": "Scotland",
-      "birthDate": "1990",
-      "gender": "male"
-    },
     "Nonpareil Jack Dempsey": {
       "wins": 52,
       "kos": 24,
@@ -6606,6 +6595,17 @@
       "total": 36,
       "nationality": "Polish",
       "birthDate": "1989-05-02",
+      "gender": "male"
+    },
+    "Hannah Rankin": {
+      "wins": 13,
+      "kos": 3,
+      "losses": 8,
+      "draws": 0,
+      "noContests": 0,
+      "total": 21,
+      "nationality": "Scotland",
+      "birthDate": "1990",
       "gender": "male"
     },
     "Usanakorn Thawilsuhannawang": {

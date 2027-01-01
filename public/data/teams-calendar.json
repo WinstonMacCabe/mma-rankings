@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:48:13.678Z",
+  "generatedAt": "2027-01-01T00:47:06.004Z",
   "windowDays": 90,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Toronto Blue Jays",
       "short": "Blue Jays",
       "label": "MLB",
-      "count": 34,
+      "count": 35,
       "ok": true
     },
     {
@@ -101,25 +101,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": "2026-12-30-toronto-raptors-washington-wizards",
-      "date": "2026-12-30",
-      "kickoff": "2026-12-31T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "Washington Wizards",
-      "homeShort": "Raptors",
-      "awayShort": "Wizards",
-      "competition": "NBA",
-      "venue": "Scotiabank Arena",
-      "teamKeys": [
-        "raptors"
-      ],
-      "homeKeys": [
-        "raptors"
-      ],
-      "awayKeys": [],
-      "source": "ESPN"
-    },
     {
       "id": "2026-12-31-ottawa-senators-pittsburgh-penguins",
       "date": "2026-12-31",
@@ -1508,25 +1489,6 @@
       "source": "ESPN"
     },
     {
-      "id": "2027-02-13-toulouse-as-monaco",
-      "date": "2027-02-13",
-      "kickoff": "2027-02-13T20:00Z",
-      "home": "Toulouse",
-      "away": "AS Monaco",
-      "homeShort": "TOU",
-      "awayShort": "Monaco",
-      "competition": "Ligue 1",
-      "venue": "Stadium Municipal de Toulouse",
-      "teamKeys": [
-        "as-monaco"
-      ],
-      "homeKeys": [],
-      "awayKeys": [
-        "as-monaco"
-      ],
-      "source": "ESPN"
-    },
-    {
       "id": "2027-02-13-ottawa-senators-toronto-maple-leafs",
       "date": "2027-02-13",
       "kickoff": "2027-02-14T00:00Z",
@@ -1561,6 +1523,25 @@
       "homeKeys": [],
       "awayKeys": [
         "malaga"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-02-14-toulouse-as-monaco",
+      "date": "2027-02-14",
+      "kickoff": "2027-02-14T14:00Z",
+      "home": "Toulouse",
+      "away": "AS Monaco",
+      "homeShort": "TOU",
+      "awayShort": "Monaco",
+      "competition": "Ligue 1",
+      "venue": "Stadium Municipal de Toulouse",
+      "teamKeys": [
+        "as-monaco"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "as-monaco"
       ],
       "source": "ESPN"
     },
@@ -3619,6 +3600,44 @@
       "homeKeys": [],
       "awayKeys": [
         "senators"
+      ],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-03-31-baltimore-orioles-toronto-blue-jays",
+      "date": "2027-03-31",
+      "kickoff": "2027-03-31T22:35:00Z",
+      "home": "Baltimore Orioles",
+      "away": "Toronto Blue Jays",
+      "homeShort": "BAL",
+      "awayShort": "Blue Jays",
+      "competition": "MLB",
+      "venue": "Oriole Park at Camden Yards",
+      "teamKeys": [
+        "blue-jays"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "blue-jays"
+      ],
+      "source": "MLB"
+    },
+    {
+      "id": "2027-03-31-detroit-pistons-toronto-raptors",
+      "date": "2027-03-31",
+      "kickoff": "2027-03-31T23:00Z",
+      "home": "Detroit Pistons",
+      "away": "Toronto Raptors",
+      "homeShort": "Pistons",
+      "awayShort": "Raptors",
+      "competition": "NBA",
+      "venue": "Little Caesars Arena",
+      "teamKeys": [
+        "raptors"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "raptors"
       ],
       "source": "ESPN"
     }
