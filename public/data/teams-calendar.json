@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:19:04.549Z",
+  "generatedAt": "2027-01-01T03:16:46.610Z",
   "windowDays": 90,
   "teams": [
     {
@@ -16,15 +16,14 @@
       "short": "RCB",
       "label": "IPL",
       "count": 0,
-      "ok": false,
-      "note": "No free IPL fixture feed"
+      "ok": true
     },
     {
       "key": "exeter-chiefs",
       "name": "Exeter Chiefs",
       "short": "Exeter",
       "label": "Premiership Rugby",
-      "count": 4,
+      "count": 6,
       "ok": true
     },
     {
@@ -168,6 +167,25 @@
       "source": "ESPN"
     },
     {
+      "id": "2027-01-09-exeter-chiefs-la-rochelle",
+      "date": "2027-01-09",
+      "kickoff": "2027-01-09T15:15Z",
+      "home": "Exeter Chiefs",
+      "away": "La Rochelle",
+      "homeShort": "Exeter",
+      "awayShort": "STA",
+      "competition": "Champions Cup",
+      "venue": "Sandy Park",
+      "teamKeys": [
+        "exeter-chiefs"
+      ],
+      "homeKeys": [
+        "exeter-chiefs"
+      ],
+      "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
       "id": "2027-01-10-new-england-patriots-miami-dolphins",
       "date": "2027-01-10",
       "kickoff": "2027-01-10T05:00Z",
@@ -244,6 +262,25 @@
         "hobart-hurricanes"
       ],
       "awayKeys": [],
+      "source": "ESPN"
+    },
+    {
+      "id": "2027-01-16-lions-exeter-chiefs",
+      "date": "2027-01-16",
+      "kickoff": "2027-01-16T13:00Z",
+      "home": "Lions",
+      "away": "Exeter Chiefs",
+      "homeShort": "LIO",
+      "awayShort": "Exeter",
+      "competition": "Champions Cup",
+      "venue": "Ellis Park",
+      "teamKeys": [
+        "exeter-chiefs"
+      ],
+      "homeKeys": [],
+      "awayKeys": [
+        "exeter-chiefs"
+      ],
       "source": "ESPN"
     },
     {

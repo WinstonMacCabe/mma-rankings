@@ -20,13 +20,15 @@
 //   * statsapi.mlb.com — the Blue Jays, from MLB's own schedule API.
 //   * goarmywestpoint  — Army rugby, whose Sidearm/Nuxt page embeds the whole
 //                        schedule as devalue-flattened data in __NUXT_DATA__.
-//   * Super League and the IPL have no free, reliable fixture feed: the official
+//   * Super League has no free, reliable fixture feed: the official
 //                        sites render client-side (and Super League's week
 //                        navigation ignores the query string), BBC/Sky do not
 //                        list future fixtures, SofaScore returns 403 and the
-//                        TheSportsDB free tier returns a single event. Those two
-//                        teams are wired as empty sources so the calendar is
+//                        TheSportsDB free tier returns a single event. That team
+//                        is wired as an empty source so the calendar is
 //                        honest about it rather than silently omitting them.
+//                        Franchise cricket (IPL, Big Bash League) instead comes
+//                        from ESPN series scoreboards (see fromIpl/fromBbl).
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- The ESPN, MLB and
    devalue payloads this script reads are large, undocumented, and partly
@@ -487,14 +489,30 @@ async function fromSuperLeague() {
   }
 }
 
-async function fromIpl() {
-  // Same story for cricket: iplt20.com renders fixtures client-side and the
-  // series feeds carry nothing while the IPL is out of season.
-  return {
-    fixtures: [] as TeamFixture[],
-    ok: false,
-    note: 'No free IPL fixture feed',
+async function fromIpl(team: FollowedTeam) {
+  // Same ESPN series-scoreboard pattern as the Big Bash League (fromBbl):
+  // discover the live IPL series id from the personalized header, falling
+  // back to 8048, then pull each nearby season. Out of season the scoreboard
+  // simply carries no in-window fixtures yet.
+  let seriesId = '8048'
+  const header = await getJson<any>('https://site.web.api.espn.com/apis/personalized/v2/scoreboard/header?sport=cricket')
+  const leagues: any[] = header?.sports?.[0]?.leagues ?? []
+  const ipl = leagues.find((lg: any) => /indian premier|\bIPL\b/i.test(`${lg.name ?? ''} ${lg.abbreviation ?? ''}`))
+  if (ipl?.id) seriesId = String(ipl.id)
+
+  const year = new Date().getUTCFullYear()
+  const fixtures: TeamFixture[] = []
+  let listed = false
+  for (const season of [year - 1, year, year + 1]) {
+    const json = await getJson<any>(`${ESPN_SITE}/sports/cricket/${seriesId}/scoreboard?season=${season}&limit=1000`)
+    if (!json) continue
+    listed = true
+    for (const event of json.events ?? []) {
+      const fixture = fixtureFromEspn(event, 'Indian Premier League', 'ESPN')
+      if (fixture && fixture.teamKeys.includes(team.key)) fixtures.push(fixture)
+    }
   }
+  return { fixtures, ok: listed }
 }
 
 async function fromBbl(team: FollowedTeam) {
@@ -548,7 +566,7 @@ async function collect(team: FollowedTeam) {
         result = await fromSuperLeague()
         break
       case 'ipl':
-        result = await fromIpl()
+        result = await fromIpl(team)
         break
       case 'bbl':
         result = await fromBbl(team)

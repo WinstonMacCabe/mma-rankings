@@ -43,7 +43,10 @@ export const FOLLOWED_TEAMS: FollowedTeam[] = [
     short: 'Exeter',
     label: 'Premiership Rugby',
     aliases: ['Exeter Chiefs', 'Exeter'],
-    sources: [{ kind: 'espn-core', sport: 'rugby', league: '267979', teamId: '116227', competition: 'Premiership Rugby' }],
+    sources: [
+      { kind: 'espn-core', sport: 'rugby', league: '267979', teamId: '116227', competition: 'Premiership Rugby' },
+      { kind: 'espn-core', sport: 'rugby', league: '271937', teamId: '116227', competition: 'Champions Cup' },
+    ],
   },
   {
     key: 'ulster',
