@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T00:42:48.485Z",
+  "lastUpdated": "2027-01-02T00:42:47.819Z",
   "records": {
     "Art Jimmerson": {
       "wins": 33,
@@ -1885,18 +1885,6 @@
       "birthDate": "1979",
       "gender": "male"
     },
-    "Cole Smith (fighter)": {
-      "wins": 1,
-      "kos": 0,
-      "losses": 1,
-      "draws": 0,
-      "noContests": 0,
-      "total": 2,
-      "nationality": "Canada",
-      "weightClass": "Bantamweight",
-      "birthDate": "1989",
-      "gender": "male"
-    },
     "Qiu Jianliang": {
       "wins": 1,
       "kos": 1,
@@ -1920,6 +1908,18 @@
       "nationality": "Chile",
       "weightClass": "Featherweight",
       "birthDate": "1991",
+      "gender": "male"
+    },
+    "Cole Smith (fighter)": {
+      "wins": 1,
+      "kos": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "total": 2,
+      "nationality": "Canada",
+      "weightClass": "Bantamweight",
+      "birthDate": "1989",
       "gender": "male"
     },
     "Satoshi Ishii": {
@@ -2262,18 +2262,6 @@
       "birthDate": "1974",
       "gender": "male"
     },
-    "Antz Nansen": {
-      "wins": 4,
-      "kos": 1,
-      "losses": 3,
-      "draws": 0,
-      "noContests": 0,
-      "total": 7,
-      "nationality": "New Zealand",
-      "weightClass": "Light heavyweight",
-      "birthDate": "1983",
-      "gender": "male"
-    },
     "Israel Adesanya": {
       "wins": 5,
       "kos": 1,
@@ -2373,6 +2361,18 @@
       "weightClass": "Cruiserweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Izuagbe_Ugonoh.JPG",
       "birthDate": "1986",
+      "gender": "male"
+    },
+    "Antz Nansen": {
+      "wins": 4,
+      "kos": 1,
+      "losses": 3,
+      "draws": 0,
+      "noContests": 0,
+      "total": 7,
+      "nationality": "New Zealand",
+      "weightClass": "Light heavyweight",
+      "birthDate": "1983",
       "gender": "male"
     },
     "Krzysztof Głowacki": {
@@ -3007,18 +3007,6 @@
       "birthDate": "1994-03-26",
       "gender": "female"
     },
-    "Eileen Forrest": {
-      "wins": 1,
-      "kos": 0,
-      "losses": 2,
-      "draws": 1,
-      "noContests": 0,
-      "total": 4,
-      "nationality": "Australian",
-      "weightClass": "Welterweight",
-      "birthDate": "1986",
-      "gender": "female"
-    },
     "Shelby Walker": {
       "wins": 7,
       "kos": 6,
@@ -3104,6 +3092,18 @@
       "weightClass": "Flyweight",
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jennifer_Maia.jpg",
       "birthDate": "1988-10-06",
+      "gender": "female"
+    },
+    "Eileen Forrest": {
+      "wins": 1,
+      "kos": 0,
+      "losses": 2,
+      "draws": 1,
+      "noContests": 0,
+      "total": 4,
+      "nationality": "Australian",
+      "weightClass": "Welterweight",
+      "birthDate": "1986",
       "gender": "female"
     },
     "Michele Aboro": {
@@ -3240,19 +3240,6 @@
       "birthDate": "1975",
       "gender": "female"
     },
-    "Sexy Star": {
-      "wins": 5,
-      "kos": 1,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 5,
-      "nationality": "Mexico",
-      "weightClass": "Flyweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Sexy_Star_La_Esquina_2019.jpg",
-      "birthDate": "1982-09-20",
-      "gender": "female"
-    },
     "Mei Yamaguchi": {
       "wins": 9,
       "kos": 1,
@@ -3310,6 +3297,19 @@
       "nationality": "Kazakhstan",
       "weightClass": "Flyweight",
       "birthDate": "1997",
+      "gender": "female"
+    },
+    "Sexy Star": {
+      "wins": 5,
+      "kos": 1,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 5,
+      "nationality": "Mexico",
+      "weightClass": "Flyweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Sexy_Star_La_Esquina_2019.jpg",
+      "birthDate": "1982-09-20",
       "gender": "female"
     },
     "Julia Berezikova": {
@@ -4148,17 +4148,6 @@
       "birthDate": "1992",
       "gender": "male"
     },
-    "Yasuomi Soda": {
-      "wins": 10,
-      "kos": 5,
-      "losses": 2,
-      "draws": 1,
-      "noContests": 0,
-      "total": 13,
-      "nationality": "Japan",
-      "birthDate": "1988",
-      "gender": "male"
-    },
     "Taiju Shiratori": {
       "wins": 8,
       "kos": 5,
@@ -4180,6 +4169,17 @@
       "total": 23,
       "nationality": "Japanese",
       "birthDate": "1991",
+      "gender": "male"
+    },
+    "Yasuomi Soda": {
+      "wins": 10,
+      "kos": 5,
+      "losses": 2,
+      "draws": 1,
+      "noContests": 0,
+      "total": 13,
+      "nationality": "Japan",
+      "birthDate": "1988",
       "gender": "male"
     },
     "Yoshiki Takei": {
@@ -4359,18 +4359,6 @@
       "birthDate": "1995",
       "gender": "male"
     },
-    "Alexander Povetkin": {
-      "wins": 36,
-      "kos": 22,
-      "losses": 3,
-      "draws": 1,
-      "noContests": 0,
-      "total": 40,
-      "nationality": "Russian",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Alexander_Povetkin_2015.png",
-      "birthDate": "1979-09-02",
-      "gender": "male"
-    },
     "Artem Levin": {
       "wins": 1,
       "kos": 1,
@@ -4429,6 +4417,18 @@
       "total": 2,
       "nationality": "Russia",
       "birthDate": "1995",
+      "gender": "male"
+    },
+    "Alexander Povetkin": {
+      "wins": 36,
+      "kos": 22,
+      "losses": 3,
+      "draws": 1,
+      "noContests": 0,
+      "total": 40,
+      "nationality": "Russian",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Alexander_Povetkin_2015.png",
+      "birthDate": "1979-09-02",
       "gender": "male"
     },
     "Francois Botha": {
@@ -4819,17 +4819,6 @@
       "birthDate": "1979",
       "gender": "female"
     },
-    "Anaëlle Angerville": {
-      "wins": 7,
-      "kos": 1,
-      "losses": 3,
-      "draws": 1,
-      "noContests": 0,
-      "total": 11,
-      "nationality": "French",
-      "birthDate": "1989",
-      "gender": "female"
-    },
     "Hülya Şahin": {
       "wins": 20,
       "kos": 2,
@@ -4913,6 +4902,17 @@
       "nationality": "French",
       "weightClass": "Super featherweight",
       "birthDate": "1987",
+      "gender": "female"
+    },
+    "Anaëlle Angerville": {
+      "wins": 7,
+      "kos": 1,
+      "losses": 3,
+      "draws": 1,
+      "noContests": 0,
+      "total": 11,
+      "nationality": "French",
+      "birthDate": "1989",
       "gender": "female"
     },
     "Raja Amasheh": {
@@ -5022,19 +5022,6 @@
       "birthDate": "1982",
       "gender": "female"
     },
-    "Therese Gunnarsson": {
-      "wins": 1,
-      "kos": 1,
-      "losses": 0,
-      "draws": 0,
-      "noContests": 0,
-      "total": 1,
-      "nationality": "Swedish",
-      "weightClass": "Flyweight",
-      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Therese_Gunnarsson_2016.jpg",
-      "birthDate": "1983-11-30",
-      "gender": "female"
-    },
     "Baby Nansen": {
       "wins": 9,
       "kos": 1,
@@ -5045,18 +5032,6 @@
       "nationality": "New Zealander",
       "weightClass": "Super featherweight",
       "birthDate": "1987",
-      "gender": "female"
-    },
-    "Eva Naranjo": {
-      "wins": 12,
-      "kos": 3,
-      "losses": 18,
-      "draws": 0,
-      "noContests": 0,
-      "total": 30,
-      "nationality": "Spanish",
-      "weightClass": "Bantamweight#Boxing Bantamweight",
-      "birthDate": "1978",
       "gender": "female"
     },
     "Sarah Long (fighter)": {
@@ -5095,6 +5070,31 @@
       "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Dieselnoi_Kevin.jpg",
       "birthDate": "1961",
       "gender": "male"
+    },
+    "Therese Gunnarsson": {
+      "wins": 1,
+      "kos": 1,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "total": 1,
+      "nationality": "Swedish",
+      "weightClass": "Flyweight",
+      "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Therese_Gunnarsson_2016.jpg",
+      "birthDate": "1983-11-30",
+      "gender": "female"
+    },
+    "Eva Naranjo": {
+      "wins": 12,
+      "kos": 3,
+      "losses": 18,
+      "draws": 0,
+      "noContests": 0,
+      "total": 30,
+      "nationality": "Spanish",
+      "weightClass": "Bantamweight#Boxing Bantamweight",
+      "birthDate": "1978",
+      "gender": "female"
     },
     "Abdel Qissi": {
       "wins": 5,
@@ -5176,17 +5176,6 @@
       "nationality": "Thailand",
       "weightClass": "Super featherweight",
       "birthDate": "1979",
-      "gender": "male"
-    },
-    "Chana Porpaoin": {
-      "wins": 53,
-      "kos": 19,
-      "losses": 4,
-      "draws": 5,
-      "noContests": 0,
-      "total": 62,
-      "nationality": "Thailand",
-      "birthDate": "1966",
       "gender": "male"
     },
     "Berkrerk Chartvanchai": {
@@ -5273,6 +5262,17 @@
       "nationality": "Thailand",
       "weightClass": "Bantamweight",
       "birthDate": "1970",
+      "gender": "male"
+    },
+    "Chana Porpaoin": {
+      "wins": 53,
+      "kos": 19,
+      "losses": 4,
+      "draws": 5,
+      "noContests": 0,
+      "total": 62,
+      "nationality": "Thailand",
+      "birthDate": "1966",
       "gender": "male"
     },
     "Dokmaipa Por.Pongsawang": {
@@ -5648,18 +5648,6 @@
       "birthDate": "1980",
       "gender": "male"
     },
-    "Sagat Petchyindee": {
-      "wins": 12,
-      "kos": 8,
-      "losses": 2,
-      "draws": 0,
-      "noContests": 0,
-      "total": 14,
-      "nationality": "Thailand",
-      "weightClass": "Light welterweight",
-      "birthDate": "1957",
-      "gender": "male"
-    },
     "Saen Sor Ploenchit": {
       "wins": 44,
       "kos": 13,
@@ -5817,6 +5805,18 @@
       "total": 66,
       "nationality": "Thailand",
       "birthDate": "1986-12-08",
+      "gender": "male"
+    },
+    "Sagat Petchyindee": {
+      "wins": 12,
+      "kos": 8,
+      "losses": 2,
+      "draws": 0,
+      "noContests": 0,
+      "total": 14,
+      "nationality": "Thailand",
+      "weightClass": "Light welterweight",
+      "birthDate": "1957",
       "gender": "male"
     },
     "Songkram Porpaoin": {
